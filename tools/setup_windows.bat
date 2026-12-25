@@ -1,6 +1,6 @@
 @echo off
 chcp 65001 >nul
-cd /d "%~dp0"
+cd /d "%~dp0.."
 
 echo ==================================================
 echo   Установка Dota 2 Tactical Bot (Windows)
@@ -90,7 +90,7 @@ if /I "%RUN_CFG%"=="y" (
 echo.
 echo Готово! Дальше:
 echo   1) Заполни LLM_API_KEY и модель в файле .env (если нужен AI-коуч и скриншоты).
-echo   2) Запусти check_bot.bat для самопроверки.
+echo   2) Запусти tools\check_bot.bat для самопроверки.
 echo   3) Запусти start_bot.bat для работы бота.
 echo.
 pause

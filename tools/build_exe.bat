@@ -1,6 +1,6 @@
 @echo off
 chcp 65001 >nul
-cd /d "%~dp0"
+cd /d "%~dp0.."
 
 echo ==================================================
 echo   Сборка DotaBot.exe (PyInstaller --onedir)
@@ -8,7 +8,7 @@ echo ==================================================
 echo.
 
 if not exist ".venv\Scripts\python.exe" (
-    echo [ОШИБКА] Окружение .venv не найдено. Сначала запусти setup_windows.bat.
+    echo [ОШИБКА] Окружение .venv не найдено. Сначала запусти tools\setup_windows.bat.
     echo.
     pause
     exit /b 1

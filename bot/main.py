@@ -80,7 +80,7 @@ async def run_bot() -> None:
 
     if not settings.TELEGRAM_BOT_TOKEN.strip():
         logger.error(
-            "TELEGRAM_BOT_TOKEN не задан в %s. Запусти configure_telegram.bat или заполни .env.",
+            "TELEGRAM_BOT_TOKEN не задан в %s. Запусти tools\\configure_telegram.bat или заполни .env.",
             settings.env_path,
         )
         raise SystemExit(1)
@@ -175,7 +175,7 @@ async def run_bot() -> None:
     except TelegramUnauthorizedError:
         logger.error(
             "ОШИБКА 401: Telegram отклонил TELEGRAM_BOT_TOKEN. "
-            "Проверь токен в .env или обнови его через configure_telegram.bat."
+            "Проверь токен в .env или обнови его через tools\\configure_telegram.bat."
         )
         raise SystemExit(1)
     finally:

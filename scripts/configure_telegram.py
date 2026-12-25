@@ -91,7 +91,7 @@ async def configure_telegram(apply_profile_flag: bool = False, reset_token: bool
 
     if not token:
         print(
-            "TELEGRAM_BOT_TOKEN сейчас не задан (см. BOTFATHER_SETUP.md, как получить токен у @BotFather)."
+            "TELEGRAM_BOT_TOKEN сейчас не задан (см. docs/BOTFATHER_SETUP.md, как получить токен у @BotFather)."
         )
         try:
             entered = getpass.getpass("Вставь токен от @BotFather (ввод скрыт) и нажми Enter: ").strip()
