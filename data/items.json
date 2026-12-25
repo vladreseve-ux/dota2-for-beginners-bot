@@ -1,0 +1,3733 @@
+{
+  "abyssal_blade": {
+    "id": "abyssal_blade",
+    "opendota_id": 208,
+    "name_en": "Abyssal Blade",
+    "name_ru": "Абиссал (Abyssal Blade)",
+    "category": "damage",
+    "is_major": true,
+    "aliases": [
+      "абиссал",
+      "абисал",
+      "abyssal",
+      "abyssal blade"
+    ],
+    "counters_tags": [
+      "эскейп"
+    ],
+    "purpose": "Мгновенный стан, пробивающий BKB, + пассивные баши для ближних коров в лейте",
+    "active_tip": "Нажимай вплотную на вражеского кора прямо сквозь его BKB или чтобы не дать ему нажать кнопки",
+    "needs_review": false
+  },
+  "aegis": {
+    "id": "aegis",
+    "opendota_id": 117,
+    "name_en": "Aegis of the Immortal",
+    "name_ru": "Аегис",
+    "category": "consumable",
+    "is_major": true,
+    "aliases": [
+      "аегис",
+      "эгида",
+      "aegis",
+      "aegis of the immortal"
+    ],
+    "counters_tags": [],
+    "purpose": "Награда с Рошана: воскрешает владельца через 5 секунд после смерти с полным HP и маной",
+    "active_tip": "Отдавайте Аегис главному кору и смело идите ломать вражеские башни и хайграунд",
+    "needs_review": false
+  },
+  "aeon_disk": {
+    "id": "aeon_disk",
+    "opendota_id": 256,
+    "name_en": "Aeon Disk",
+    "name_ru": "Аеон Диск",
+    "category": "defense",
+    "is_major": true,
+    "aliases": [
+      "аеон",
+      "эон",
+      "аеон диск",
+      "диск",
+      "aeon disk"
+    ],
+    "counters_tags": [
+      "взрывной_берст",
+      "бкб_контроль",
+      "точечный_контроль",
+      "массовый_контроль",
+      "глобалка"
+    ],
+    "purpose": "Автоматически снимает станы и делает тебя неуязвимым при падении HP ниже 70%",
+    "active_tip": "Пассивный сейв для саппортов и тонких героев, которых враги стирают за один прыжок",
+    "needs_review": false
+  },
+  "aether_lens": {
+    "id": "aether_lens",
+    "opendota_id": 232,
+    "name_en": "Aether Lens",
+    "name_ru": "Линза (Aether Lens)",
+    "category": "magic",
+    "is_major": true,
+    "aliases": [
+      "линза",
+      "эфирная линза",
+      "aether lens"
+    ],
+    "counters_tags": [],
+    "purpose": "Увеличивает дальность применения способностей и предметов + даёт запас и реген маны саппортам и магам",
+    "active_tip": "Позволяет безопасно кидать станы и сейвы с дальней дистанции",
+    "needs_review": false
+  },
+  "aghanims_shard": {
+    "id": "aghanims_shard",
+    "opendota_id": 609,
+    "name_en": "Aghanim's Shard",
+    "name_ru": "Шард (Aghanim's Shard)",
+    "category": "upgrade",
+    "is_major": true,
+    "aliases": [
+      "шард",
+      "осколок",
+      "аганим шард",
+      "shard",
+      "aghanims shard"
+    ],
+    "counters_tags": [],
+    "purpose": "Доступное с 15-й минуты постоянное улучшение способностей за 1400 золота (не занимает слот!)",
+    "active_tip": "Проверь эффект своего Шарда в игре — на многих героях это самый выгодный буст на 15-й минуте",
+    "needs_review": false
+  },
+  "ancient_janggo": {
+    "id": "ancient_janggo",
+    "opendota_id": 185,
+    "name_en": "Drum of Endurance",
+    "name_ru": "Барабаны (Drum of Endurance)",
+    "category": "aura",
+    "is_major": true,
+    "aliases": [
+      "барабаны",
+      "драмы",
+      "drums",
+      "drum of endurance"
+    ],
+    "counters_tags": [],
+    "purpose": "Дешёвый командный слот для ранних драк и пуша: даёт скорость бега и атаки вокруг; апается в Boots of Bearing",
+    "active_tip": "Нажимай при сносе вышки, на Рошане или когда команда бежит в драку",
+    "needs_review": false
+  },
+  "angels_demise": {
+    "id": "angels_demise",
+    "opendota_id": 1808,
+    "name_en": "Khanda",
+    "name_ru": "Кханда (Khanda)",
+    "category": "damage",
+    "is_major": true,
+    "aliases": [
+      "кханда",
+      "ханда",
+      "khanda"
+    ],
+    "counters_tags": [
+      "сильные_пассивки"
+    ],
+    "purpose": "Улучшение Филактерии: усиливает направленные заклинания уроном и эффектом (уточни актуальный рецепт/эффект в патче)",
+    "active_tip": "",
+    "needs_review": true
+  },
+  "arcane_blink": {
+    "id": "arcane_blink",
+    "opendota_id": 604,
+    "name_en": "Arcane Blink",
+    "name_ru": "Аркан Блинк",
+    "category": "upgrade",
+    "is_major": true,
+    "aliases": [
+      "аркан блинк",
+      "синий блинк",
+      "arcane blink"
+    ],
+    "counters_tags": [],
+    "purpose": "Лейтовое улучшение Блинка для магов: короткий кулдаун и восстановление HP/маны после прыжка",
+    "active_tip": "Покупай в глубоком лейте на мобильных магов и инициаторов с большим запасом интеллекта",
+    "needs_review": false
+  },
+  "arcane_boots": {
+    "id": "arcane_boots",
+    "opendota_id": 180,
+    "name_en": "Arcane Boots",
+    "name_ru": "Арканы (Arcane Boots)",
+    "category": "boots",
+    "is_major": true,
+    "aliases": [
+      "арканы",
+      "манабутсы",
+      "arcane boots"
+    ],
+    "counters_tags": [
+      "манадрейн"
+    ],
+    "purpose": "Главный ботинок саппортов и магов: восстанавливает ману себе и всей команде вокруг",
+    "active_tip": "Нажимай рядом с союзниками по кулдауну, особенно перед пушем или дракой",
+    "needs_review": false
+  },
+  "armlet": {
+    "id": "armlet",
+    "opendota_id": 151,
+    "name_en": "Armlet of Mordiggian",
+    "name_ru": "Армлет (Armlet)",
+    "category": "damage",
+    "is_major": true,
+    "aliases": [
+      "армлет",
+      "armlet",
+      "armlet of mordiggian"
+    ],
+    "counters_tags": [],
+    "purpose": "Даёт силовикам колоссальный урон, броню и HP за малую цену (но жжёт HP пока включён)",
+    "active_tip": "Включай перед дракой (на CK — ДО ульта!) и выключай сразу после драки, когда в безопасности",
+    "needs_review": false
+  },
+  "assault": {
+    "id": "assault",
+    "opendota_id": 112,
+    "name_en": "Assault Cuirass",
+    "name_ru": "Кираса (Assault Cuirass)",
+    "category": "aura",
+    "is_major": true,
+    "aliases": [
+      "кираса",
+      "ассаулт",
+      "ac",
+      "assault cuirass"
+    ],
+    "counters_tags": [
+      "физ_урон",
+      "много_хп_броня"
+    ],
+    "purpose": "Даёт броню и скорость атаки всей команде, одновременно снижая броню врагам и их вышкам",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "basher": {
+    "id": "basher",
+    "opendota_id": 143,
+    "name_en": "Skull Basher",
+    "name_ru": "Башер (Skull Basher)",
+    "category": "damage",
+    "is_major": true,
+    "aliases": [
+      "башер",
+      "скалл башер",
+      "basher",
+      "skull basher"
+    ],
+    "counters_tags": [
+      "эскейп"
+    ],
+    "purpose": "Даёт шанс оглушить врага при атаке (пробивает BKB!); основа для Abyssal Blade",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "belt_of_strength": {
+    "id": "belt_of_strength",
+    "opendota_id": 17,
+    "name_en": "Belt of Strength",
+    "name_ru": "Пояс силы (Belt of Strength)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "пояс силы",
+      "белт оф стренж",
+      "belt of strength"
+    ],
+    "counters_tags": [],
+    "purpose": "Базовый компонент на +6 к силе для Power Treads, Sange, Basher и Drum of Endurance",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "berserkers_sabatons": {
+    "id": "berserkers_sabatons",
+    "opendota_id": 1953,
+    "name_en": "Sabatons of Mordiggian",
+    "name_ru": "Сабатоны Мордиггиана",
+    "category": "upgrade",
+    "is_major": true,
+    "aliases": [
+      "сабатоны",
+      "сабатоны мордиггиана",
+      "sabatons of mordiggian",
+      "berserkers sabatons"
+    ],
+    "counters_tags": [],
+    "purpose": "Лейтовое улучшение ветки Armlet для силовиков с усиленным боевым эффектом (уточни детали в патче)",
+    "active_tip": "Включай перед дракой для максимального урона и живучести, следи за расходом HP",
+    "needs_review": true
+  },
+  "bfury": {
+    "id": "bfury",
+    "opendota_id": 145,
+    "name_en": "Battle Fury",
+    "name_ru": "БФ (Battle Fury)",
+    "category": "damage",
+    "is_major": true,
+    "aliases": [
+      "бф",
+      "bf",
+      "баттл фури",
+      "батлфури",
+      "battle fury",
+      "bfury"
+    ],
+    "counters_tags": [
+      "иллюзии",
+      "пуш_и_саммоны"
+    ],
+    "purpose": "Главный слот на быстрый фарм и сплеш для ближних керри (AM, PA, Juggernaut, Ursa, Troll)",
+    "active_tip": "Используй активку, чтобы мгновенно срубать деревья Фуриона (Sprout) и варды",
+    "needs_review": false
+  },
+  "black_king_bar": {
+    "id": "black_king_bar",
+    "opendota_id": 116,
+    "name_en": "Black King Bar",
+    "name_ru": "БКБ (Black King Bar)",
+    "category": "defense",
+    "is_major": true,
+    "aliases": [
+      "бкб",
+      "bkb",
+      "блэк кинг бар",
+      "аватар",
+      "black king bar"
+    ],
+    "counters_tags": [
+      "маг_прокаст",
+      "массовый_контроль",
+      "точечный_контроль",
+      "сайленс_и_рут",
+      "взрывной_берст",
+      "глобалка",
+      "манадрейн"
+    ],
+    "purpose": "Главный защитный слот коров: снимает дебаффы, режет маг-урон и блокирует почти весь контроль",
+    "active_tip": "Нажимай заранее в начале драки или перед вражеским прокастом, а не на 10% здоровья",
+    "needs_review": false
+  },
+  "blade_mail": {
+    "id": "blade_mail",
+    "opendota_id": 127,
+    "name_en": "Blade Mail",
+    "name_ru": "Блейдмейл (Обратка)",
+    "category": "defense",
+    "is_major": true,
+    "aliases": [
+      "бм",
+      "блейдмейл",
+      "бмка",
+      "обратка",
+      "шипы",
+      "blade mail"
+    ],
+    "counters_tags": [
+      "физ_урон",
+      "взрывной_берст"
+    ],
+    "purpose": "Возвращает большую часть входящего урона обратно атакующему врагу",
+    "active_tip": "Включай перед врывом (Axe, LC, Centaur) или прямо в момент вражеского фокуса",
+    "needs_review": false
+  },
+  "blade_of_alacrity": {
+    "id": "blade_of_alacrity",
+    "opendota_id": 22,
+    "name_en": "Blade of Alacrity",
+    "name_ru": "Клинок ловкости (Blade of Alacrity)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "клинок ловкости",
+      "блейд оф алакрити",
+      "blade of alacrity"
+    ],
+    "counters_tags": [],
+    "purpose": "Компонент на +10 к ловкости для Yasha, Diffusal Blade и Aghanim's Scepter",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "blades_of_attack": {
+    "id": "blades_of_attack",
+    "opendota_id": 2,
+    "name_en": "Blades of Attack",
+    "name_ru": "Когти атаки (Blades of Attack)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "когти атаки",
+      "блейдс оф атак",
+      "blades of attack"
+    ],
+    "counters_tags": [],
+    "purpose": "Дешёвый компонент на урон с руки; собирается в Phase Boots, Falcon Blade и Armlet",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "blight_stone": {
+    "id": "blight_stone",
+    "opendota_id": 240,
+    "name_en": "Orb of Blight",
+    "name_ru": "Блайт Стоун (Orb of Blight)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "блайт",
+      "блайт стоун",
+      "орб оф блайт",
+      "blight stone",
+      "orb of blight"
+    ],
+    "counters_tags": [],
+    "purpose": "Дешёвый ранний компонент на снижение брони цели; собирается в Desolator",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "blink": {
+    "id": "blink",
+    "opendota_id": 1,
+    "name_en": "Blink Dagger",
+    "name_ru": "Блинк (Blink Dagger)",
+    "category": "mobility",
+    "is_major": true,
+    "aliases": [
+      "блинк",
+      "дагер",
+      "даггер",
+      "blink",
+      "blink dagger"
+    ],
+    "counters_tags": [],
+    "purpose": "Мгновенный телепорт на дистанцию — главный предмет для инициации и мобильности",
+    "active_tip": "Прыгай на тонкого врага (Sniper, Dazzle, Oracle) до того, как получишь урон — урон от врага вешает 3-секундный кулдаун",
+    "needs_review": false
+  },
+  "blitz_knuckles": {
+    "id": "blitz_knuckles",
+    "opendota_id": 485,
+    "name_en": "Blitz Knuckles",
+    "name_ru": "Блиц Наклз",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "блиц наклз",
+      "кастет",
+      "blitz knuckles"
+    ],
+    "counters_tags": [],
+    "purpose": "Компонент на скорость атаки для Monkey King Bar, Orchid, Shadow Blade и Witch Blade",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "blood_grenade": {
+    "id": "blood_grenade",
+    "opendota_id": 1123,
+    "name_en": "Blood Grenade",
+    "name_ru": "Граната (Blood Grenade)",
+    "category": "consumable",
+    "is_major": true,
+    "aliases": [
+      "граната",
+      "блад гренейд",
+      "blood grenade"
+    ],
+    "counters_tags": [],
+    "purpose": "Дешёвый стартовый предмет на линию для замедления и первого убийства",
+    "active_tip": "Кидай в убегающего врага на 1–3 уровне вместе с замедлением или станом союзника",
+    "needs_review": false
+  },
+  "bloodslinger": {
+    "id": "bloodslinger",
+    "opendota_id": 1942,
+    "name_en": "Bloodslinger",
+    "name_ru": "Бладслингер",
+    "category": "early",
+    "is_major": true,
+    "aliases": [
+      "бладслингер",
+      "bloodslinger"
+    ],
+    "counters_tags": [],
+    "purpose": "Ранний агрессивный предмет на базе Blood Grenade для замедления и урона на линии и ганках",
+    "active_tip": "Кидай в цель при нападении на линии, чтобы не отпустить врага (уточни детали в патче)",
+    "needs_review": true
+  },
+  "bloodstone": {
+    "id": "bloodstone",
+    "opendota_id": 121,
+    "name_en": "Bloodstone",
+    "name_ru": "Бладстоун (Bloodstone)",
+    "category": "magic",
+    "is_major": true,
+    "aliases": [
+      "бладстоун",
+      "бладстон",
+      "bloodstone"
+    ],
+    "counters_tags": [],
+    "purpose": "Огромный магический вампиризм и радиус способностей для героев с постоянным AoE-уроном (Leshrac, Bristleback)",
+    "active_tip": "Включай в центре врагов, когда наносишь много урона скиллами и тебя фокусят",
+    "needs_review": false
+  },
+  "bloodthorn": {
+    "id": "bloodthorn",
+    "opendota_id": 250,
+    "name_en": "Bloodthorn",
+    "name_ru": "Бладторн (Bloodthorn)",
+    "category": "damage",
+    "is_major": true,
+    "aliases": [
+      "бладторн",
+      "торн",
+      "bloodthorn"
+    ],
+    "counters_tags": [
+      "эскейп",
+      "уклон_миссы",
+      "много_хп_броня"
+    ],
+    "purpose": "Улучшение Орчида: сайленс, сквозные удары без промахов по уклонению и огромный дополнительный маг-урон",
+    "active_tip": "Вешай на цель после того, как она потратила BKB или Manta Style",
+    "needs_review": false
+  },
+  "boots": {
+    "id": "boots",
+    "opendota_id": 29,
+    "name_en": "Boots of Speed",
+    "name_ru": "Сапог (Boots of Speed)",
+    "category": "boots",
+    "is_major": true,
+    "aliases": [
+      "сапог",
+      "ботинок",
+      "бутс",
+      "boots",
+      "boots of speed"
+    ],
+    "counters_tags": [],
+    "purpose": "Базовая скорость передвижения — обязательная покупка в первые 5–7 минут на любом герое",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "boots_of_bearing": {
+    "id": "boots_of_bearing",
+    "opendota_id": 931,
+    "name_en": "Boots of Bearing",
+    "name_ru": "Бутс оф Биринг (Барабаны-ботинок)",
+    "category": "boots",
+    "is_major": true,
+    "aliases": [
+      "биринг",
+      "бутс оф биринг",
+      "boots of bearing"
+    ],
+    "counters_tags": [
+      "массовый_контроль",
+      "пуш_и_саммоны"
+    ],
+    "purpose": "Улучшение Транквил и Барабанов: даёт команде скорость атаки и иммунитет к замедлениям",
+    "active_tip": "Нажимай в начале командной драки или когда команда уходит от сильных замедлений",
+    "needs_review": false
+  },
+  "boots_of_elves": {
+    "id": "boots_of_elves",
+    "opendota_id": 18,
+    "name_en": "Band of Elvenskin",
+    "name_ru": "Эльвенскин (Band of Elvenskin)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "эльвенскин",
+      "эливенскин",
+      "band of elvenskin"
+    ],
+    "counters_tags": [],
+    "purpose": "Базовый компонент на +6 к ловкости для Power Treads, Yasha и Dragon Lance",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "bottle": {
+    "id": "bottle",
+    "opendota_id": 41,
+    "name_en": "Bottle",
+    "name_ru": "Боттл",
+    "category": "consumable",
+    "is_major": true,
+    "aliases": [
+      "боттл",
+      "ботл",
+      "бутылка",
+      "bottle"
+    ],
+    "counters_tags": [],
+    "purpose": "Главный предмет мидера для бесконечного HP/маны и хранения рун из реки",
+    "active_tip": "Забирай руны воды на 2/4 минуте и руны усиления с 6-й, чтобы бесплатно наполнять заряды",
+    "needs_review": false
+  },
+  "bracer": {
+    "id": "bracer",
+    "opendota_id": 73,
+    "name_en": "Bracer",
+    "name_ru": "Брейсер (Bracer)",
+    "category": "early",
+    "is_major": true,
+    "aliases": [
+      "брейсер",
+      "брасер",
+      "bracer"
+    ],
+    "counters_tags": [],
+    "purpose": "Дешёвый стартовый слот на силу, HP и урон — помогает силовикам и саппортам уверенно стоять линию",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "branches": {
+    "id": "branches",
+    "opendota_id": 16,
+    "name_en": "Iron Branch",
+    "name_ru": "Ветка (Iron Branch)",
+    "category": "consumable",
+    "is_major": false,
+    "aliases": [
+      "ветка",
+      "веточка",
+      "iron branch",
+      "gg branch"
+    ],
+    "counters_tags": [],
+    "purpose": "Самые выгодные статы за 55 золота на старте; апается в Magic Wand",
+    "active_tip": "Можно посадить дерево и съесть его через Tango ради двойной длительности хила",
+    "needs_review": false
+  },
+  "broadsword": {
+    "id": "broadsword",
+    "opendota_id": 3,
+    "name_en": "Broadsword",
+    "name_ru": "Бродсворд",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "бродсворд",
+      "широкий меч",
+      "broadsword"
+    ],
+    "counters_tags": [],
+    "purpose": "Компонент на урон с руки для Battle Fury, Crystalys, Blade Mail и Shadow Blade",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "buckler": {
+    "id": "buckler",
+    "opendota_id": 86,
+    "name_en": "Buckler",
+    "name_ru": "Баклер (Buckler)",
+    "category": "early",
+    "is_major": false,
+    "aliases": [
+      "баклер",
+      "buckler"
+    ],
+    "counters_tags": [
+      "физ_урон"
+    ],
+    "purpose": "Дешёвая ранняя аура брони для линии; собирается в Mekansm, Vladmir или Assault Cuirass",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "butterfly": {
+    "id": "butterfly",
+    "opendota_id": 139,
+    "name_en": "Butterfly",
+    "name_ru": "Бабочка (Butterfly)",
+    "category": "damage",
+    "is_major": true,
+    "aliases": [
+      "бабочка",
+      "батерфляй",
+      "баттерфляй",
+      "butterfly"
+    ],
+    "counters_tags": [
+      "физ_урон"
+    ],
+    "purpose": "Огромная ловкость, броня, скорость атаки и 35% уклонения — мощный лейт-слот ловкачей против физ-урона",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "caduceus": {
+    "id": "caduceus",
+    "opendota_id": 1955,
+    "name_en": "Caduceus",
+    "name_ru": "Кадуцей (Caduceus)",
+    "category": "utility",
+    "is_major": true,
+    "aliases": [
+      "кадуцей",
+      "кадуцеус",
+      "caduceus"
+    ],
+    "counters_tags": [
+      "сайленс_и_рут",
+      "точечный_контроль"
+    ],
+    "purpose": "Лейтовое улучшение Force Staff с усилением заклинаний для саппортов и магов",
+    "active_tip": "Толкай себя или союзника из-под фокуса, параллельно усиливая свои направленные скиллы (уточни в патче)",
+    "needs_review": true
+  },
+  "chainmail": {
+    "id": "chainmail",
+    "opendota_id": 4,
+    "name_en": "Chainmail",
+    "name_ru": "Кольчуга (Chainmail)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "кольчуга",
+      "чейнмейл",
+      "chainmail"
+    ],
+    "counters_tags": [
+      "физ_урон"
+    ],
+    "purpose": "Дешёвый компонент на +4 к броне для Phase Boots, Blade Mail и Witch Blade",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "chasm_stone": {
+    "id": "chasm_stone",
+    "opendota_id": 1872,
+    "name_en": "Chasm Stone",
+    "name_ru": "Чазм Стоун",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "чазм стоун",
+      "chasm stone"
+    ],
+    "counters_tags": [],
+    "purpose": "Новый компонент для сборки магических/утилитарных артефактов (уточни рецепты в патче)",
+    "active_tip": "",
+    "needs_review": true
+  },
+  "cheese": {
+    "id": "cheese",
+    "opendota_id": 33,
+    "name_en": "Cheese",
+    "name_ru": "Сыр",
+    "category": "consumable",
+    "is_major": true,
+    "aliases": [
+      "сыр",
+      "cheese"
+    ],
+    "counters_tags": [],
+    "purpose": "Награда со 2+ Рошана: мгновенно восстанавливает огромный запас здоровья и маны",
+    "active_tip": "Держи в активном слоте (не в рюкзаке!) и жми в драке, когда просел по HP",
+    "needs_review": false
+  },
+  "circlet": {
+    "id": "circlet",
+    "opendota_id": 20,
+    "name_en": "Circlet",
+    "name_ru": "Цирклетка (Circlet)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "цирклетка",
+      "цирклет",
+      "диадема малая",
+      "circlet"
+    ],
+    "counters_tags": [],
+    "purpose": "Дешёвый стартовый компонент на +2 ко всем статам; собирается в Bracer, Wraith Band, Null Talisman и Urn",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "clarity": {
+    "id": "clarity",
+    "opendota_id": 38,
+    "name_en": "Clarity",
+    "name_ru": "Кларити",
+    "category": "consumable",
+    "is_major": true,
+    "aliases": [
+      "кларити",
+      "клара",
+      "clarity"
+    ],
+    "counters_tags": [],
+    "purpose": "Дёшево восстанавливает ману во время фарма леса или между драками",
+    "active_tip": "Нажимай в безопасности — урон от вражеского героя или Рошана сбивает реген",
+    "needs_review": false
+  },
+  "claymore": {
+    "id": "claymore",
+    "opendota_id": 5,
+    "name_en": "Claymore",
+    "name_ru": "Клеймор (Claymore)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "клеймор",
+      "кляймор",
+      "claymore"
+    ],
+    "counters_tags": [],
+    "purpose": "Компонент на чистый урон с руки для Battle Fury, Butterfly и Shadow Blade",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "cloak": {
+    "id": "cloak",
+    "opendota_id": 31,
+    "name_en": "Cloak",
+    "name_ru": "Клока (Cloak)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "клока",
+      "плащик",
+      "cloak"
+    ],
+    "counters_tags": [
+      "маг_прокаст"
+    ],
+    "purpose": "Доступное сопротивление магии (+20%) на ранней стадии; собирается в Glimmer Cape, Pipe, Eternal Shroud и Mage Slayer",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "consecrated_wraps": {
+    "id": "consecrated_wraps",
+    "opendota_id": 1854,
+    "name_en": "Consecrated Wraps",
+    "name_ru": "Консекрейтед Рэпс",
+    "category": "defense",
+    "is_major": true,
+    "aliases": [
+      "консекрейтед рэпс",
+      "обмотки",
+      "consecrated wraps"
+    ],
+    "counters_tags": [
+      "маг_прокаст",
+      "хил_и_реген"
+    ],
+    "purpose": "Защитный предмет с сопротивлением магии и эффектом Hallowed для живучих героев и саппортов",
+    "active_tip": "Используй для повышения выживаемости в затяжных драках (уточни детали в текущем патче)",
+    "needs_review": true
+  },
+  "cornucopia": {
+    "id": "cornucopia",
+    "opendota_id": 1125,
+    "name_en": "Cornucopia",
+    "name_ru": "Рог изобилия (Cornucopia)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "рог изобилия",
+      "корнукопия",
+      "cornucopia"
+    ],
+    "counters_tags": [],
+    "purpose": "Удобный ранний реген HP, маны и чуть урона для фарма; собирается в Battle Fury, Linken's Sphere, Refresher и Lotus Orb",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "crellas_crozier": {
+    "id": "crellas_crozier",
+    "opendota_id": 1856,
+    "name_en": "Crella's Crozier",
+    "name_ru": "Посох Креллы (Crella's Crozier)",
+    "category": "magic",
+    "is_major": true,
+    "aliases": [
+      "посох креллы",
+      "крелла",
+      "crellas crozier"
+    ],
+    "counters_tags": [
+      "много_хп_броня"
+    ],
+    "purpose": "Артефакт для магов и ауровиков с ослабляющей аурой и активной способностью",
+    "active_tip": "Применяй в командной драке по скоплению врагов (уточни детали в текущем патче)",
+    "needs_review": true
+  },
+  "crimson_guard": {
+    "id": "crimson_guard",
+    "opendota_id": 242,
+    "name_en": "Crimson Guard",
+    "name_ru": "Кримсон (Crimson Guard)",
+    "category": "aura",
+    "is_major": true,
+    "aliases": [
+      "кримсон",
+      "кримзон",
+      "crimson",
+      "crimson guard"
+    ],
+    "counters_tags": [
+      "физ_урон",
+      "иллюзии",
+      "пуш_и_саммоны"
+    ],
+    "purpose": "Срезает физический урон от иллюзий, саммонов и быстрых тычек по всей команде и вышкам",
+    "active_tip": "Включай в начале драки против PL, Naga, Brood, Lycan, Windranger или при защите базы",
+    "needs_review": false
+  },
+  "crown": {
+    "id": "crown",
+    "opendota_id": 261,
+    "name_en": "Crown",
+    "name_ru": "Корона (Crown)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "корона",
+      "краун",
+      "crown"
+    ],
+    "counters_tags": [],
+    "purpose": "Компонент на +4 ко всем атрибутам для Rod of Atos, Veil of Discord, Solar Crest и Spirit Vessel",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "cyclone": {
+    "id": "cyclone",
+    "opendota_id": 100,
+    "name_en": "Eul's Scepter of Divinity",
+    "name_ru": "Еул (Ветра)",
+    "category": "utility",
+    "is_major": true,
+    "aliases": [
+      "еул",
+      "юл",
+      "ветра",
+      "eul",
+      "euls scepter",
+      "cyclone"
+    ],
+    "counters_tags": [
+      "сайленс_и_рут",
+      "сильные_баффы"
+    ],
+    "purpose": "Поднимает тебя (снимая дебаффы и спасая от урона) или врага (сбивая ТП, ульты и баффы) в вихрь",
+    "active_tip": "Двойной клик спасает от сайленса, Blade Mail Акса или ульта Урсы/Тролля; на врага — для сбития каста",
+    "needs_review": false
+  },
+  "dagon": {
+    "id": "dagon",
+    "opendota_id": 104,
+    "name_en": "Dagon",
+    "name_ru": "Дагон (Dagon)",
+    "category": "magic",
+    "is_major": true,
+    "aliases": [
+      "дагон",
+      "дагон 5",
+      "dagon"
+    ],
+    "counters_tags": [
+      "иллюзии"
+    ],
+    "purpose": "Мгновенный магический взрыв по одной цели + маг-вампиризм; мгновенно уничтожает иллюзии и крипов",
+    "active_tip": "Используй для быстрого добивания тонких героев (Nyx, Pugna, Necrophos) или сбития Linken's Sphere",
+    "needs_review": false
+  },
+  "demon_edge": {
+    "id": "demon_edge",
+    "opendota_id": 51,
+    "name_en": "Demon Edge",
+    "name_ru": "Демон Эдж",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "демон эдж",
+      "демонедж",
+      "demon edge"
+    ],
+    "counters_tags": [],
+    "purpose": "Сильный компонент на урон из потайной лавки для Daedalus, Monkey King Bar и Divine Rapier",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "desolator": {
+    "id": "desolator",
+    "opendota_id": 168,
+    "name_en": "Desolator",
+    "name_ru": "Дезоль (Desolator)",
+    "category": "damage",
+    "is_major": true,
+    "aliases": [
+      "дезоль",
+      "дезолятор",
+      "deso",
+      "desolator"
+    ],
+    "counters_tags": [
+      "много_хп_броня"
+    ],
+    "purpose": "Снижает броню врагов и вышек при каждой атаке и копит урон за убийства — отлично для быстрого темпа",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "devastator": {
+    "id": "devastator",
+    "opendota_id": 1806,
+    "name_en": "Parasma",
+    "name_ru": "Паразма (Parasma)",
+    "category": "magic",
+    "is_major": true,
+    "aliases": [
+      "паразма",
+      "парасма",
+      "parasma",
+      "devastator"
+    ],
+    "counters_tags": [
+      "уклон_миссы"
+    ],
+    "purpose": "Лейтовое улучшение Witch Blade: сильно режет врагу сопротивление магии с каждой атаки",
+    "active_tip": "Бей главную цель перед тем, как в неё полетят твои и союзные магические скиллы",
+    "needs_review": false
+  },
+  "diadem": {
+    "id": "diadem",
+    "opendota_id": 1122,
+    "name_en": "Diadem",
+    "name_ru": "Диадема (Diadem)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "диадема",
+      "diadem"
+    ],
+    "counters_tags": [],
+    "purpose": "Компонент на +6 ко всем статам для Dagon, Phylactery, Harpoon и Helm of the Dominator",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "diffusal_blade": {
+    "id": "diffusal_blade",
+    "opendota_id": 174,
+    "name_en": "Diffusal Blade",
+    "name_ru": "Диффуза (Diffusal Blade)",
+    "category": "damage",
+    "is_major": true,
+    "aliases": [
+      "диффуза",
+      "дифуза",
+      "диффуз",
+      "diffusal",
+      "diffusal blade"
+    ],
+    "counters_tags": [],
+    "purpose": "Выжигает ману врагам с каждой атаки (и иллюзий!) и замедляет цель; лучший слот против Medusa и WK",
+    "active_tip": "Нажимай активное замедление на убегающего врага, чтобы не отпустить его",
+    "needs_review": false
+  },
+  "disperser": {
+    "id": "disperser",
+    "opendota_id": 1097,
+    "name_en": "Disperser",
+    "name_ru": "Дисперсер",
+    "category": "damage",
+    "is_major": true,
+    "aliases": [
+      "дисперсер",
+      "disperser"
+    ],
+    "counters_tags": [
+      "сайленс_и_рут",
+      "сильные_баффы"
+    ],
+    "purpose": "Улучшение Диффузов: выжигает ману, снимает дебаффы с себя/союзника и даёт максимальное ускорение",
+    "active_tip": "Жми на себя для снятия сайленса/рута и ускорения, либо на врага для сильного замедления",
+    "needs_review": false
+  },
+  "dragon_lance": {
+    "id": "dragon_lance",
+    "opendota_id": 236,
+    "name_en": "Dragon Lance",
+    "name_ru": "Драгон Лэнс (Пика-основа)",
+    "category": "damage",
+    "is_major": true,
+    "aliases": [
+      "драгон лэнс",
+      "драгон ленс",
+      "лэнс",
+      "dragon lance"
+    ],
+    "counters_tags": [],
+    "purpose": "Увеличивает дальность атаки и даёт много ловкости и HP за 2000 золота; апается в Hurricane Pike",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "dust": {
+    "id": "dust",
+    "opendota_id": 40,
+    "name_en": "Dust of Appearance",
+    "name_ru": "Дасты",
+    "category": "detection",
+    "is_major": true,
+    "aliases": [
+      "дасты",
+      "даст",
+      "пыль",
+      "просвет",
+      "dust",
+      "dust of appearance"
+    ],
+    "counters_tags": [
+      "инвиз"
+    ],
+    "purpose": "Раскрывает и замедляет невидимых врагов вокруг тебя",
+    "active_tip": "Нажимай в момент начала драки против инвизников или сразу, когда враг ушёл в невидимость",
+    "needs_review": false
+  },
+  "eagle": {
+    "id": "eagle",
+    "opendota_id": 52,
+    "name_en": "Eaglesong",
+    "name_ru": "Иглсонг (Eaglesong)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "иглсонг",
+      "игл",
+      "eaglesong"
+    ],
+    "counters_tags": [],
+    "purpose": "Крупный компонент на +25 ловкости из потайной лавки для Butterfly, Swift Blink и Disperser",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "echo_sabre": {
+    "id": "echo_sabre",
+    "opendota_id": 252,
+    "name_en": "Echo Sabre",
+    "name_ru": "Сабля (Echo Sabre)",
+    "category": "damage",
+    "is_major": true,
+    "aliases": [
+      "сабля",
+      "эхо сабля",
+      "echo sabre"
+    ],
+    "counters_tags": [],
+    "purpose": "Ближним корам даёт двойной удар с замедлением, силу и реген маны; улучшается в Harpoon",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "enchanted_mango": {
+    "id": "enchanted_mango",
+    "opendota_id": 216,
+    "name_en": "Enchanted Mango",
+    "name_ru": "Манго",
+    "category": "consumable",
+    "is_major": false,
+    "aliases": [
+      "манго",
+      "mango",
+      "enchanted mango"
+    ],
+    "counters_tags": [
+      "манадрейн"
+    ],
+    "purpose": "Мгновенно заливает порцию маны на один срочный скилл",
+    "active_tip": "Съешь прямо в драке, когда не хватает маны на стан или ульт",
+    "needs_review": false
+  },
+  "energy_booster": {
+    "id": "energy_booster",
+    "opendota_id": 59,
+    "name_en": "Energy Booster",
+    "name_ru": "Энерджи Бустер",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "энерджи бустер",
+      "синий шар",
+      "energy booster"
+    ],
+    "counters_tags": [],
+    "purpose": "Компонент на +250 к мане из потайной лавки для Aether Lens, Lotus Orb, Soul Booster и Aeon Disk",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "essence_distiller": {
+    "id": "essence_distiller",
+    "opendota_id": 1852,
+    "name_en": "Essence Distiller",
+    "name_ru": "Эссенс Дистиллер",
+    "category": "utility",
+    "is_major": true,
+    "aliases": [
+      "дистиллер",
+      "эссенс дистиллер",
+      "essence distiller"
+    ],
+    "counters_tags": [],
+    "purpose": "Ранне-мидгеймовый предмет ветки зарядов (Soul Release) для активных роумерови саппортов",
+    "active_tip": "Накапливай заряды за фраги и применяй в драке для урона или поддержки (уточни в патче)",
+    "needs_review": true
+  },
+  "eternal_shroud": {
+    "id": "eternal_shroud",
+    "opendota_id": 692,
+    "name_en": "Eternal Shroud",
+    "name_ru": "Шрауд (Eternal Shroud)",
+    "category": "defense",
+    "is_major": true,
+    "aliases": [
+      "шрауд",
+      "этернал шрауд",
+      "eternal shroud"
+    ],
+    "counters_tags": [
+      "маг_прокаст"
+    ],
+    "purpose": "Сильный личный слот против магов: даёт огромный маг-резист, HP и восстанавливает ману от маг-урона",
+    "active_tip": "Работает пассивно — отлично сидит на танках и фронтовиках (Pudge, Bristleback, Necro, Leshrac)",
+    "needs_review": false
+  },
+  "ethereal_blade": {
+    "id": "ethereal_blade",
+    "opendota_id": 176,
+    "name_en": "Ethereal Blade",
+    "name_ru": "Эзериал (Ethereal Blade)",
+    "category": "magic",
+    "is_major": true,
+    "aliases": [
+      "эзериал",
+      "еблейд",
+      "еб",
+      "eblade",
+      "ethereal blade"
+    ],
+    "counters_tags": [
+      "физ_урон"
+    ],
+    "purpose": "Улучшение Ghost Scepter: кидается на врага (усиливает маг-урон и запрещает бить) или на союзника для сейва от физ-урона",
+    "active_tip": "На врага — перед магическим прокастом; на союзного кора — чтобы спасти его от PA, Ursa или Дуэли",
+    "needs_review": false
+  },
+  "faerie_fire": {
+    "id": "faerie_fire",
+    "opendota_id": 237,
+    "name_en": "Faerie Fire",
+    "name_ru": "Фейрик",
+    "category": "consumable",
+    "is_major": false,
+    "aliases": [
+      "фейрик",
+      "ферик",
+      "faerie fire"
+    ],
+    "counters_tags": [],
+    "purpose": "Даёт чуть урона на линии и мгновенно спасает небольшим хилом в критический момент",
+    "active_tip": "Нажимай в последний момент размена 1 на 1, чтобы пережить финальную тычку",
+    "needs_review": false
+  },
+  "falcon_blade": {
+    "id": "falcon_blade",
+    "opendota_id": 596,
+    "name_en": "Falcon Blade",
+    "name_ru": "Фалькон Блейд",
+    "category": "early",
+    "is_major": true,
+    "aliases": [
+      "фалькон",
+      "фалкон",
+      "фалькон блейд",
+      "falcon blade"
+    ],
+    "counters_tags": [],
+    "purpose": "Дешёвый ранний слот на HP, урон и реген маны для активных коров (Weaver, Razor, Gyro, Sniper)",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "famango": {
+    "id": "famango",
+    "opendota_id": 4204,
+    "name_en": "Healing Lotus",
+    "name_ru": "Лотус (исцеляющий)",
+    "category": "consumable",
+    "is_major": false,
+    "aliases": [
+      "цветок лотуса",
+      "хилинг лотус",
+      "healing lotus",
+      "famango"
+    ],
+    "counters_tags": [],
+    "purpose": "Бесплатный цветок из пруда на краю линии — мгновенно лечит HP и ману",
+    "active_tip": "Забирай каждые 3 минуты в пруду на боковой линии и съедай прямо в драке",
+    "needs_review": false
+  },
+  "flask": {
+    "id": "flask",
+    "opendota_id": 39,
+    "name_en": "Healing Salve",
+    "name_ru": "Фласка (Сальва)",
+    "category": "consumable",
+    "is_major": true,
+    "aliases": [
+      "фласка",
+      "сальва",
+      "хилка",
+      "salve",
+      "healing salve"
+    ],
+    "counters_tags": [],
+    "purpose": "Быстро восстанавливает много здоровья на линии",
+    "active_tip": "Отойди подальше от врагов и крипов перед нажатием — урон от вражеского героя сбивает хил",
+    "needs_review": false
+  },
+  "fluffy_hat": {
+    "id": "fluffy_hat",
+    "opendota_id": 593,
+    "name_en": "Fluffy Hat",
+    "name_ru": "Флаффи Хэт (Шапка на ХП)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "флаффи хэт",
+      "шапка",
+      "fluffy hat"
+    ],
+    "counters_tags": [],
+    "purpose": "Дешёвые +125 к здоровью для выживаемости на линии; собирается в Force Staff, Falcon Blade, Pavise и Orb of Corrosion",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "force_staff": {
+    "id": "force_staff",
+    "opendota_id": 102,
+    "name_en": "Force Staff",
+    "name_ru": "Форс Стафф",
+    "category": "utility",
+    "is_major": true,
+    "aliases": [
+      "фс",
+      "форс",
+      "форсик",
+      "форс стафф",
+      "force staff"
+    ],
+    "counters_tags": [
+      "сайленс_и_рут",
+      "точечный_контроль",
+      "массовый_контроль",
+      "бкб_контроль",
+      "манадрейн",
+      "глобалка"
+    ],
+    "purpose": "Толкает тебя, союзника или врага вперёд — спасает из рутов, тучки Рики, когов и ультов",
+    "active_tip": "Двойной клик толкает тебя вперёд; в драке выталкивай союзного кора из-под фокуса",
+    "needs_review": false
+  },
+  "gauntlets": {
+    "id": "gauntlets",
+    "opendota_id": 13,
+    "name_en": "Gauntlets of Strength",
+    "name_ru": "Перчатки силы",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "перчатки силы",
+      "гаунтлеты",
+      "gauntlets of strength"
+    ],
+    "counters_tags": [],
+    "purpose": "Стартовый компонент на +3 силы для Bracer и Soul Ring",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "gem": {
+    "id": "gem",
+    "opendota_id": 30,
+    "name_en": "Gem of True Sight",
+    "name_ru": "Гем",
+    "category": "detection",
+    "is_major": true,
+    "aliases": [
+      "гем",
+      "трусайт",
+      "gem",
+      "gem of true sight"
+    ],
+    "counters_tags": [
+      "инвиз"
+    ],
+    "purpose": "Постоянно раскрывает всех невидимых врагов и варды вокруг носителя",
+    "active_tip": "Покупай в мидгейме на живучего героя и не ходи один — при смерти Гем выпадает",
+    "needs_review": false
+  },
+  "ghost": {
+    "id": "ghost",
+    "opendota_id": 37,
+    "name_en": "Ghost Scepter",
+    "name_ru": "Гост (Ghost Scepter)",
+    "category": "defense",
+    "is_major": true,
+    "aliases": [
+      "гост",
+      "гост скипетр",
+      "астрал",
+      "ghost",
+      "ghost scepter"
+    ],
+    "counters_tags": [
+      "физ_урон",
+      "взрывной_берст",
+      "манадрейн"
+    ],
+    "purpose": "Делает тебя полностью неуязвимым к физическим атакам на 4 секунды (но усиливает маг-урон)",
+    "active_tip": "Нажимай сразу, когда на тебя прыгнул вражеский керри (PA, Ursa, Juggernaut, Clinkz)",
+    "needs_review": false
+  },
+  "glimmer_cape": {
+    "id": "glimmer_cape",
+    "opendota_id": 254,
+    "name_en": "Glimmer Cape",
+    "name_ru": "Глиммер (Glimmer Cape)",
+    "category": "defense",
+    "is_major": true,
+    "aliases": [
+      "глиммер",
+      "глимер",
+      "плащ",
+      "glimmer",
+      "glimmer cape"
+    ],
+    "counters_tags": [
+      "маг_прокаст",
+      "взрывной_берст",
+      "глобалка",
+      "точечный_контроль",
+      "массовый_контроль",
+      "бкб_контроль"
+    ],
+    "purpose": "Лучший дешёвый сейв саппорта: даёт щит от магии, ускорение и невидимость себе или союзнику",
+    "active_tip": "Кидай на пойманного союзника или на себя во время каста ульта (CM, Witch Doctor, Bane)",
+    "needs_review": false
+  },
+  "gloves": {
+    "id": "gloves",
+    "opendota_id": 25,
+    "name_en": "Gloves of Haste",
+    "name_ru": "Перчатка скорости (Gloves of Haste)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "перчатка скорости",
+      "глоувс",
+      "gloves of haste"
+    ],
+    "counters_tags": [],
+    "purpose": "Дешёвая скорость атаки на линии; собирается в Power Treads, Hand of Midas и Armlet",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "greater_crit": {
+    "id": "greater_crit",
+    "opendota_id": 141,
+    "name_en": "Daedalus",
+    "name_ru": "Даедалус (Криты)",
+    "category": "damage",
+    "is_major": true,
+    "aliases": [
+      "даедалус",
+      "дедалус",
+      "криты",
+      "буриза",
+      "daedalus"
+    ],
+    "counters_tags": [],
+    "purpose": "Максимальный физический урон с руки за счёт мощных критических ударов",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "guardian_greaves": {
+    "id": "guardian_greaves",
+    "opendota_id": 231,
+    "name_en": "Guardian Greaves",
+    "name_ru": "Гривсы (Guardian Greaves)",
+    "category": "aura",
+    "is_major": true,
+    "aliases": [
+      "гривсы",
+      "грифсы",
+      "guardian greaves",
+      "greaves"
+    ],
+    "counters_tags": [
+      "сайленс_и_рут",
+      "маг_прокаст",
+      "физ_урон"
+    ],
+    "purpose": "Объединяет Арканы и Меку: лечит HP и ману всей команде и снимает с тебя дебаффы (диспел)",
+    "active_tip": "Нажимай, чтобы снять с себя сайленс/рут и вылечить команду в разгар драки",
+    "needs_review": false
+  },
+  "gungir": {
+    "id": "gungir",
+    "opendota_id": 1466,
+    "name_en": "Gleipnir",
+    "name_ru": "Глейпнир (Gleipnir)",
+    "category": "utility",
+    "is_major": true,
+    "aliases": [
+      "глейпнир",
+      "глипнир",
+      "gleipnir",
+      "gungir"
+    ],
+    "counters_tags": [
+      "эскейп",
+      "иллюзии",
+      "пуш_и_саммоны"
+    ],
+    "purpose": "Привязывает всех врагов в области и даёт отличный контроль для попадания скиллами по нескольким целям",
+    "active_tip": "Кидай в группу врагов или в точку, куда бежит подвижный враг, чтобы начать драку",
+    "needs_review": false
+  },
+  "hand_of_midas": {
+    "id": "hand_of_midas",
+    "opendota_id": 65,
+    "name_en": "Hand of Midas",
+    "name_ru": "Мидас (Hand of Midas)",
+    "category": "early",
+    "is_major": true,
+    "aliases": [
+      "мидас",
+      "рука мидаса",
+      "midas",
+      "hand of midas"
+    ],
+    "counters_tags": [
+      "пуш_и_саммоны"
+    ],
+    "purpose": "Ускоряет получение опыта и золота в затяжной игре; мгновенно съедает крупного крипа или саммона",
+    "active_tip": "Не покупай Мидас, если вас уже давят на 15-й минуте! Жми на самого крупного лесного крипа ради опыта",
+    "needs_review": false
+  },
+  "harpoon": {
+    "id": "harpoon",
+    "opendota_id": 939,
+    "name_en": "Harpoon",
+    "name_ru": "Гарпун (Harpoon)",
+    "category": "mobility",
+    "is_major": true,
+    "aliases": [
+      "гарпун",
+      "харпун",
+      "harpoon"
+    ],
+    "counters_tags": [
+      "эскейп"
+    ],
+    "purpose": "Улучшение Сабли: притягивает тебя и врага друг к другу, не давая дальним героям кайтить ближнего кора",
+    "active_tip": "Нажимай на врага с дистанции (Slardar, Night Stalker, Magnus, CK), чтобы мгновенно сблизиться",
+    "needs_review": false
+  },
+  "headdress": {
+    "id": "headdress",
+    "opendota_id": 94,
+    "name_en": "Headdress",
+    "name_ru": "Хеддресс (Headdress)",
+    "category": "early",
+    "is_major": false,
+    "aliases": [
+      "хеддресс",
+      "хедрес",
+      "headdress"
+    ],
+    "counters_tags": [],
+    "purpose": "Дешёвая ранняя аура регена здоровья на линии; собирается в Mekansm, Pipe или Holy Locket",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "heart": {
+    "id": "heart",
+    "opendota_id": 114,
+    "name_en": "Heart of Tarrasque",
+    "name_ru": "Тараска (Heart of Tarrasque)",
+    "category": "defense",
+    "is_major": true,
+    "aliases": [
+      "тараска",
+      "сердце",
+      "харт",
+      "heart",
+      "heart of tarrasque"
+    ],
+    "counters_tags": [
+      "взрывной_берст",
+      "маг_прокаст"
+    ],
+    "purpose": "Огромный запас здоровья и постоянный быстрый реген HP для танков и иллюзионистов (PL, CK, Centaur)",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "heavens_halberd": {
+    "id": "heavens_halberd",
+    "opendota_id": 210,
+    "name_en": "Heaven's Halberd",
+    "name_ru": "Алебарда (Heaven's Halberd)",
+    "category": "defense",
+    "is_major": true,
+    "aliases": [
+      "алебарда",
+      "халберд",
+      "halberd",
+      "heavens halberd"
+    ],
+    "counters_tags": [
+      "физ_урон"
+    ],
+    "purpose": "Запрещает вражескому керри бить с руки (обезоруживание) и даёт выживаемость",
+    "active_tip": "Нажимай на главного физ-кора врага до его BKB или сразу после окончания его BKB",
+    "needs_review": false
+  },
+  "helm_of_iron_will": {
+    "id": "helm_of_iron_will",
+    "opendota_id": 6,
+    "name_en": "Helm of Iron Will",
+    "name_ru": "Шлем железной воли",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "шлем брони",
+      "хелм оф айрон вилл",
+      "helm of iron will"
+    ],
+    "counters_tags": [
+      "физ_урон"
+    ],
+    "purpose": "Даёт броню и реген HP на сложной линии; собирается в Armlet, Helm of the Dominator, Veil и Nullifier",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "helm_of_the_dominator": {
+    "id": "helm_of_the_dominator",
+    "opendota_id": 164,
+    "name_en": "Helm of the Dominator",
+    "name_ru": "Доминатор",
+    "category": "utility",
+    "is_major": true,
+    "aliases": [
+      "доминатор",
+      "домик",
+      "hotd",
+      "helm of the dominator"
+    ],
+    "counters_tags": [],
+    "purpose": "Позволяет приручить сильного лесного крипа (Кентавра, Сатира, Волка) для фарма, пуша и аур",
+    "active_tip": "Приручай крупного лесного крипа и используй его стан/ауру вместе с командой (Lycan, Beastmaster)",
+    "needs_review": false
+  },
+  "helm_of_the_overlord": {
+    "id": "helm_of_the_overlord",
+    "opendota_id": 635,
+    "name_en": "Helm of the Overlord",
+    "name_ru": "Оверлорд (Helm of the Overlord)",
+    "category": "aura",
+    "is_major": true,
+    "aliases": [
+      "оверлорд",
+      "хелм оф оверлорд",
+      "helm of the overlord"
+    ],
+    "counters_tags": [],
+    "purpose": "Улучшение Доминатора: позволяет приручать Древних крипов (Драконов, Големов) для мощного пуша",
+    "active_tip": "Приручай Древнего Гранитного Голема (+HP аура команде) или Чёрного Дракона для осады базы",
+    "needs_review": false
+  },
+  "holy_locket": {
+    "id": "holy_locket",
+    "opendota_id": 269,
+    "name_en": "Holy Locket",
+    "name_ru": "Холи Локет",
+    "category": "utility",
+    "is_major": true,
+    "aliases": [
+      "локет",
+      "холи локет",
+      "holy locket"
+    ],
+    "counters_tags": [],
+    "purpose": "Усиливает всё твоё лечение и позволяет заливать заряды стиков прямо в союзного кора",
+    "active_tip": "Копи заряды и жми на союзного кора (Io, Dazzle, Oracle, Abaddon, Omniknight)",
+    "needs_review": false
+  },
+  "hurricane_pike": {
+    "id": "hurricane_pike",
+    "opendota_id": 263,
+    "name_en": "Hurricane Pike",
+    "name_ru": "Пика (Hurricane Pike)",
+    "category": "mobility",
+    "is_major": true,
+    "aliases": [
+      "пика",
+      "пайк",
+      "харрикейн пайк",
+      "hurricane pike"
+    ],
+    "counters_tags": [
+      "сайленс_и_рут",
+      "точечный_контроль"
+    ],
+    "purpose": "Улучшение Dragon Lance + Force Staff для дальних коров: увеличивает дальность и отталкивает прыгнувшего врага",
+    "active_tip": "Нажми на врага, который прыгнул вплотную (Sniper, Drow, Viper, OD), чтобы отпрыгнуть и дать 4 быстрых выстрела",
+    "needs_review": false
+  },
+  "hydras_breath": {
+    "id": "hydras_breath",
+    "opendota_id": 1858,
+    "name_en": "Hydra's Breath",
+    "name_ru": "Дыхание Гидры (Hydra's Breath)",
+    "category": "damage",
+    "is_major": true,
+    "aliases": [
+      "дыхание гидры",
+      "гидра брес",
+      "hydras breath"
+    ],
+    "counters_tags": [
+      "иллюзии"
+    ],
+    "purpose": "Дорогой боевой артефакт с мульти-атакой/ядом для коров в поздней игре",
+    "active_tip": "Применяй в командной драке по группе врагов (уточни актуальную механику в игре)",
+    "needs_review": true
+  },
+  "hyperstone": {
+    "id": "hyperstone",
+    "opendota_id": 55,
+    "name_en": "Hyperstone",
+    "name_ru": "Гиперстоун (Hyperstone)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "гиперстоун",
+      "гипер",
+      "hyperstone"
+    ],
+    "counters_tags": [],
+    "purpose": "Большая скорость атаки из потайной лавки для Mjollnir, Assault Cuirass и Moon Shard",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "infused_raindrop": {
+    "id": "infused_raindrop",
+    "opendota_id": 265,
+    "name_en": "Infused Raindrops",
+    "name_ru": "Капли (Infused Raindrops)",
+    "category": "defense",
+    "is_major": true,
+    "aliases": [
+      "капли",
+      "рейн дроп",
+      "рейндропы",
+      "raindrops",
+      "infused raindrops"
+    ],
+    "counters_tags": [
+      "маг_прокаст",
+      "глобалка",
+      "взрывной_берст"
+    ],
+    "purpose": "Дёшево блокирует до 6 сильных магических ударов на линии и даёт реген маны — спасает от Zeus, Lina, Lion, Tiny",
+    "active_tip": "Покупай с 3-й минуты против любого мага на линии (работает автоматически)",
+    "needs_review": false
+  },
+  "invis_sword": {
+    "id": "invis_sword",
+    "opendota_id": 152,
+    "name_en": "Shadow Blade",
+    "name_ru": "Лотар (Shadow Blade)",
+    "category": "mobility",
+    "is_major": true,
+    "aliases": [
+      "лотар",
+      "шб",
+      "шадоу блейд",
+      "shadow blade"
+    ],
+    "counters_tags": [],
+    "purpose": "Даёт невидимость для скрытой инициации и внезапных атак; улучшается в Silver Edge",
+    "active_tip": "Используй для захода с фланга на тонкого врага, но помни про вражеские Dust и Sentry",
+    "needs_review": false
+  },
+  "javelin": {
+    "id": "javelin",
+    "opendota_id": 7,
+    "name_en": "Javelin",
+    "name_ru": "Джавелин (Javelin)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "джавелин",
+      "копье",
+      "javelin"
+    ],
+    "counters_tags": [
+      "уклон_миссы"
+    ],
+    "purpose": "Даёт шанс нанести точный бонусный маг-урон сквозь уклонение; собирается в Maelstrom и Monkey King Bar",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "kaya": {
+    "id": "kaya",
+    "opendota_id": 259,
+    "name_en": "Kaya",
+    "name_ru": "Кая (Kaya)",
+    "category": "magic",
+    "is_major": false,
+    "aliases": [
+      "кая",
+      "kaya"
+    ],
+    "counters_tags": [],
+    "purpose": "Усиливает урон от заклинаний и реген маны; апается в Kaya and Sange, Yasha and Kaya или Meteor Hammer",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "kaya_and_sange": {
+    "id": "kaya_and_sange",
+    "opendota_id": 273,
+    "name_en": "Kaya and Sange",
+    "name_ru": "Кая-Саша (Kaya and Sange)",
+    "category": "magic",
+    "is_major": true,
+    "aliases": [
+      "кая саша",
+      "каясаша",
+      "кнс",
+      "kns",
+      "kaya and sange"
+    ],
+    "counters_tags": [
+      "точечный_контроль"
+    ],
+    "purpose": "Плотный слот для боевых магов (Leshrac, Storm, QoP, Timber, Necro): урон спеллов, мана, HP и защита от станов",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "lesser_crit": {
+    "id": "lesser_crit",
+    "opendota_id": 149,
+    "name_en": "Crystalys",
+    "name_ru": "Кристалис (Crystalys)",
+    "category": "damage",
+    "is_major": true,
+    "aliases": [
+      "кристалис",
+      "малые криты",
+      "crystalys"
+    ],
+    "counters_tags": [],
+    "purpose": "Дешёвый источник урона и критов в мидгейме; улучшается в Daedalus или Silver Edge",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "lifesteal": {
+    "id": "lifesteal",
+    "opendota_id": 26,
+    "name_en": "Morbid Mask",
+    "name_ru": "Морбид Маска (Вампиризм)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "морбидка",
+      "морбид маска",
+      "маска вампиризма",
+      "morbid mask"
+    ],
+    "counters_tags": [],
+    "purpose": "Базовый вампиризм с руки для фарма леса; собирается в Mask of Madness, Vladmir и Satanic",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "lotus_orb": {
+    "id": "lotus_orb",
+    "opendota_id": 226,
+    "name_en": "Lotus Orb",
+    "name_ru": "Лотус Орб",
+    "category": "defense",
+    "is_major": true,
+    "aliases": [
+      "лотус",
+      "лотус орб",
+      "lotus",
+      "lotus orb"
+    ],
+    "counters_tags": [
+      "точечный_контроль",
+      "сайленс_и_рут",
+      "бкб_контроль",
+      "манадрейн",
+      "глобалка"
+    ],
+    "purpose": "Даёт броню, снимает дебаффы (диспел) и отражает направленные скиллы врага обратно в него",
+    "active_tip": "Вешай на своего кора перед врывом или когда на него кинули сайленс/замедление",
+    "needs_review": false
+  },
+  "maelstrom": {
+    "id": "maelstrom",
+    "opendota_id": 166,
+    "name_en": "Maelstrom",
+    "name_ru": "Маелшторм (Maelstrom)",
+    "category": "damage",
+    "is_major": true,
+    "aliases": [
+      "маел",
+      "маелшторм",
+      "молния",
+      "maelstrom"
+    ],
+    "counters_tags": [
+      "иллюзии",
+      "пуш_и_саммоны"
+    ],
+    "purpose": "Доступный слот на ускорение фарма за счёт проков цепной молнии; улучшается в Mjollnir или Gleipnir",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "mage_slayer": {
+    "id": "mage_slayer",
+    "opendota_id": 598,
+    "name_en": "Mage Slayer",
+    "name_ru": "Мейдж Слеер (Mage Slayer)",
+    "category": "defense",
+    "is_major": true,
+    "aliases": [
+      "мейдж слеер",
+      "магслеер",
+      "маг слеер",
+      "mage slayer"
+    ],
+    "counters_tags": [
+      "маг_прокаст"
+    ],
+    "purpose": "Даёт маг-резист, реген маны и твоими ударами на 40% режет урон от вражеских заклинаний",
+    "active_tip": "Пассивно работает с каждой тычки — бей в драке вражеского мага (Leshrac, Zeus, Sand King, Ember)",
+    "needs_review": false
+  },
+  "magic_stick": {
+    "id": "magic_stick",
+    "opendota_id": 34,
+    "name_en": "Magic Stick",
+    "name_ru": "Стик (Magic Stick)",
+    "category": "early",
+    "is_major": true,
+    "aliases": [
+      "стик",
+      "малый стик",
+      "magic stick"
+    ],
+    "counters_tags": [
+      "манадрейн"
+    ],
+    "purpose": "Ранний вариант Magic Wand на 10 зарядов — спасает на линии против частого спама скиллами",
+    "active_tip": "Нажимай в размене, чтобы резко восстановить до 150 HP и маны и пережить вражеский прокаст",
+    "needs_review": false
+  },
+  "magic_wand": {
+    "id": "magic_wand",
+    "opendota_id": 36,
+    "name_en": "Magic Wand",
+    "name_ru": "Стики (Magic Wand)",
+    "category": "early",
+    "is_major": true,
+    "aliases": [
+      "стики",
+      "ванд",
+      "палочка",
+      "magic wand",
+      "wand"
+    ],
+    "counters_tags": [
+      "манадрейн"
+    ],
+    "purpose": "Лучший дешёвый предмет игры: копит до 20 зарядов от вражеских скиллов и мгновенно лечит HP и ману",
+    "active_tip": "Покупай почти в каждой игре (обязательно против Bristleback, Zeus, Batrider, PA) и жми в критический момент",
+    "needs_review": false
+  },
+  "manta": {
+    "id": "manta",
+    "opendota_id": 147,
+    "name_en": "Manta Style",
+    "name_ru": "Манта (Manta Style)",
+    "category": "defense",
+    "is_major": true,
+    "aliases": [
+      "манта",
+      "манта стайл",
+      "manta",
+      "manta style"
+    ],
+    "counters_tags": [
+      "сайленс_и_рут"
+    ],
+    "purpose": "Снимает сайленс, рут и замедления (диспел), создаёт 2 иллюзии для фарма и путает врагов",
+    "active_tip": "Не жми Манту просто так до драки, если у врагов есть сайленс/рут — придержи для сброса!",
+    "needs_review": false
+  },
+  "mantle": {
+    "id": "mantle",
+    "opendota_id": 15,
+    "name_en": "Mantle of Intelligence",
+    "name_ru": "Мантия интеллекта",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "мантия интеллекта",
+      "мантл",
+      "mantle of intelligence"
+    ],
+    "counters_tags": [],
+    "purpose": "Стартовый компонент на +3 интеллекта для Null Talisman",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "mask_of_madness": {
+    "id": "mask_of_madness",
+    "opendota_id": 172,
+    "name_en": "Mask of Madness",
+    "name_ru": "МоМ (Mask of Madness)",
+    "category": "damage",
+    "is_major": true,
+    "aliases": [
+      "мом",
+      "mom",
+      "маска безумия",
+      "mask of madness"
+    ],
+    "counters_tags": [],
+    "purpose": "Дешёвый вампиризм и огромный буст скорости атаки для быстрого фарма леса (Sven, Luna, Sniper)",
+    "active_tip": "Жми ПОСЛЕ того, как отдал свои скиллы и BKB — МоМ вешает на тебя сайленс и снижает броню!",
+    "needs_review": false
+  },
+  "mekansm": {
+    "id": "mekansm",
+    "opendota_id": 79,
+    "name_en": "Mekansm",
+    "name_ru": "Мека (Mekansm)",
+    "category": "aura",
+    "is_major": true,
+    "aliases": [
+      "мека",
+      "меканзм",
+      "mek",
+      "mekansm"
+    ],
+    "counters_tags": [
+      "маг_прокаст",
+      "физ_урон"
+    ],
+    "purpose": "Аура регена и мгновенное командное лечение по области; апается в Guardian Greaves",
+    "active_tip": "Нажимай в середине драки, когда 2–3 союзника потеряли треть здоровья (следи за маной!)",
+    "needs_review": false
+  },
+  "meteor_hammer": {
+    "id": "meteor_hammer",
+    "opendota_id": 223,
+    "name_en": "Meteor Hammer",
+    "name_ru": "Метеор Хаммер",
+    "category": "utility",
+    "is_major": true,
+    "aliases": [
+      "метеор",
+      "метеор хаммер",
+      "метеорит",
+      "meteor hammer"
+    ],
+    "counters_tags": [],
+    "purpose": "Сносит вражеские вышки, пушит волны и даёт доп. урон/замедление после подготовки",
+    "active_tip": "Кидай на вражеские вышки с безопасной дистанции или под долгий контроль (Treant, Bane, Naga)",
+    "needs_review": false
+  },
+  "mithril_hammer": {
+    "id": "mithril_hammer",
+    "opendota_id": 8,
+    "name_en": "Mithril Hammer",
+    "name_ru": "Мифрил Хаммер",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "мифрил",
+      "мифрил хаммер",
+      "mithril hammer"
+    ],
+    "counters_tags": [],
+    "purpose": "Компонент на +24 урона для Black King Bar, Desolator, Maelstrom и Skull Basher",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "mjollnir": {
+    "id": "mjollnir",
+    "opendota_id": 158,
+    "name_en": "Mjollnir",
+    "name_ru": "Мьёльнир (Mjollnir)",
+    "category": "damage",
+    "is_major": true,
+    "aliases": [
+      "мьельнир",
+      "молнии",
+      "mjollnir"
+    ],
+    "counters_tags": [
+      "иллюзии",
+      "пуш_и_саммоны"
+    ],
+    "purpose": "Высокая скорость атаки, цепные молнии и щит молний — лучший слот керри против иллюзий и саммонов",
+    "active_tip": "Перед дракой вешай активный щит Static Charge на своего переднего танка или на себя",
+    "needs_review": false
+  },
+  "monkey_king_bar": {
+    "id": "monkey_king_bar",
+    "opendota_id": 135,
+    "name_en": "Monkey King Bar",
+    "name_ru": "МКБ (Monkey King Bar)",
+    "category": "damage",
+    "is_major": true,
+    "aliases": [
+      "мкб",
+      "mkb",
+      "манки кинг бар",
+      "monkey king bar"
+    ],
+    "counters_tags": [
+      "уклон_миссы",
+      "много_хп_броня"
+    ],
+    "purpose": "Главный предмет против уклонения (PA, Windranger, Butterfly, Radiance): атаки почти не промахиваются и пробивают броню маг-уроном",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "moon_shard": {
+    "id": "moon_shard",
+    "opendota_id": 247,
+    "name_en": "Moon Shard",
+    "name_ru": "Мун Шард",
+    "category": "upgrade",
+    "is_major": true,
+    "aliases": [
+      "муншард",
+      "мун шард",
+      "moon shard"
+    ],
+    "counters_tags": [],
+    "purpose": "Огромная скорость атаки и ночной обзор; в лейте можно съесть, освободив слот",
+    "active_tip": "Когда все 6 слотов заняты, кликни на себя, чтобы съесть Мун Шард навсегда",
+    "needs_review": false
+  },
+  "mystic_staff": {
+    "id": "mystic_staff",
+    "opendota_id": 58,
+    "name_en": "Mystic Staff",
+    "name_ru": "Мистик Стафф",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "мистик стафф",
+      "мистик",
+      "mystic staff"
+    ],
+    "counters_tags": [],
+    "purpose": "Крупный компонент на +25 интеллекта из потайной лавки для Scythe of Vyse, Shiva's Guard, Wind Waker и Arcane Blink",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "null_talisman": {
+    "id": "null_talisman",
+    "opendota_id": 77,
+    "name_en": "Null Talisman",
+    "name_ru": "Нулл Талисман",
+    "category": "early",
+    "is_major": true,
+    "aliases": [
+      "нулл",
+      "нулл талисман",
+      "нуль",
+      "null talisman"
+    ],
+    "counters_tags": [],
+    "purpose": "Дешёвый ранний слот на интеллект, ману и реген маны для мидеров и саппортов",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "nullifier": {
+    "id": "nullifier",
+    "opendota_id": 225,
+    "name_en": "Nullifier",
+    "name_ru": "Нуллифаер (Nullifier)",
+    "category": "utility",
+    "is_major": true,
+    "aliases": [
+      "нулик",
+      "нулифаер",
+      "нуллифаер",
+      "nullifier"
+    ],
+    "counters_tags": [
+      "сильные_баффы",
+      "эскейп"
+    ],
+    "purpose": "Постоянно снимает с врага все защитные баффы: Ghost Scepter, Glimmer, Force Staff, Aeon Disk, Windrun, Necro Shroud",
+    "active_tip": "Кидай на вражеского саппорта или кора прямо в начале фокуса, чтобы он не смог засейвиться",
+    "needs_review": false
+  },
+  "oblivion_staff": {
+    "id": "oblivion_staff",
+    "opendota_id": 67,
+    "name_en": "Oblivion Staff",
+    "name_ru": "Обливион Стафф",
+    "category": "early",
+    "is_major": false,
+    "aliases": [
+      "обливион",
+      "обливион стафф",
+      "oblivion staff"
+    ],
+    "counters_tags": [],
+    "purpose": "Промежуточный посох на урон, скорость атаки и реген маны; собирается в Echo Sabre, Orchid или Mage Slayer",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "octarine_core": {
+    "id": "octarine_core",
+    "opendota_id": 235,
+    "name_en": "Octarine Core",
+    "name_ru": "Октарин (Octarine Core)",
+    "category": "magic",
+    "is_major": true,
+    "aliases": [
+      "октарин",
+      "октарин кор",
+      "octarine",
+      "octarine core"
+    ],
+    "counters_tags": [],
+    "purpose": "Сокращает перезарядку всех твоих скиллов и предметов на 25% + даёт много HP и маны",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "ogre_axe": {
+    "id": "ogre_axe",
+    "opendota_id": 21,
+    "name_en": "Ogre Axe",
+    "name_ru": "Огр Акс (Топор силы)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "огр акс",
+      "огр топор",
+      "ogre axe"
+    ],
+    "counters_tags": [],
+    "purpose": "Компонент на +10 силы (+220 HP) для Black King Bar, Sange, Echo Sabre, Aghanim's Scepter и Eternal Shroud",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "orb_of_corrosion": {
+    "id": "orb_of_corrosion",
+    "opendota_id": 569,
+    "name_en": "Orb of Corrosion",
+    "name_ru": "Орб оф Корроужн",
+    "category": "early",
+    "is_major": true,
+    "aliases": [
+      "корроужн",
+      "орб оф корроужн",
+      "ooc",
+      "orb of corrosion"
+    ],
+    "counters_tags": [
+      "хил_и_реген"
+    ],
+    "purpose": "Дешёвый агрессивный слот для ранних драк: замедляет врага, снижает его броню и чуть режет реген",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "orb_of_frost": {
+    "id": "orb_of_frost",
+    "opendota_id": 1575,
+    "name_en": "Orb of Frost",
+    "name_ru": "Орб оф Фрост",
+    "category": "early",
+    "is_major": false,
+    "aliases": [
+      "орб оф фрост",
+      "фрост орб",
+      "orb of frost"
+    ],
+    "counters_tags": [
+      "хил_и_реген"
+    ],
+    "purpose": "Дешёвый ранний компонент на замедление и снижение лечения цели с тычек; апается в Orb of Corrosion",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "orb_of_venom": {
+    "id": "orb_of_venom",
+    "opendota_id": 181,
+    "name_en": "Orb of Venom",
+    "name_ru": "Орб оф Веном (Яд)",
+    "category": "early",
+    "is_major": false,
+    "aliases": [
+      "оов",
+      "oov",
+      "орб оф веном",
+      "orb of venom"
+    ],
+    "counters_tags": [],
+    "purpose": "Дешёвый стартовый яд для агрессивных ближников на линии (Bounty Hunter, Tusk, Slark, Marci)",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "orchid": {
+    "id": "orchid",
+    "opendota_id": 98,
+    "name_en": "Orchid Malevolence",
+    "name_ru": "Орчид (Orchid Malevolence)",
+    "category": "utility",
+    "is_major": true,
+    "aliases": [
+      "орчид",
+      "орхид",
+      "оркид",
+      "orchid",
+      "orchid malevolence"
+    ],
+    "counters_tags": [
+      "эскейп"
+    ],
+    "purpose": "Вешает мгновенный сайленс на 5 секунд и усиливает весь нанесённый цели урон в конце эффекта",
+    "active_tip": "Кидай мгновенно на подвижного врага (Storm, Ember, Puck, Anti-Mage, Weaver) до его побега",
+    "needs_review": false
+  },
+  "overwhelming_blink": {
+    "id": "overwhelming_blink",
+    "opendota_id": 600,
+    "name_en": "Overwhelming Blink",
+    "name_ru": "Овервелминг Блинк",
+    "category": "upgrade",
+    "is_major": true,
+    "aliases": [
+      "овервелминг блинк",
+      "красный блинк",
+      "силовой блинк",
+      "overwhelming blink"
+    ],
+    "counters_tags": [],
+    "purpose": "Лейтовое улучшение Блинка для силовиков: наносит AoE-урон от твоей силы и замедляет врагов в месте приземления",
+    "active_tip": "Прыгай прямо в центр врагов (Axe, Centaur, Tide, Earthshaker), чтобы замедлить их и нанести доп. урон",
+    "needs_review": false
+  },
+  "pavise": {
+    "id": "pavise",
+    "opendota_id": 1128,
+    "name_en": "Pavise",
+    "name_ru": "Павиз (Pavise)",
+    "category": "defense",
+    "is_major": true,
+    "aliases": [
+      "павиз",
+      "павиза",
+      "павайс",
+      "pavise"
+    ],
+    "counters_tags": [
+      "физ_урон",
+      "взрывной_берст"
+    ],
+    "purpose": "Дешёвый ранний щит от физического урона для саппортов; улучшается в Solar Crest",
+    "active_tip": "Вешай на союзника или себя, когда на вас прыгают герои с физ-уроном (PA, TA, Clinkz, Ursa)",
+    "needs_review": false
+  },
+  "pers": {
+    "id": "pers",
+    "opendota_id": 69,
+    "name_en": "Perseverance",
+    "name_ru": "Персеверанс",
+    "category": "early",
+    "is_major": false,
+    "aliases": [
+      "персеверанс",
+      "персик",
+      "perseverance"
+    ],
+    "counters_tags": [],
+    "purpose": "Реген HP и маны для комфортного фарма; компонент для Battle Fury, Linken's Sphere, Lotus Orb и Refresher",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "phase_boots": {
+    "id": "phase_boots",
+    "opendota_id": 50,
+    "name_en": "Phase Boots",
+    "name_ru": "Фейзы (Phase Boots)",
+    "category": "boots",
+    "is_major": true,
+    "aliases": [
+      "фейзы",
+      "фэйзы",
+      "phase",
+      "phase boots"
+    ],
+    "counters_tags": [
+      "физ_урон"
+    ],
+    "purpose": "Дают броню, урон с руки и ускорение сквозь крипов — отлично силовикам и оффлейнерам",
+    "active_tip": "Нажимай по кулдауну, чтобы догонять врагов, быстрее бегать между лагерями и не застревать в крипах",
+    "needs_review": false
+  },
+  "phylactery": {
+    "id": "phylactery",
+    "opendota_id": 1107,
+    "name_en": "Phylactery",
+    "name_ru": "Филактерия (Phylactery)",
+    "category": "magic",
+    "is_major": true,
+    "aliases": [
+      "филактерия",
+      "филак",
+      "phylactery"
+    ],
+    "counters_tags": [],
+    "purpose": "Усиливает первый направленный скилл дополнительным уроном и замедлением (Zeus, Bounty Hunter, Morphling)",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "pipe": {
+    "id": "pipe",
+    "opendota_id": 90,
+    "name_en": "Pipe of Insight",
+    "name_ru": "Пайп (Pipe of Insight)",
+    "category": "aura",
+    "is_major": true,
+    "aliases": [
+      "пайп",
+      "трубка",
+      "pipe",
+      "pipe of insight"
+    ],
+    "counters_tags": [
+      "маг_прокаст",
+      "массовый_контроль",
+      "глобалка",
+      "взрывной_берст"
+    ],
+    "purpose": "Главный командный предмет оффлейнера против магов: даёт ауру маг-резиста и общий щит",
+    "active_tip": "Нажимай в самом начале командной драки до того, как вражеские маги отдадут ульты",
+    "needs_review": false
+  },
+  "platemail": {
+    "id": "platemail",
+    "opendota_id": 9,
+    "name_en": "Platemail",
+    "name_ru": "Плейтмейл (Латы)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "плейтмейл",
+      "латы",
+      "platemail"
+    ],
+    "counters_tags": [
+      "физ_урон"
+    ],
+    "purpose": "Мощная прибавка к броне (+10) из потайной лавки для Lotus Orb, Assault Cuirass и Shiva's Guard",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "point_booster": {
+    "id": "point_booster",
+    "opendota_id": 60,
+    "name_en": "Point Booster",
+    "name_ru": "Поинт Бустер",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "поинт бустер",
+      "фиолетовый шар",
+      "point booster"
+    ],
+    "counters_tags": [],
+    "purpose": "Даёт HP и ману из потайной лавки; собирается в Aghanim's Scepter, Eye of Skadi и Soul Booster",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "power_treads": {
+    "id": "power_treads",
+    "opendota_id": 63,
+    "name_en": "Power Treads",
+    "name_ru": "ПТ (Power Treads)",
+    "category": "boots",
+    "is_major": true,
+    "aliases": [
+      "пт",
+      "pt",
+      "птшки",
+      "треды",
+      "power treads"
+    ],
+    "counters_tags": [],
+    "purpose": "Лучший ботинок для большинства керри и части мидеров: скорость атаки и переключение статов",
+    "active_tip": "Держи на своём основном атрибуте; при лечении или касте скиллов можно переключать на интеллект/силу",
+    "needs_review": false
+  },
+  "quarterstaff": {
+    "id": "quarterstaff",
+    "opendota_id": 10,
+    "name_en": "Quarterstaff",
+    "name_ru": "Квотерстафф",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "квотерстафф",
+      "посох скорости",
+      "quarterstaff"
+    ],
+    "counters_tags": [],
+    "purpose": "Базовый компонент на урон и скорость атаки для Oblivion Staff, Butterfly и Mage Slayer",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "quelling_blade": {
+    "id": "quelling_blade",
+    "opendota_id": 11,
+    "name_en": "Quelling Blade",
+    "name_ru": "Топорик (Quelling Blade)",
+    "category": "early",
+    "is_major": true,
+    "aliases": [
+      "топорик",
+      "квелинг",
+      "топор",
+      "qb",
+      "quelling blade"
+    ],
+    "counters_tags": [],
+    "purpose": "Облегчает добивание крипов на линии (особенно ближникам) и рубит деревья Фуриона / Худвинк / Трента",
+    "active_tip": "Руби деревья, чтобы мгновенно выйти из Sprout Фуриона или сбить куст Худвинк",
+    "needs_review": false
+  },
+  "radiance": {
+    "id": "radiance",
+    "opendota_id": 137,
+    "name_en": "Radiance",
+    "name_ru": "Радианс (Radiance)",
+    "category": "damage",
+    "is_major": true,
+    "aliases": [
+      "радик",
+      "радианс",
+      "radiance"
+    ],
+    "counters_tags": [
+      "иллюзии",
+      "пуш_и_саммоны"
+    ],
+    "purpose": "Постоянно жжёт врагов вокруг, ускоряет фарм, даёт уклонение и сбивает врагам Blink Dagger",
+    "active_tip": "Держи включённым почти всегда (выключай только если прячешься в инвизе/кустах)",
+    "needs_review": false
+  },
+  "rapier": {
+    "id": "rapier",
+    "opendota_id": 133,
+    "name_en": "Divine Rapier",
+    "name_ru": "Рапира (Divine Rapier)",
+    "category": "damage",
+    "is_major": true,
+    "aliases": [
+      "рапира",
+      "дивайн рапира",
+      "rapier",
+      "divine rapier"
+    ],
+    "counters_tags": [],
+    "purpose": "Колоссальный урон с руки или усиление спеллов для решающей драки — выпадает при смерти!",
+    "active_tip": "Покупай только с BKB/Аегисом или как последний шанс перевернуть почти проигранную игру",
+    "needs_review": false
+  },
+  "reaver": {
+    "id": "reaver",
+    "opendota_id": 53,
+    "name_en": "Reaver",
+    "name_ru": "Ривер (Reaver)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "ривер",
+      "reaver"
+    ],
+    "counters_tags": [],
+    "purpose": "Крупный компонент на +25 силы из потайной лавки для Heart of Tarrasque, Satanic и Overwhelming Blink",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "refresher": {
+    "id": "refresher",
+    "opendota_id": 110,
+    "name_en": "Refresher Orb",
+    "name_ru": "Рефрешер (Refresher Orb)",
+    "category": "utility",
+    "is_major": true,
+    "aliases": [
+      "рефрешер",
+      "рефреш",
+      "refresher",
+      "refresher orb"
+    ],
+    "counters_tags": [],
+    "purpose": "Сбрасывает перезарядку всех способностей и предметов — даёт два ульта и два BKB в одной лейт-драке",
+    "active_tip": "Проверяй, хватит ли маны на Рефрешер + второй ульт ДО входа в драку!",
+    "needs_review": false
+  },
+  "refresher_shard": {
+    "id": "refresher_shard",
+    "opendota_id": 260,
+    "name_en": "Refresher Shard",
+    "name_ru": "Рефрешер Шард",
+    "category": "consumable",
+    "is_major": true,
+    "aliases": [
+      "рефрешер шард",
+      "осколок рефрешера",
+      "refresher shard"
+    ],
+    "counters_tags": [],
+    "purpose": "Одноразовый предмет с Рошана, мгновенно сбрасывающий перезарядку всех скиллов и предметов",
+    "active_tip": "Отдавайте герою с главным командным ультом или BKB; следи за маной перед нажатием",
+    "needs_review": false
+  },
+  "relic": {
+    "id": "relic",
+    "opendota_id": 54,
+    "name_en": "Sacred Relic",
+    "name_ru": "Релик (Sacred Relic)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "релик",
+      "сакред релик",
+      "sacred relic"
+    ],
+    "counters_tags": [],
+    "purpose": "Дорогой компонент на +55 урона из потайной лавки для Radiance, Nullifier и Divine Rapier",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "ring_of_basilius": {
+    "id": "ring_of_basilius",
+    "opendota_id": 88,
+    "name_en": "Ring of Basilius",
+    "name_ru": "Базилка (Ring of Basilius)",
+    "category": "early",
+    "is_major": false,
+    "aliases": [
+      "базилка",
+      "базиль",
+      "basi",
+      "ring of basilius"
+    ],
+    "counters_tags": [],
+    "purpose": "Дешёвая ранняя аура регена маны для линии; собирается в Arcane Boots или Vladmir",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "ring_of_health": {
+    "id": "ring_of_health",
+    "opendota_id": 56,
+    "name_en": "Ring of Health",
+    "name_ru": "Кольцо здоровья (Ring of Health)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "кольцо хп",
+      "ринг оф хелс",
+      "ring of health"
+    ],
+    "counters_tags": [],
+    "purpose": "Сильный реген здоровья на линии для Vanguard, Pipe, Eternal Shroud и Perseverance",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "ring_of_protection": {
+    "id": "ring_of_protection",
+    "opendota_id": 12,
+    "name_en": "Ring of Protection",
+    "name_ru": "Кольцо брони",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "кольцо брони",
+      "ринг оф протекшн",
+      "ring of protection"
+    ],
+    "counters_tags": [
+      "физ_урон"
+    ],
+    "purpose": "Дешёвые +2 к броне на старте линии; собирается в Buckler, Urn of Shadows и Soul Ring",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "ring_of_regen": {
+    "id": "ring_of_regen",
+    "opendota_id": 27,
+    "name_en": "Ring of Regen",
+    "name_ru": "Кольцо регена",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "кольцо регена",
+      "ринг оф реген",
+      "ring of regen"
+    ],
+    "counters_tags": [],
+    "purpose": "Дешёвый реген HP на линии; собирается в Tranquil Boots, Headdress и Force Staff",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "ring_of_tarrasque": {
+    "id": "ring_of_tarrasque",
+    "opendota_id": 279,
+    "name_en": "Ring of Tarrasque",
+    "name_ru": "Кольцо Тараски",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "кольцо тараски",
+      "ринг оф тараск",
+      "ring of tarrasque"
+    ],
+    "counters_tags": [],
+    "purpose": "Сильный реген HP и бонус здоровья для Heart of Tarrasque и Holy Locket",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "ristuls_devotion": {
+    "id": "ristuls_devotion",
+    "opendota_id": 1944,
+    "name_en": "Ristul's Devotion",
+    "name_ru": "Ристулс Девоушн",
+    "category": "aura",
+    "is_major": true,
+    "aliases": [
+      "ристулс девоушн",
+      "ристул",
+      "ristuls devotion"
+    ],
+    "counters_tags": [],
+    "purpose": "Ауровый предмет поддержки/оффлейна с командным баффом Ristul's Aura",
+    "active_tip": "Держись рядом с командой в драках, чтобы аура работала на союзников (уточни в патче)",
+    "needs_review": true
+  },
+  "robe": {
+    "id": "robe",
+    "opendota_id": 19,
+    "name_en": "Robe of the Magi",
+    "name_ru": "Роба мага (Robe of the Magi)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "роба",
+      "роба мага",
+      "robe of the magi"
+    ],
+    "counters_tags": [],
+    "purpose": "Компонент на +6 интеллекта для Power Treads, Kaya, Oblivion Staff и Witch Blade",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "rod_of_atos": {
+    "id": "rod_of_atos",
+    "opendota_id": 206,
+    "name_en": "Rod of Atos",
+    "name_ru": "Атос (Rod of Atos)",
+    "category": "utility",
+    "is_major": true,
+    "aliases": [
+      "атос",
+      "род оф атос",
+      "atos",
+      "rod of atos"
+    ],
+    "counters_tags": [
+      "эскейп"
+    ],
+    "purpose": "Привязывает подвижного врага к месту на 2 секунды с большой дистанции (не даёт нажать блинки)",
+    "active_tip": "Кидай первым, чтобы легко попасть своим станом/ультом (Skywrath, Underlord, Mirana) или поймать спирита",
+    "needs_review": false
+  },
+  "roshans_banner": {
+    "id": "roshans_banner",
+    "opendota_id": 1804,
+    "name_en": "Roshan's Banner",
+    "name_ru": "Знамя Рошана",
+    "category": "consumable",
+    "is_major": false,
+    "aliases": [
+      "баннер рошана",
+      "знамя рошана",
+      "roshans banner"
+    ],
+    "counters_tags": [],
+    "purpose": "Награда с Рошана: усиливает всех проходящих мимо своих крипов для осады базы",
+    "active_tip": "Ставь чуть позади своей линии рядом с деревьями, чтобы враги не сломали знамя сразу",
+    "needs_review": false
+  },
+  "royale_with_cheese": {
+    "id": "royale_with_cheese",
+    "opendota_id": 1154,
+    "name_en": "Block of Cheese",
+    "name_ru": "Блок сыра",
+    "category": "consumable",
+    "is_major": false,
+    "aliases": [
+      "блок сыра",
+      "block of cheese"
+    ],
+    "counters_tags": [],
+    "purpose": "Собирается из Сыра и 3 больших лотусов: даёт постоянный восстанавливающийся щит здоровья",
+    "active_tip": "Съешь на главном коре — бафф остаётся до конца игры и не занимает слот",
+    "needs_review": false
+  },
+  "sange": {
+    "id": "sange",
+    "opendota_id": 162,
+    "name_en": "Sange",
+    "name_ru": "Саша (Sange)",
+    "category": "early",
+    "is_major": false,
+    "aliases": [
+      "саша",
+      "сандж",
+      "sange"
+    ],
+    "counters_tags": [],
+    "purpose": "Промежуточный слот на силу, усиление хила и сопротивление замедлениям; апается в SnY, KnS или Halberd",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "sange_and_yasha": {
+    "id": "sange_and_yasha",
+    "opendota_id": 154,
+    "name_en": "Sange and Yasha",
+    "name_ru": "СиЯ (Sange and Yasha)",
+    "category": "defense",
+    "is_major": true,
+    "aliases": [
+      "сия",
+      "сня",
+      "sny",
+      "саша яша",
+      "sange and yasha"
+    ],
+    "counters_tags": [
+      "точечный_контроль",
+      "массовый_контроль"
+    ],
+    "purpose": "Даёт скорость, плотность, усиление лечения и сопротивление эффектам (станы по тебе короче!)",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "satanic": {
+    "id": "satanic",
+    "opendota_id": 156,
+    "name_en": "Satanic",
+    "name_ru": "Сатаник",
+    "category": "defense",
+    "is_major": true,
+    "aliases": [
+      "сатаник",
+      "satanic"
+    ],
+    "counters_tags": [
+      "сайленс_и_рут"
+    ],
+    "purpose": "Снимает дебаффы (диспел) и на пару секунд даёт колоссальный вампиризм — вылечивает кора с 10% до 100% HP",
+    "active_tip": "Нажимай в драке, когда просел по HP и можешь бить врага (желательно под BKB)",
+    "needs_review": false
+  },
+  "shadow_amulet": {
+    "id": "shadow_amulet",
+    "opendota_id": 215,
+    "name_en": "Shadow Amulet",
+    "name_ru": "Амулет (Shadow Amulet)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "амулет",
+      "шадоу амулет",
+      "shadow amulet"
+    ],
+    "counters_tags": [],
+    "purpose": "Даёт временную невидимость стоя на месте; собирается в Glimmer Cape и Shadow Blade",
+    "active_tip": "Используй для спасения на месте или как промежуточный шаг к Glimmer Cape",
+    "needs_review": false
+  },
+  "shawl": {
+    "id": "shawl",
+    "opendota_id": 1848,
+    "name_en": "Shawl",
+    "name_ru": "Шаль (Shawl)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "шаль",
+      "shawl"
+    ],
+    "counters_tags": [
+      "маг_прокаст"
+    ],
+    "purpose": "Дешёвый компонент на сопротивление магии для защитных предметов (уточни рецепты в патче)",
+    "active_tip": "",
+    "needs_review": true
+  },
+  "sheepstick": {
+    "id": "sheepstick",
+    "opendota_id": 96,
+    "name_en": "Scythe of Vyse",
+    "name_ru": "Хекс (Scythe of Vyse)",
+    "category": "utility",
+    "is_major": true,
+    "aliases": [
+      "хекс",
+      "шипа",
+      "hex",
+      "scythe of vyse",
+      "sheepstick"
+    ],
+    "counters_tags": [
+      "эскейп",
+      "уклон_миссы"
+    ],
+    "purpose": "Лучший мгновенный контроль в лейте: превращает врага в зверька — он не может нажать BKB, скиллы или предметы",
+    "active_tip": "Применяй из Blink или тумана войны на вражеского кора ДО того, как он нажмёт BKB",
+    "needs_review": false
+  },
+  "shivas_guard": {
+    "id": "shivas_guard",
+    "opendota_id": 119,
+    "name_en": "Shiva's Guard",
+    "name_ru": "Шива (Shiva's Guard)",
+    "category": "aura",
+    "is_major": true,
+    "aliases": [
+      "шива",
+      "шивас",
+      "shiva",
+      "shivas guard"
+    ],
+    "counters_tags": [
+      "хил_и_реген",
+      "физ_урон",
+      "иллюзии",
+      "пуш_и_саммоны",
+      "много_хп_броня"
+    ],
+    "purpose": "Даёт много брони, аурой режет врагам лечение и скорость атаки, а волной чистит иллюзии и усиливает маг-урон",
+    "active_tip": "Нажимай перед прыжком или в центре драки, чтобы замедлить врагов и раскрыть туман войны",
+    "needs_review": false
+  },
+  "silver_edge": {
+    "id": "silver_edge",
+    "opendota_id": 249,
+    "name_en": "Silver Edge",
+    "name_ru": "Сильвер (Silver Edge)",
+    "category": "damage",
+    "is_major": true,
+    "aliases": [
+      "сильвер",
+      "сильвер эдж",
+      "silver",
+      "silver edge"
+    ],
+    "counters_tags": [
+      "сильные_пассивки",
+      "уклон_миссы"
+    ],
+    "purpose": "Удар из инвиза накладывает Break — временно выключает пассивки врага (Bristleback, PA, Huskar, Spectre, Tide)",
+    "active_tip": "Включи инвиз и ударь первым именно того врага, чью пассивку нужно отключить",
+    "needs_review": false
+  },
+  "skadi": {
+    "id": "skadi",
+    "opendota_id": 160,
+    "name_en": "Eye of Skadi",
+    "name_ru": "Скади (Eye of Skadi)",
+    "category": "damage",
+    "is_major": true,
+    "aliases": [
+      "скади",
+      "ай оф скади",
+      "skadi",
+      "eye of skadi"
+    ],
+    "counters_tags": [
+      "хил_и_реген",
+      "много_хп_броня"
+    ],
+    "purpose": "Даёт много HP и статов, сильно замедляет врагов с каждой тычки и режет их лечение (антихил)",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "skypiercer": {
+    "id": "skypiercer",
+    "opendota_id": 1948,
+    "name_en": "Skypiercer",
+    "name_ru": "Скайпирсер (Skypiercer)",
+    "category": "damage",
+    "is_major": true,
+    "aliases": [
+      "скайпирсер",
+      "skypiercer"
+    ],
+    "counters_tags": [
+      "физ_урон"
+    ],
+    "purpose": "Лейтовый артефакт с обезоруживанием (Disarm) и контратакой (Riposte) против физ-коров",
+    "active_tip": "Применяй Disarm на вражеского керри с руки, когда у него нет BKB (уточни детали в патче)",
+    "needs_review": true
+  },
+  "slippers": {
+    "id": "slippers",
+    "opendota_id": 14,
+    "name_en": "Slippers of Agility",
+    "name_ru": "Тапки ловкости",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "тапки ловкости",
+      "слипперсы",
+      "slippers of agility"
+    ],
+    "counters_tags": [],
+    "purpose": "Стартовый компонент на +3 ловкости для Wraith Band",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "smoke_of_deceit": {
+    "id": "smoke_of_deceit",
+    "opendota_id": 188,
+    "name_en": "Smoke of Deceit",
+    "name_ru": "Смок",
+    "category": "consumable",
+    "is_major": true,
+    "aliases": [
+      "смок",
+      "дым",
+      "smoke",
+      "smoke of deceit"
+    ],
+    "counters_tags": [],
+    "purpose": "Скрывает команду от вражеских вардов и ускоряет бег для внезапного нападения",
+    "active_tip": "Нажимай вместе с 2–4 союзниками, когда купили ключевой слот или идёте на Рошана",
+    "needs_review": false
+  },
+  "sobi_mask": {
+    "id": "sobi_mask",
+    "opendota_id": 28,
+    "name_en": "Sage's Mask",
+    "name_ru": "Маска маны (Sage's Mask)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "соби маска",
+      "сейдж маска",
+      "маска маны",
+      "sages mask"
+    ],
+    "counters_tags": [],
+    "purpose": "Дешёвый реген маны на линии; собирается в Ring of Basilius, Urn, Falcon Blade и Oblivion Staff",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "solar_crest": {
+    "id": "solar_crest",
+    "opendota_id": 229,
+    "name_en": "Solar Crest",
+    "name_ru": "Солар (Solar Crest)",
+    "category": "utility",
+    "is_major": true,
+    "aliases": [
+      "солар",
+      "солярка",
+      "солар крест",
+      "solar crest"
+    ],
+    "counters_tags": [
+      "физ_урон",
+      "взрывной_берст",
+      "много_хп_броня"
+    ],
+    "purpose": "Отличный бафф-сейв саппорта: вешает на союзника щит от физ-урона, броню и скорость атаки",
+    "active_tip": "Вешай на своего керри перед заходом в драку или когда его бьют с руки",
+    "needs_review": false
+  },
+  "soul_booster": {
+    "id": "soul_booster",
+    "opendota_id": 129,
+    "name_en": "Soul Booster",
+    "name_ru": "Соул Бустер",
+    "category": "early",
+    "is_major": false,
+    "aliases": [
+      "соул бустер",
+      "soul booster"
+    ],
+    "counters_tags": [],
+    "purpose": "Даёт большой запас HP и маны; собирается в Octarine Core или Bloodstone",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "soul_ring": {
+    "id": "soul_ring",
+    "opendota_id": 178,
+    "name_en": "Soul Ring",
+    "name_ru": "Соул Ринг",
+    "category": "early",
+    "is_major": true,
+    "aliases": [
+      "соул ринг",
+      "соулринг",
+      "soul ring"
+    ],
+    "counters_tags": [
+      "манадрейн"
+    ],
+    "purpose": "Обменивает немного HP на временную ману каждые 25 секунд — отлично силовикам с регеном",
+    "active_tip": "Нажимай перед фармом пачки скиллом или если враги выжгли тебе ману в драке",
+    "needs_review": false
+  },
+  "specialists_array": {
+    "id": "specialists_array",
+    "opendota_id": 1076,
+    "name_en": "Specialist's Array",
+    "name_ru": "Специалистс Эррей",
+    "category": "damage",
+    "is_major": true,
+    "aliases": [
+      "специалистс эррей",
+      "эррей",
+      "specialists array"
+    ],
+    "counters_tags": [
+      "иллюзии"
+    ],
+    "purpose": "Предмет для героев дальнего боя с дополнительными выстрелами по нескольким целям (Splitshot)",
+    "active_tip": "Помогает быстрее фармить и наносить урон сразу по нескольким врагам (уточни в патче)",
+    "needs_review": true
+  },
+  "sphere": {
+    "id": "sphere",
+    "opendota_id": 123,
+    "name_en": "Linken's Sphere",
+    "name_ru": "Линка (Linken's Sphere)",
+    "category": "defense",
+    "is_major": true,
+    "aliases": [
+      "линка",
+      "линкен",
+      "линкен сфера",
+      "linkens sphere",
+      "linken sphere"
+    ],
+    "counters_tags": [
+      "точечный_контроль",
+      "бкб_контроль"
+    ],
+    "purpose": "Пассивно блокирует первое направленное вражеское заклинание (Doom, Duel, Lasso, Hex)",
+    "active_tip": "Можно перевесить щит на союзного кора перед его заходом в драку",
+    "needs_review": false
+  },
+  "spirit_vessel": {
+    "id": "spirit_vessel",
+    "opendota_id": 267,
+    "name_en": "Spirit Vessel",
+    "name_ru": "Вессел (Spirit Vessel)",
+    "category": "utility",
+    "is_major": true,
+    "aliases": [
+      "вессел",
+      "весел",
+      "ваза",
+      "spirit vessel",
+      "vessel"
+    ],
+    "counters_tags": [
+      "хил_и_реген",
+      "много_хп_броня"
+    ],
+    "purpose": "Главный антихил-предмет в игре: режет врагу лечение и сжигает процент его здоровья",
+    "active_tip": "Кидай в самом начале драки на Huskar, Alchemist, Necrophos, Morphling, Bristleback или Pudge",
+    "needs_review": false
+  },
+  "splintmail": {
+    "id": "splintmail",
+    "opendota_id": 1847,
+    "name_en": "Splintmail",
+    "name_ru": "Сплинтмейл",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "сплинтмейл",
+      "splintmail"
+    ],
+    "counters_tags": [
+      "физ_урон"
+    ],
+    "purpose": "Компонент на броню среднего тира для защитных и ауровых артефактов (уточни рецепты в патче)",
+    "active_tip": "",
+    "needs_review": true
+  },
+  "staff_of_wizardry": {
+    "id": "staff_of_wizardry",
+    "opendota_id": 23,
+    "name_en": "Staff of Wizardry",
+    "name_ru": "Стафф оф Визардри",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "стафф оф визардри",
+      "посох интеллекта",
+      "staff of wizardry"
+    ],
+    "counters_tags": [],
+    "purpose": "Компонент на +10 интеллекта для Force Staff, Kaya, Eul's Scepter, Rod of Atos и Aghanim's Scepter",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "starforge": {
+    "id": "starforge",
+    "opendota_id": 1946,
+    "name_en": "Starforge",
+    "name_ru": "Старфордж (Starforge)",
+    "category": "magic",
+    "is_major": true,
+    "aliases": [
+      "старфордж",
+      "starforge"
+    ],
+    "counters_tags": [],
+    "purpose": "Лейтовое улучшение Meteor Hammer для осады вышек и мощного урона по области",
+    "active_tip": "Применяй под контроль или по вражеским башням (уточни актуальные детали в патче)",
+    "needs_review": true
+  },
+  "swift_blink": {
+    "id": "swift_blink",
+    "opendota_id": 603,
+    "name_en": "Swift Blink",
+    "name_ru": "Свифт Блинк",
+    "category": "upgrade",
+    "is_major": true,
+    "aliases": [
+      "свифт блинк",
+      "зеленый блинк",
+      "ловкостной блинк",
+      "swift blink"
+    ],
+    "counters_tags": [],
+    "purpose": "Лейтовое улучшение Блинка для ловкачей: даёт ускорение бега, урон и скорость атаки после прыжка",
+    "active_tip": "Прыгай вплотную к цели (Ursa, Sven, TA, SF) и мгновенно забирай её под баффом скорости атаки",
+    "needs_review": false
+  },
+  "talisman_of_evasion": {
+    "id": "talisman_of_evasion",
+    "opendota_id": 32,
+    "name_en": "Talisman of Evasion",
+    "name_ru": "Талисман уклонения",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "талисман уклонения",
+      "talisman of evasion"
+    ],
+    "counters_tags": [
+      "физ_урон"
+    ],
+    "purpose": "Даёт уклонение от физических атак; собирается в Butterfly, Heaven's Halberd и Radiance",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "tango": {
+    "id": "tango",
+    "opendota_id": 44,
+    "name_en": "Tango",
+    "name_ru": "Танго",
+    "category": "consumable",
+    "is_major": true,
+    "aliases": [
+      "танго",
+      "tango"
+    ],
+    "counters_tags": [],
+    "purpose": "Базовое лечение на линии за счёт съедания деревьев",
+    "active_tip": "Ешь дерево заранее, когда HP упало до 70%, а не жди 20% здоровья",
+    "needs_review": false
+  },
+  "tiara_of_selemene": {
+    "id": "tiara_of_selemene",
+    "opendota_id": 1802,
+    "name_en": "Tiara of Selemene",
+    "name_ru": "Тиара Селемене",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "тиара селемене",
+      "тиара",
+      "tiara of selemene"
+    ],
+    "counters_tags": [],
+    "purpose": "Мощный реген маны (+6) для сборки Scythe of Vyse, Octarine Core, Refresher Orb и Parasma",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "tpscroll": {
+    "id": "tpscroll",
+    "opendota_id": 46,
+    "name_en": "Town Portal Scroll",
+    "name_ru": "ТП скролл",
+    "category": "consumable",
+    "is_major": true,
+    "aliases": [
+      "тп",
+      "тпшка",
+      "телепорт",
+      "свиток тп",
+      "tp",
+      "tpscroll",
+      "town portal scroll"
+    ],
+    "counters_tags": [
+      "пуш_и_саммоны"
+    ],
+    "purpose": "Мгновенная телепортация к своей вышке для защиты, помощи команде или спасения",
+    "active_tip": "Всегда носи с собой минимум 1 ТП — двойной клик сразу ведёт на базу",
+    "needs_review": false
+  },
+  "tranquil_boots": {
+    "id": "tranquil_boots",
+    "opendota_id": 214,
+    "name_en": "Tranquil Boots",
+    "name_ru": "Транквилы (Tranquil Boots)",
+    "category": "boots",
+    "is_major": true,
+    "aliases": [
+      "транквилы",
+      "зеленки",
+      "tranquils",
+      "tranquil boots"
+    ],
+    "counters_tags": [],
+    "purpose": "Дешёвый ботинок для саппортов с высокой скоростью бега и быстрым регеном HP вне драки",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "travel_boots": {
+    "id": "travel_boots",
+    "opendota_id": 48,
+    "name_en": "Boots of Travel",
+    "name_ru": "Тревела (Boots of Travel)",
+    "category": "boots",
+    "is_major": true,
+    "aliases": [
+      "тревела",
+      "травела",
+      "боты",
+      "bot",
+      "boots of travel",
+      "travel boots"
+    ],
+    "counters_tags": [
+      "пуш_и_саммоны"
+    ],
+    "purpose": "Позволяют телепортироваться на крипов по всей карте, быстро отпушивать и прилетать в драки",
+    "active_tip": "Толкай дальние линии и прилетай на крипов рядом с дракой с короткой перезарядкой ТП",
+    "needs_review": false
+  },
+  "travel_boots_2": {
+    "id": "travel_boots_2",
+    "opendota_id": 220,
+    "name_en": "Boots of Travel 2",
+    "name_ru": "Тревела 2",
+    "category": "boots",
+    "is_major": true,
+    "aliases": [
+      "тревела 2",
+      "вторые тревела",
+      "boots of travel 2"
+    ],
+    "counters_tags": [
+      "пуш_и_саммоны"
+    ],
+    "purpose": "Улучшенные Тревела для поздней игры: можно телепортироваться прямо на союзных героев",
+    "active_tip": "Покупай в глубоком лейте, чтобы мгновенно прилетать на своего инициатора в любую точку карты",
+    "needs_review": false
+  },
+  "ultimate_orb": {
+    "id": "ultimate_orb",
+    "opendota_id": 24,
+    "name_en": "Ultimate Orb",
+    "name_ru": "Ультимейт Орб",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "ультимейт орб",
+      "ультимейт шар",
+      "ultimate orb"
+    ],
+    "counters_tags": [],
+    "purpose": "Компонент на +15 ко всем характеристикам из потайной лавки для Manta Style, Linken's Sphere, Eye of Skadi и Silver Edge",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "ultimate_scepter": {
+    "id": "ultimate_scepter",
+    "opendota_id": 108,
+    "name_en": "Aghanim's Scepter",
+    "name_ru": "Аганим (Aghanim's Scepter)",
+    "category": "upgrade",
+    "is_major": true,
+    "aliases": [
+      "аганим",
+      "скипетр",
+      "агс",
+      "aghs",
+      "aghanim",
+      "aghanims scepter"
+    ],
+    "counters_tags": [],
+    "purpose": "Усиливает ультимейт или открывает новую мощную способность героя + даёт все характеристики",
+    "active_tip": "Покупай только после ботинка и базового слота на фарм/выживание (если герой не требует фаст-Аганим)",
+    "needs_review": false
+  },
+  "ultimate_scepter_2": {
+    "id": "ultimate_scepter_2",
+    "opendota_id": 271,
+    "name_en": "Aghanim's Blessing",
+    "name_ru": "Съеденный Аганим (Blessing)",
+    "category": "upgrade",
+    "is_major": true,
+    "aliases": [
+      "аганим блессинг",
+      "съеденный аганим",
+      "aghanims blessing"
+    ],
+    "counters_tags": [],
+    "purpose": "Лейтовое улучшение Аганима, которое освобождает 1 слот в инвентаре под шестой артефакт",
+    "active_tip": "Покупай рецепт, только когда у тебя уже заняты все 6 слотов",
+    "needs_review": false
+  },
+  "urn_of_shadows": {
+    "id": "urn_of_shadows",
+    "opendota_id": 92,
+    "name_en": "Urn of Shadows",
+    "name_ru": "Урна (Urn of Shadows)",
+    "category": "early",
+    "is_major": true,
+    "aliases": [
+      "урна",
+      "urn",
+      "urn of shadows"
+    ],
+    "counters_tags": [],
+    "purpose": "Копит заряды за убийства: лечит союзников после драки или добивает врагов; апается в Spirit Vessel",
+    "active_tip": "Кидай на врага в драке (сбивает Blink Dagger и Refraction!) или на союзника после драки",
+    "needs_review": false
+  },
+  "vanguard": {
+    "id": "vanguard",
+    "opendota_id": 125,
+    "name_en": "Vanguard",
+    "name_ru": "Вангард (Vanguard)",
+    "category": "defense",
+    "is_major": true,
+    "aliases": [
+      "вангард",
+      "вг",
+      "vg",
+      "vanguard"
+    ],
+    "counters_tags": [
+      "физ_урон",
+      "иллюзии",
+      "пуш_и_саммоны"
+    ],
+    "purpose": "Ранний блок физического урона и реген HP на оффлейне; улучшается в Crimson Guard",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "veil_of_discord": {
+    "id": "veil_of_discord",
+    "opendota_id": 190,
+    "name_en": "Veil of Discord",
+    "name_ru": "Вейл (Veil of Discord)",
+    "category": "magic",
+    "is_major": true,
+    "aliases": [
+      "вейл",
+      "вэйл",
+      "вуаль",
+      "veil",
+      "veil of discord"
+    ],
+    "counters_tags": [],
+    "purpose": "Дешёвая броня, реген и активка, усиливающая весь магический урон по врагам вокруг; апается в Shiva's Guard",
+    "active_tip": "Нажимай перед тем, как дать свои магические скиллы в драке",
+    "needs_review": false
+  },
+  "vitality_booster": {
+    "id": "vitality_booster",
+    "opendota_id": 61,
+    "name_en": "Vitality Booster",
+    "name_ru": "Виталити Бустер",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "виталити бустер",
+      "красный шар",
+      "vitality booster"
+    ],
+    "counters_tags": [],
+    "purpose": "Даёт +250 HP из потайной лавки; собирается в Vanguard, Rod of Atos, Aeon Disk и Soul Booster",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "vladmir": {
+    "id": "vladmir",
+    "opendota_id": 81,
+    "name_en": "Vladmir's Offering",
+    "name_ru": "Владимир (Vladmir's Offering)",
+    "category": "aura",
+    "is_major": true,
+    "aliases": [
+      "владимир",
+      "владмир",
+      "влад",
+      "vladmir",
+      "vladmirs offering"
+    ],
+    "counters_tags": [
+      "физ_урон"
+    ],
+    "purpose": "Командная аура вампиризма, урона, брони и регена маны — усиливает всю команду и саммонов",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "void_stone": {
+    "id": "void_stone",
+    "opendota_id": 57,
+    "name_en": "Void Stone",
+    "name_ru": "Войд Стоун",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "войд стоун",
+      "камень маны",
+      "void stone"
+    ],
+    "counters_tags": [],
+    "purpose": "Реген маны для Aether Lens, Eul's Scepter, Perseverance и Scythe of Vyse",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "voodoo_mask": {
+    "id": "voodoo_mask",
+    "opendota_id": 473,
+    "name_en": "Voodoo Mask",
+    "name_ru": "Вуду Маска",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "вуду маска",
+      "voodoo mask"
+    ],
+    "counters_tags": [],
+    "purpose": "Даёт базовый магический вампиризм (лечение от скиллов); собирается в Bloodstone и Dagon",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "ward_observer": {
+    "id": "ward_observer",
+    "opendota_id": 42,
+    "name_en": "Observer Ward",
+    "name_ru": "Обсервер вард",
+    "category": "detection",
+    "is_major": true,
+    "aliases": [
+      "обс",
+      "обсервер",
+      "желтый вард",
+      "вард",
+      "observer",
+      "observer ward"
+    ],
+    "counters_tags": [],
+    "purpose": "Бесплатно открывает обзор карты и предупреждает о вражеских ганках",
+    "active_tip": "Ставь на возвышенности и подходы к лесу, линиям и Рошану",
+    "needs_review": false
+  },
+  "ward_sentry": {
+    "id": "ward_sentry",
+    "opendota_id": 43,
+    "name_en": "Sentry Ward",
+    "name_ru": "Сентри вард",
+    "category": "detection",
+    "is_major": true,
+    "aliases": [
+      "сентри",
+      "сентряк",
+      "синий вард",
+      "sentry",
+      "sentry ward"
+    ],
+    "counters_tags": [
+      "инвиз"
+    ],
+    "purpose": "Даёт обзор невидимых врагов и вражеских вардов в большой зоне",
+    "active_tip": "Ставь на линии против инвизников и в зоне драки/Рошана заранее",
+    "needs_review": false
+  },
+  "wind_lace": {
+    "id": "wind_lace",
+    "opendota_id": 244,
+    "name_en": "Wind Lace",
+    "name_ru": "Винд Лейс",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "винд лейс",
+      "виндлейс",
+      "wind lace"
+    ],
+    "counters_tags": [],
+    "purpose": "Дешёвые +20 к скорости бега для саппортов на линии; собирается в Eul's Scepter, Drum, Solar Crest и Tranquil Boots",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "wind_waker": {
+    "id": "wind_waker",
+    "opendota_id": 610,
+    "name_en": "Wind Waker",
+    "name_ru": "Винд Вейкер",
+    "category": "utility",
+    "is_major": true,
+    "aliases": [
+      "виндвейкер",
+      "винд вейкер",
+      "улучшенный еул",
+      "wind waker"
+    ],
+    "counters_tags": [
+      "бкб_контроль",
+      "массовый_контроль",
+      "сайленс_и_рут"
+    ],
+    "purpose": "Лейтовое улучшение Еула: позволяет поднимать союзников (спасает даже из Хроносферы и Дуэли!) и двигаться в ветрах",
+    "active_tip": "Поднимай пойманного союзника или себя и улетай в сторону от врагов",
+    "needs_review": false
+  },
+  "witch_blade": {
+    "id": "witch_blade",
+    "opendota_id": 534,
+    "name_en": "Witch Blade",
+    "name_ru": "Витч Блейд (Witch Blade)",
+    "category": "magic",
+    "is_major": true,
+    "aliases": [
+      "витч блейд",
+      "витчблейд",
+      "ведьмин клинок",
+      "witch blade"
+    ],
+    "counters_tags": [
+      "уклон_миссы"
+    ],
+    "purpose": "Отличный ранний слот мидерам-интовикам (Puck, Storm, OD, QoP): даёт броню, скорость атаки и точный яд от интеллекта",
+    "active_tip": "Атака с проком не промахивается — улучшается в Parasma в лейте",
+    "needs_review": false
+  },
+  "wizard_hat": {
+    "id": "wizard_hat",
+    "opendota_id": 1849,
+    "name_en": "Wizard Hat",
+    "name_ru": "Шляпа волшебника (Wizard Hat)",
+    "category": "component",
+    "is_major": false,
+    "aliases": [
+      "шляпа волшебника",
+      "визард хэт",
+      "wizard hat"
+    ],
+    "counters_tags": [],
+    "purpose": "Дешёвый ранний компонент на ману/интеллект для магических и саппорт-предметов (уточни рецепты в патче)",
+    "active_tip": "",
+    "needs_review": true
+  },
+  "wraith_band": {
+    "id": "wraith_band",
+    "opendota_id": 75,
+    "name_en": "Wraith Band",
+    "name_ru": "Врейс Бэнд",
+    "category": "early",
+    "is_major": true,
+    "aliases": [
+      "врейс бэнд",
+      "вб",
+      "wb",
+      "wraith band"
+    ],
+    "counters_tags": [],
+    "purpose": "Дешёвый ранний слот на ловкость, броню и скорость атаки для керри-ловкачей на линии",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "yasha": {
+    "id": "yasha",
+    "opendota_id": 170,
+    "name_en": "Yasha",
+    "name_ru": "Яша (Yasha)",
+    "category": "early",
+    "is_major": false,
+    "aliases": [
+      "яша",
+      "yasha"
+    ],
+    "counters_tags": [],
+    "purpose": "Ускоряет фарм и передвижение ловкачей; собирается в Manta Style, SnY или Yasha and Kaya",
+    "active_tip": "",
+    "needs_review": false
+  },
+  "yasha_and_kaya": {
+    "id": "yasha_and_kaya",
+    "opendota_id": 277,
+    "name_en": "Yasha and Kaya",
+    "name_ru": "Яша-Кая (Yasha and Kaya)",
+    "category": "magic",
+    "is_major": true,
+    "aliases": [
+      "яша кая",
+      "кая яша",
+      "ynk",
+      "yasha and kaya"
+    ],
+    "counters_tags": [],
+    "purpose": "Ускоряет анимацию заклинаний, бег и усиливает урон от скиллов для мобильных магов",
+    "active_tip": "",
+    "needs_review": false
+  }
+}

@@ -1,0 +1,4884 @@
+{
+  "abaddon": {
+    "id": "abaddon",
+    "opendota_id": 102,
+    "name_en": "Abaddon",
+    "name_ru": "Абаддон",
+    "primary_attr": "all",
+    "attack_type": "Melee",
+    "roles": [
+      "hard_support",
+      "soft_support",
+      "offlane",
+      "carry"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "аба",
+      "абаддон",
+      "абадон",
+      "abaddon"
+    ],
+    "tags": [
+      "хил_и_реген",
+      "сильные_баффы",
+      "сайленс_и_рут",
+      "много_хп_броня",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "solar_crest",
+      "holy_locket",
+      "pavise",
+      "ultimate_scepter",
+      "pipe"
+    ],
+    "skill_priority": "На саппорте макси Aphotic Shield (щит и СИЛЬНЫЙ диспел!) и Mist Coil (хил); на коре — Curse of Avernus и Shield. Borrowed Time всегда по уровню.",
+    "buttons_tip": "Держись за спиной кора -> как только кора застанили, мгновенно сними стан через Aphotic Shield -> лечи Mist Coil и Solar Crest; в ульте Borrowed Time весь урон по тебе лечит тебя!",
+    "counter_tip": "Когда Абаддон светится зелёным (Borrowed Time) — НЕ БЕЙ ЕГО, ты его лечишь! Покупай Eul's Scepter (подними его на время ульта), Silver Edge (отключает авто-срабатывание ульта) и антихил.",
+    "needs_review": false
+  },
+  "abyssal_underlord": {
+    "id": "abyssal_underlord",
+    "opendota_id": 108,
+    "name_en": "Underlord",
+    "name_ru": "Андерлорд",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "offlane"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "андерлорд",
+      "андер",
+      "питлорд",
+      "пит лорд",
+      "underlord"
+    ],
+    "tags": [
+      "много_хп_броня",
+      "массовый_контроль",
+      "сайленс_и_рут",
+      "пуш_и_саммоны",
+      "простой"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "pipe",
+      "crimson_guard",
+      "rod_of_atos",
+      "guardian_greaves"
+    ],
+    "skill_priority": "Макси Firestorm для фарма и урона, затем Pit of Malice (рут); пассивку возьми в 1–2 и ульт по уровню.",
+    "buttons_tip": "Кинь Pit of Malice под врагов -> сверху Firestorm -> включи ауры (Pipe/Crimson) и стой впереди команды; ульт ставь для спасения или залёта.",
+    "counter_tip": "Не стой в его огненном дожде и руте (выходи через Force Staff или BKB); на линии бери героев с сильным уроном с руки, чтобы не давать ему спокойно бить пачку.",
+    "needs_review": false
+  },
+  "alchemist": {
+    "id": "alchemist",
+    "opendota_id": 73,
+    "name_en": "Alchemist",
+    "name_ru": "Алхимик",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "carry",
+      "mid"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "алхимик",
+      "алхим",
+      "alchemist",
+      "alch"
+    ],
+    "tags": [
+      "хил_и_реген",
+      "физ_урон",
+      "много_хп_броня",
+      "точечный_контроль"
+    ],
+    "core_items": [
+      "phase_boots",
+      "radiance",
+      "blink",
+      "black_king_bar",
+      "assault",
+      "abyssal_blade"
+    ],
+    "skill_priority": "Макси Acid Spray (тучка для фарма), затем Unstable Concoction (стан); ульт бери всегда на 6/12/18.",
+    "buttons_tip": "Заранее включи ульт -> кинь Acid Spray в центр драки -> заряди банку (Concoction) 2–3 секунды -> Blink и кинь стан -> включи BKB и бей.",
+    "counter_tip": "Обязательно покупай антихил (Spirit Vessel, Shiva's Guard, Eye of Skadi) и мешай ему фармить лес на 10–18 минуте; не стой в его луже, она режет броню.",
+    "needs_review": false
+  },
+  "ancient_apparition": {
+    "id": "ancient_apparition",
+    "opendota_id": 68,
+    "name_en": "Ancient Apparition",
+    "name_ru": "Аппарат",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "hard_support",
+      "soft_support"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "аа",
+      "aa",
+      "аппарат",
+      "эншент аппарат",
+      "ancient apparition"
+    ],
+    "tags": [
+      "глобалка",
+      "маг_прокаст",
+      "точечный_контроль",
+      "простой"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "glimmer_cape",
+      "force_staff",
+      "aghanims_shard",
+      "rod_of_atos",
+      "ultimate_scepter"
+    ],
+    "skill_priority": "Макси Ice Vortex (замедление и усиление маг-урона) и Cold Feet (заморозка) или Chilling Touch на линии; Ice Blast всегда на 6/12/18.",
+    "buttons_tip": "Держись далеко позади -> кинь Ice Vortex в зону драки -> повесь Cold Feet на цель, которую застанил союзник -> пусти ульт Ice Blast по центру драки (он полностью отключает лечение врагов!).",
+    "counter_tip": "Если на тебя повесили Cold Feet — просто сразу ОТБЕГИ в сторону, чтобы разорвать эффект! Против Ice Blast (запрещает любой хил) держи Glimmer Cape, Pipe и не стой в линию с союзниками.",
+    "needs_review": false
+  },
+  "antimage": {
+    "id": "antimage",
+    "opendota_id": 1,
+    "name_en": "Anti-Mage",
+    "name_ru": "Анти-Маг",
+    "primary_attr": "agi",
+    "attack_type": "Melee",
+    "roles": [
+      "carry"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "ам",
+      "am",
+      "антимаг",
+      "анти маг",
+      "анти-маг",
+      "магина",
+      "antimage",
+      "anti-mage"
+    ],
+    "tags": [
+      "манадрейн",
+      "эскейп",
+      "иллюзии",
+      "физ_урон"
+    ],
+    "core_items": [
+      "power_treads",
+      "bfury",
+      "manta",
+      "abyssal_blade",
+      "butterfly",
+      "skadi"
+    ],
+    "skill_priority": "Макси Blink (мобильность и фарм) и Mana Break (выжигание маны), Counterspell в 1–2; Mana Void всегда по уровню.",
+    "buttons_tip": "Фарми до Battle Fury + Manta -> прыгай на вражеского мага с пустой/средней маной -> нажми Counterspell против его стана -> Manta -> бей и добивай через Mana Void.",
+    "counter_tip": "Лови его мгновенным контролем или рутом до Blink (Orchid, Rod of Atos, Scythe of Vyse, Abyssal Blade) и дави линии до 20-й минуты, не давая спокойно фармить.",
+    "needs_review": false
+  },
+  "arc_warden": {
+    "id": "arc_warden",
+    "opendota_id": 113,
+    "name_en": "Arc Warden",
+    "name_ru": "Арк Варден",
+    "primary_attr": "all",
+    "attack_type": "Ranged",
+    "roles": [
+      "mid",
+      "carry"
+    ],
+    "difficulty": "hard",
+    "aliases": [
+      "арк",
+      "арк варден",
+      "варден",
+      "зет",
+      "arc warden"
+    ],
+    "tags": [
+      "пуш_и_саммоны",
+      "физ_урон",
+      "маг_прокаст",
+      "уклон_миссы",
+      "сильные_баффы"
+    ],
+    "core_items": [
+      "hand_of_midas",
+      "travel_boots",
+      "maelstrom",
+      "gungir",
+      "manta",
+      "bloodthorn"
+    ],
+    "skill_priority": "Макси Flux и Spark Wraith для линии и фарма, Magnetic Field следом; Tempest Double (копия) всегда на 6/12/18.",
+    "buttons_tip": "Призывай Tempest Double по кулдауну -> копией нажимай Hand of Midas, отправляй её пушить линии и драться со всеми предметами -> ставь Magnetic Field под вышку или себя для 100% уклонения от дальних атак.",
+    "counter_tip": "Прыгай прямо ВНУТРЬ его купола Magnetic Field (внутри купола ты не промахиваешься!) или покупай Monkey King Bar / Black King Bar. Фокуси настоящего героя, когда он отделился от копии.",
+    "needs_review": false
+  },
+  "axe": {
+    "id": "axe",
+    "opendota_id": 2,
+    "name_en": "Axe",
+    "name_ru": "Акс",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "offlane"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "акс",
+      "акса",
+      "аксу",
+      "аксом",
+      "axe"
+    ],
+    "tags": [
+      "бкб_контроль",
+      "массовый_контроль",
+      "много_хп_броня",
+      "взрывной_берст",
+      "простой"
+    ],
+    "core_items": [
+      "phase_boots",
+      "blink",
+      "blade_mail",
+      "black_king_bar",
+      "shivas_guard"
+    ],
+    "skill_priority": "Макси Counter Helix (крутилка), затем Berserker's Call (агр); Battle Hunger в 1 на линии, ульт всегда по уровню.",
+    "buttons_tip": "Прыгай Blink прямо в 1–2 врагов -> мгновенно нажми Call + Blade Mail -> повесь Battle Hunger -> добивай ультом цель с низким HP.",
+    "counter_tip": "Не кучкуйся рядом с союзниками, чтобы не попасть в массовый агр; покупай Eul's Scepter (поднять Акса в ветра во время Blade Mail) и не бей его под шипами.",
+    "needs_review": false
+  },
+  "bane": {
+    "id": "bane",
+    "opendota_id": 3,
+    "name_en": "Bane",
+    "name_ru": "Бейн",
+    "primary_attr": "all",
+    "attack_type": "Ranged",
+    "roles": [
+      "hard_support",
+      "soft_support"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "бейн",
+      "бэйн",
+      "атропос",
+      "bane"
+    ],
+    "tags": [
+      "бкб_контроль",
+      "точечный_контроль",
+      "манадрейн",
+      "хил_и_реген"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "aether_lens",
+      "glimmer_cape",
+      "force_staff",
+      "aghanims_shard",
+      "blink"
+    ],
+    "skill_priority": "Макси Brain Sap (чистый урон и хил на линии) и Nightmare (сон) или Enfeeble; Fiend's Grip (долгий контроль сквозь BKB) всегда по уровню.",
+    "buttons_tip": "Поставь опасного врага в сон Nightmare -> нажми Glimmer Cape на себя -> схвати главного вражеского кора в Fiend's Grip (держит даже в BKB!) и не прерывай каст.",
+    "counter_tip": "ВСЕГДА держи стан/сайленс, чтобы мгновенно сбить его Fiend's Grip! Покупай Linken's Sphere, Lotus Orb (снимает контроль и отражает), и помни: если ударить спящего в Nightmare с руки, сон перейдёт на тебя!",
+    "needs_review": false
+  },
+  "batrider": {
+    "id": "batrider",
+    "opendota_id": 65,
+    "name_en": "Batrider",
+    "name_ru": "Бэтрайдер",
+    "primary_attr": "all",
+    "attack_type": "Ranged",
+    "roles": [
+      "offlane",
+      "mid",
+      "soft_support"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "бэт",
+      "бетрайдер",
+      "бэтрайдер",
+      "мышь",
+      "batrider"
+    ],
+    "tags": [
+      "бкб_контроль",
+      "точечный_контроль",
+      "маг_прокаст",
+      "эскейп"
+    ],
+    "core_items": [
+      "travel_boots",
+      "blink",
+      "force_staff",
+      "black_king_bar",
+      "octarine_core",
+      "ultimate_scepter"
+    ],
+    "skill_priority": "Макси Sticky Napalm (масло) и Firefly (полёт с огнём), Flamebreak в 1–2; Flaming Lasso всегда на 6/12/18.",
+    "buttons_tip": "Включи Firefly и BKB заранее -> Blink прямо на вражеского кора -> схвати его в Flaming Lasso (пробивает BKB) -> нажми Force Staff в сторону своей команды, чтобы утащить цель.",
+    "counter_tip": "На линии ОБЯЗАТЕЛЕН Magic Wand (масло заряжает стики мгновенно)! В мидгейме покупай Linken's Sphere (блокирует Lasso) и Lotus Orb / Aeon Disk на саппортах для спасения пойманного кора.",
+    "needs_review": false
+  },
+  "beastmaster": {
+    "id": "beastmaster",
+    "opendota_id": 38,
+    "name_en": "Beastmaster",
+    "name_ru": "Бистмастер",
+    "primary_attr": "all",
+    "attack_type": "Melee",
+    "roles": [
+      "offlane"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "бистмастер",
+      "бистмастеру",
+      "рексар",
+      "beastmaster",
+      "bm"
+    ],
+    "tags": [
+      "бкб_контроль",
+      "точечный_контроль",
+      "пуш_и_саммоны",
+      "маг_прокаст"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "helm_of_the_dominator",
+      "blink",
+      "ultimate_scepter",
+      "black_king_bar",
+      "helm_of_the_overlord"
+    ],
+    "skill_priority": "Макси Wild Axes (топоры усиливают весь урон по цели) и Call of the Wild (кабан/ястреб для пуша и обзора), Inner Beast следом; Primal Roar всегда по уровню.",
+    "buttons_tip": "Отправляй ястреба на разведку -> кинь Wild Axes -> Blink на главного кора врага -> дай Primal Roar (долгий стан сквозь BKB!) -> нажми BKB и забирай цель с командой и саммонами.",
+    "counter_tip": "Linken's Sphere и Lotus Orb отлично спасают от Primal Roar! Против его саммонов и быстрого пуша бери Crimson Guard и всегда держи ТП на защиту вышек.",
+    "needs_review": false
+  },
+  "bex": {
+    "id": "bex",
+    "opendota_id": 150,
+    "name_en": "Bex",
+    "name_ru": "Бекс",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "soft_support",
+      "hard_support",
+      "offlane"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "бекс",
+      "bex"
+    ],
+    "tags": [
+      "массовый_контроль",
+      "маг_прокаст",
+      "пуш_и_саммоны"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "glimmer_cape",
+      "force_staff",
+      "blink",
+      "black_king_bar"
+    ],
+    "skill_priority": "Макси основной скилл урона/контроля и бери ульт на 6/12/18 (уточни детали прокачки в игре по текущему патчу).",
+    "buttons_tip": "Держи безопасную позицию -> давай контроль по ключевым врагам в начале драки -> прикрывай команду защитными предметами (Glimmer/Force).",
+    "counter_tip": "Против магического контроля и урона покупай Black King Bar, Pipe и Force Staff; не кучкуйся с союзниками в узких проходах.",
+    "needs_review": true
+  },
+  "bloodseeker": {
+    "id": "bloodseeker",
+    "opendota_id": 4,
+    "name_en": "Bloodseeker",
+    "name_ru": "Бладсикер",
+    "primary_attr": "agi",
+    "attack_type": "Melee",
+    "roles": [
+      "carry",
+      "mid",
+      "offlane"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "бс",
+      "bs",
+      "сикер",
+      "бладсикер",
+      "блад",
+      "bloodseeker"
+    ],
+    "tags": [
+      "физ_урон",
+      "хил_и_реген",
+      "сайленс_и_рут",
+      "точечный_контроль",
+      "простой"
+    ],
+    "core_items": [
+      "phase_boots",
+      "maelstrom",
+      "black_king_bar",
+      "mjollnir",
+      "sange_and_yasha",
+      "basher"
+    ],
+    "skill_priority": "Макси Thirst (скорость бега и атаки) и Bloodrage (скорость атаки и урон скиллами), Blood Rite (сайленс) в 1–2; Rupture на 6/12/18.",
+    "buttons_tip": "Повесь Bloodrage на себя -> кинь Rupture на подвижного врага -> сразу поставь Blood Rite под него (либо получит сайленс, либо побежит и умрёт) -> жми BKB и бей.",
+    "counter_tip": "Если на тебя кинули Rupture — СТОЙ НА МЕСТЕ и нажми Town Portal Scroll (ТП) на базу (если рядом нет стана)! Помогают Linken's Sphere, Blade Mail, Ghost Scepter и антихил.",
+    "needs_review": false
+  },
+  "bounty_hunter": {
+    "id": "bounty_hunter",
+    "opendota_id": 62,
+    "name_en": "Bounty Hunter",
+    "name_ru": "Баунти Хантер",
+    "primary_attr": "agi",
+    "attack_type": "Melee",
+    "roles": [
+      "soft_support",
+      "offlane"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "бх",
+      "bh",
+      "баунти",
+      "баунти хантер",
+      "гондар",
+      "bounty hunter"
+    ],
+    "tags": [
+      "инвиз",
+      "маг_прокаст",
+      "взрывной_берст",
+      "простой"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "spirit_vessel",
+      "ultimate_scepter",
+      "glimmer_cape",
+      "force_staff",
+      "lotus_orb"
+    ],
+    "skill_priority": "Макси Shuriken Toss (урон) и Jinada (кража золота), Shadow Walk (инвиз со станом) в 1–2; Track всегда по уровню.",
+    "buttons_tip": "В инвизе разведывай врагов и вешай Track ДО начала драки (даёт вижен и бонусное золото) -> ударь из инвиза -> кинь Shuriken Toss -> отойди и снова кидай Track.",
+    "counter_tip": "Всегда носи Dust of Appearance и ставь Sentry Ward на линии! Снимай метку Track через диспел (Manta Style, Lotus Orb, Eul's, Guardian Greaves), чтобы не кормить врагов золотом.",
+    "needs_review": false
+  },
+  "brewmaster": {
+    "id": "brewmaster",
+    "opendota_id": 78,
+    "name_en": "Brewmaster",
+    "name_ru": "Брюмастер",
+    "primary_attr": "all",
+    "attack_type": "Melee",
+    "roles": [
+      "offlane"
+    ],
+    "difficulty": "hard",
+    "aliases": [
+      "брю",
+      "брюмастер",
+      "панда",
+      "пивовар",
+      "brewmaster",
+      "brew"
+    ],
+    "tags": [
+      "массовый_контроль",
+      "пуш_и_саммоны",
+      "уклон_миссы",
+      "много_хп_броня"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "urn_of_shadows",
+      "spirit_vessel",
+      "radiance",
+      "pipe",
+      "shivas_guard"
+    ],
+    "skill_priority": "Макси Cinder Brew (пиво) и Drunken Brawler (стойки брони/уклонения), Thunder Clap в 1–2; Primal Split (разделение на панд) всегда по уровню.",
+    "buttons_tip": "Кинь Cinder Brew -> дай Thunder Clap -> нажми Primal Split (до того, как умрёшь!) -> ветряной пандой подними опасного кора в Cyclone, земляной дай стан, а огненной бей саппортов.",
+    "counter_tip": "Лови его мгновенным сайленсом или контролем (Orchid, Scythe of Vyse), чтобы убить ДО нажатия Primal Split! Во время ульта не трать время на бег за всеми пандами — держи BKB и убивай Земляную/Ветряную панду.",
+    "needs_review": false
+  },
+  "bristleback": {
+    "id": "bristleback",
+    "opendota_id": 99,
+    "name_en": "Bristleback",
+    "name_ru": "Бристлбэк",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "offlane",
+      "carry"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "брист",
+      "бристл",
+      "бристлбэк",
+      "бристлбек",
+      "еж",
+      "bristleback",
+      "bb"
+    ],
+    "tags": [
+      "сильные_пассивки",
+      "много_хп_броня",
+      "хил_и_реген",
+      "физ_урон",
+      "простой"
+    ],
+    "core_items": [
+      "power_treads",
+      "vanguard",
+      "eternal_shroud",
+      "ultimate_scepter",
+      "bloodstone",
+      "black_king_bar"
+    ],
+    "skill_priority": "Макси Quill Spray (иголки), затем пассивку Bristleback (спина); Viscous Nasal Goo (сопли) на 1–2 для замедления, ульт по уровню.",
+    "buttons_tip": "Спамь иголками по кулдауну -> кидай сопли в цель -> когда тебя фокусят, разворачивайся к врагам спиной, чтобы пассивка резала урон.",
+    "counter_tip": "Всегда покупай Magic Wand на линии! В мидгейме бери Silver Edge (отключает спину) и антихил (Spirit Vessel, Shiva's, Skadi), и никогда не бей его в спину.",
+    "needs_review": false
+  },
+  "broodmother": {
+    "id": "broodmother",
+    "opendota_id": 61,
+    "name_en": "Broodmother",
+    "name_ru": "Бруда",
+    "primary_attr": "agi",
+    "attack_type": "Melee",
+    "roles": [
+      "mid",
+      "offlane",
+      "carry"
+    ],
+    "difficulty": "hard",
+    "aliases": [
+      "бруда",
+      "брудмазер",
+      "паук",
+      "паучиха",
+      "broodmother",
+      "brood"
+    ],
+    "tags": [
+      "пуш_и_саммоны",
+      "хил_и_реген",
+      "физ_урон",
+      "эскейп"
+    ],
+    "core_items": [
+      "soul_ring",
+      "orchid",
+      "black_king_bar",
+      "bloodthorn",
+      "nullifier",
+      "assault"
+    ],
+    "skill_priority": "Макси Spin Web (паутины) и Incapacitating Bite (замедление и миссы), Insatiable Hunger в 1–2; Spawn Spiderlings всегда на 6/12/18.",
+    "buttons_tip": "Захвати сетками линию и вражеский лес -> накопи паучков на крипах -> включи Insatiable Hunger + Orchid + BKB и забирай одиночных врагов, сразу ломая вышку.",
+    "counter_tip": "Покупай AoE-предметы для зачистки пауков (Mjollnir, Battle Fury, Shiva's Guard, Radiance), Crimson Guard и антихил (Spirit Vessel); носи Dust/Sentry против её побегов по сетке.",
+    "needs_review": false
+  },
+  "centaur": {
+    "id": "centaur",
+    "opendota_id": 96,
+    "name_en": "Centaur Warrunner",
+    "name_ru": "Кентавр",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "offlane"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "кентавр",
+      "кент",
+      "центавр",
+      "centaur",
+      "centaur warrunner"
+    ],
+    "tags": [
+      "много_хп_броня",
+      "массовый_контроль",
+      "взрывной_берст",
+      "простой"
+    ],
+    "core_items": [
+      "phase_boots",
+      "blink",
+      "blade_mail",
+      "pipe",
+      "crimson_guard",
+      "heart"
+    ],
+    "skill_priority": "Макси Double Edge (урон) или Hoof Stomp (стан), пассивку Retaliate в 1–2 на линию; ульт Stampede на 6/12/18.",
+    "buttons_tip": "Blink в цель -> Hoof Stomp -> Double Edge -> включи Blade Mail / Pipe; ульт Stampede нажимай, чтобы команда догнала врагов или убежала из плохой драки.",
+    "counter_tip": "Кентавр очень толстый — не трать в него все кнопки, если рядом стоят его тонкие коры; против его HP хорошо работают Spirit Vessel и процентный урон.",
+    "needs_review": false
+  },
+  "chaos_knight": {
+    "id": "chaos_knight",
+    "opendota_id": 81,
+    "name_en": "Chaos Knight",
+    "name_ru": "Хаос Найт",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "carry",
+      "offlane"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "цк",
+      "ck",
+      "чаос",
+      "хаос",
+      "хаос найт",
+      "chaos knight"
+    ],
+    "tags": [
+      "иллюзии",
+      "физ_урон",
+      "точечный_контроль",
+      "взрывной_берст",
+      "простой"
+    ],
+    "core_items": [
+      "power_treads",
+      "armlet",
+      "echo_sabre",
+      "manta",
+      "black_king_bar",
+      "heart"
+    ],
+    "skill_priority": "Макси Chaos Strike (крит и вампиризм) и Reality Rift (притяжка), Chaos Bolt (стан) держи на 1–2 до мидгейма; ульт на 6/12/18.",
+    "buttons_tip": "Включи Armlet ДО нажатия ульта (иллюзии скопируют силу!) -> ульт -> Reality Rift на тонкую цель -> Chaos Bolt -> BKB и забирай героя.",
+    "counter_tip": "Бери AoE-урон против иллюзий (Mjollnir, Battle Fury, Shiva's Guard) и Crimson Guard / Ghost Scepter против его взрывного физ-урона; не отдавай ульты в иллюзию.",
+    "needs_review": false
+  },
+  "chen": {
+    "id": "chen",
+    "opendota_id": 66,
+    "name_en": "Chen",
+    "name_ru": "Чен",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "hard_support",
+      "soft_support"
+    ],
+    "difficulty": "hard",
+    "aliases": [
+      "чен",
+      "chen"
+    ],
+    "tags": [
+      "пуш_и_саммоны",
+      "хил_и_реген",
+      "глобалка",
+      "сильные_баффы"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "mekansm",
+      "vladmir",
+      "solar_crest",
+      "guardian_greaves",
+      "pipe"
+    ],
+    "skill_priority": "Макси Holy Persuasion (приручение лесных крипов) и Penitence (ускорение атак по цели), Divine Favor в 1–2; Hand of God всегда на 6/12/18.",
+    "buttons_tip": "Приручай сильных лесных крипов с аурами и станами -> в драке кинь Penitence на цель -> контролируй крипов вперёд, сам стой сзади -> жми Hand of God для глобального хила команды.",
+    "counter_tip": "Обязательно покупай антихил (Spirit Vessel, Shiva's Guard, Skadi) против его глобального хила, а против армии крипов — Crimson Guard, Mjollnir и Hand of Midas.",
+    "needs_review": false
+  },
+  "clinkz": {
+    "id": "clinkz",
+    "opendota_id": 56,
+    "name_en": "Clinkz",
+    "name_ru": "Клинкз",
+    "primary_attr": "agi",
+    "attack_type": "Ranged",
+    "roles": [
+      "carry",
+      "mid"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "клинкз",
+      "боник",
+      "бон флетчер",
+      "clinkz"
+    ],
+    "tags": [
+      "инвиз",
+      "физ_урон",
+      "взрывной_берст",
+      "пуш_и_саммоны"
+    ],
+    "core_items": [
+      "power_treads",
+      "desolator",
+      "orchid",
+      "dragon_lance",
+      "black_king_bar",
+      "bloodthorn"
+    ],
+    "skill_priority": "Макси Tar Bomb (замедление и бонусный урон) и Strafe (скорость атаки со скелетами), Skeleton Walk в 1–2; Death Pact всегда по уровню.",
+    "buttons_tip": "Съешь крупного крипа через Death Pact -> зайди за спину в инвизе Skeleton Walk -> кинь Tar Bomb + Orchid -> включи Strafe (и BKB при опасности) -> сотри тонкую цель.",
+    "counter_tip": "Обязательны Dust of Appearance, Sentry Ward и Ghost Scepter / Force Staff для саппортов! Не ходи в одиночку по пустым линиям — Клинкз ищет именно соло-фраги.",
+    "needs_review": false
+  },
+  "crystal_maiden": {
+    "id": "crystal_maiden",
+    "opendota_id": 5,
+    "name_en": "Crystal Maiden",
+    "name_ru": "Кристал Мейден",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "hard_support",
+      "soft_support"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "цм",
+      "cm",
+      "цмка",
+      "кристалка",
+      "кристал мейден",
+      "crystal maiden"
+    ],
+    "tags": [
+      "маг_прокаст",
+      "сайленс_и_рут",
+      "массовый_контроль",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "tranquil_boots",
+      "glimmer_cape",
+      "force_staff",
+      "aghanims_shard",
+      "blink",
+      "black_king_bar"
+    ],
+    "skill_priority": "Макси Crystal Nova (замедление и урон) и Frostbite (рут), Arcane Aura в 1–2 для маны команде; Freezing Field всегда на 6/12/18.",
+    "buttons_tip": "Стой позади -> кинь Crystal Nova и Frostbite в опасного врага -> когда враги потратили станы, нажми Glimmer Cape (или BKB) и сразу включи Freezing Field в центре драки.",
+    "counter_tip": "У ЦМ очень мало HP и скорости — убивай её первой в драке! Всегда сохраняй хотя бы один стан/сайленс, чтобы мгновенно сбить её ульт Freezing Field, и носи Dust против Glimmer.",
+    "needs_review": false
+  },
+  "dark_seer": {
+    "id": "dark_seer",
+    "opendota_id": 55,
+    "name_en": "Dark Seer",
+    "name_ru": "Дарк Сир",
+    "primary_attr": "int",
+    "attack_type": "Melee",
+    "roles": [
+      "offlane"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "дс",
+      "ds",
+      "дарк сир",
+      "сир",
+      "dark seer"
+    ],
+    "tags": [
+      "массовый_контроль",
+      "иллюзии",
+      "маг_прокаст",
+      "сильные_баффы"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "mekansm",
+      "pipe",
+      "blink",
+      "guardian_greaves",
+      "shivas_guard"
+    ],
+    "skill_priority": "Макси Ion Shell (щит урона для фарма и давления) и Surge (максимальная скорость), Vacuum в 1–2 к мидгейму; Wall of Replica на 6/12/18.",
+    "buttons_tip": "Вешай Ion Shell и Surge на своего переднего кора -> в драке прыгай Blink -> стяни врагов Vacuum прямо в Wall of Replica -> включи ауры (Pipe, Greaves, Shiva's).",
+    "counter_tip": "Снимай Ion Shell и Surge через диспел (Oracle, Eul's, Nullifier); не кучкуйся с союзниками в узких проходах, чтобы не попасть всей командой в связку Vacuum + Wall.",
+    "needs_review": false
+  },
+  "dark_willow": {
+    "id": "dark_willow",
+    "opendota_id": 119,
+    "name_en": "Dark Willow",
+    "name_ru": "Дарк Виллоу",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "soft_support",
+      "hard_support"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "фея",
+      "виллоу",
+      "дарк виллоу",
+      "dw",
+      "dark willow"
+    ],
+    "tags": [
+      "маг_прокаст",
+      "сайленс_и_рут",
+      "массовый_контроль",
+      "взрывной_берст",
+      "эскейп"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "cyclone",
+      "glimmer_cape",
+      "force_staff",
+      "aghanims_shard",
+      "blink"
+    ],
+    "skill_priority": "Макси Shadow Realm (неуязвимость к таргету и сильная тычка) и Bramble Maze (кусты-рут) или Cursed Crown (отложенный стан); Bedlam и Terrorize по уровню.",
+    "buttons_tip": "Кинь Cursed Crown на врага -> поставь Bramble Maze вокруг него -> спрячься в Shadow Realm, подойди вплотную и включи Bedlam (огромный маг-урон в одну цель) -> используй Terrorize, чтобы разогнать врагов.",
+    "counter_tip": "Её Shadow Realm не защищает от урона по области (AoE-скиллы) и от Black King Bar! Покупай BKB, Pipe, Lotus Orb или Manta (чтобы снять Cursed Crown и рут).",
+    "needs_review": false
+  },
+  "dawnbreaker": {
+    "id": "dawnbreaker",
+    "opendota_id": 135,
+    "name_en": "Dawnbreaker",
+    "name_ru": "Донбрейкер",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "offlane",
+      "soft_support"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "дб",
+      "донбрейкер",
+      "даунбрейкер",
+      "валя",
+      "dawnbreaker"
+    ],
+    "tags": [
+      "глобалка",
+      "хил_и_реген",
+      "массовый_контроль",
+      "физ_урон"
+    ],
+    "core_items": [
+      "phase_boots",
+      "echo_sabre",
+      "black_king_bar",
+      "harpoon",
+      "desolator",
+      "ultimate_scepter"
+    ],
+    "skill_priority": "Макси Celestial Hammer (молот для урона и мобильности), затем Starbreaker (крутилка); пассивку в 1, ульт всегда по уровню.",
+    "buttons_tip": "Фарми дальнюю линию, а при начале драки жми ульт Solar Guardian на союзника в центре замеса -> после приземления жми BKB -> Starbreaker -> кидай молот в убегающего.",
+    "counter_tip": "Когда видишь жёлтый круг её ульта на земле — сразу выходи из зоны, чтобы не поймать стан; её прилёт можно сбить станом/сайленсом в момент подготовки или купить антихил.",
+    "needs_review": false
+  },
+  "dazzle": {
+    "id": "dazzle",
+    "opendota_id": 50,
+    "name_en": "Dazzle",
+    "name_ru": "Даззл",
+    "primary_attr": "all",
+    "attack_type": "Ranged",
+    "roles": [
+      "hard_support",
+      "soft_support",
+      "mid"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "даззл",
+      "дазл",
+      "крест",
+      "dazzle"
+    ],
+    "tags": [
+      "хил_и_реген",
+      "сильные_баффы",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "holy_locket",
+      "glimmer_cape",
+      "force_staff",
+      "aghanims_shard",
+      "solar_crest"
+    ],
+    "skill_priority": "Макси Shadow Wave (хил) и Shallow Grave (крест бессмертия на 5 секунд), Poison Touch в 1–2 на линию; ульт бери по уровню.",
+    "buttons_tip": "ВСЕГДА стой далеко позади команды, чтобы тебя не убили первым -> держи Shallow Grave наготове и вешай на кора при 15–20% HP -> сразу залей Shadow Wave + Holy Locket + Glimmer.",
+    "counter_tip": "В КАЖДОЙ драке фокуси самого Даззла первым, чтобы он отдал крест в себя! Покупай антихил (Spirit Vessel, Shiva's) и Eul's Scepter (подними врага под крестом в ветра, чтобы он не бил и умер после креста).",
+    "needs_review": false
+  },
+  "death_prophet": {
+    "id": "death_prophet",
+    "opendota_id": 43,
+    "name_en": "Death Prophet",
+    "name_ru": "Дез Профет",
+    "primary_attr": "all",
+    "attack_type": "Ranged",
+    "roles": [
+      "mid",
+      "offlane"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "дп",
+      "dp",
+      "баньша",
+      "профетка",
+      "дез профет",
+      "death prophet"
+    ],
+    "tags": [
+      "пуш_и_саммоны",
+      "хил_и_реген",
+      "сайленс_и_рут",
+      "физ_урон",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "phase_boots",
+      "cyclone",
+      "black_king_bar",
+      "shivas_guard",
+      "eternal_shroud",
+      "ultimate_scepter"
+    ],
+    "skill_priority": "Макси Crypt Swarm (фарм) и Spirit Siphon (высасывание HP для дикого хила), Silence в 1–2; Exorcism (духи) всегда на 6/12/18.",
+    "buttons_tip": "Включи Exorcism + BKB -> повесь Spirit Siphon на 2–3 ближайших врагов (будешь почти бессмертным!) -> дай Silence в вражеских магов -> если тебя фокусят, подними себя в Eul's (духи продолжают бить!).",
+    "counter_tip": "ОБЯЗАТЕЛЕН антихил (Spirit Vessel, Shiva's Guard, Eye of Skadi) против Spirit Siphon! Когда она включила Exorcism — отойди на 30 секунд (не дерись под её духами) и покупай броню/Crimson Guard (духи бьют физ-уроном).",
+    "needs_review": false
+  },
+  "disruptor": {
+    "id": "disruptor",
+    "opendota_id": 87,
+    "name_en": "Disruptor",
+    "name_ru": "Дизраптор",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "hard_support",
+      "soft_support"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "дизраптор",
+      "диз",
+      "тралл",
+      "disruptor"
+    ],
+    "tags": [
+      "массовый_контроль",
+      "сайленс_и_рут",
+      "маг_прокаст",
+      "простой"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "glimmer_cape",
+      "force_staff",
+      "aghanims_shard",
+      "ultimate_scepter",
+      "blink"
+    ],
+    "skill_priority": "Макси Glimpse (возврат врага на 4 секунды назад!) и Thunder Strike на линии, Kinetic Field (круг) следом; Static Storm всегда по уровню.",
+    "buttons_tip": "Верни убегающего или только прилетевшего на ТП врага через Glimpse -> сразу поставь на точку приземления Kinetic Field + Static Storm (сайленс по области) -> прикрывайся Glimmer/Force.",
+    "counter_tip": "ОБЯЗАТЕЛЕН Black King Bar (нажимай его ДО того, как попадёшь в Static Storm с Aghanim's Scepter, потому что Аганим запрещает жать предметы!). Также помогает Linken's Sphere от Glimpse.",
+    "needs_review": false
+  },
+  "doom_bringer": {
+    "id": "doom_bringer",
+    "opendota_id": 69,
+    "name_en": "Doom",
+    "name_ru": "Дум",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "offlane"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "дум",
+      "люцифер",
+      "doom",
+      "doom bringer"
+    ],
+    "tags": [
+      "бкб_контроль",
+      "точечный_контроль",
+      "сайленс_и_рут",
+      "много_хп_броня"
+    ],
+    "core_items": [
+      "phase_boots",
+      "hand_of_midas",
+      "blink",
+      "black_king_bar",
+      "shivas_guard",
+      "refresher"
+    ],
+    "skill_priority": "Макси Scorched Earth (огонь и скорость) и Devour (поедание крипов для золота), Infernal Blade в 1; ульт Doom всегда по уровню.",
+    "buttons_tip": "Включи Scorched Earth -> Blink на главного кора врага -> сначала сбей Linken's Sphere (если есть) Infernal Blade -> повесь ульт Doom -> включи BKB и Shiva's.",
+    "counter_tip": "Обязательно покупай Linken's Sphere (блокирует ульт Doom) или Lotus Orb на саппорте; не стой в одиночку без вижена, если у Дума готов Blink и ульт.",
+    "needs_review": false
+  },
+  "dragon_knight": {
+    "id": "dragon_knight",
+    "opendota_id": 49,
+    "name_en": "Dragon Knight",
+    "name_ru": "Драгон Найт",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "mid",
+      "carry",
+      "offlane"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "дк",
+      "dk",
+      "драгон найт",
+      "дракон",
+      "dragon knight"
+    ],
+    "tags": [
+      "много_хп_броня",
+      "точечный_контроль",
+      "пуш_и_саммоны",
+      "физ_урон",
+      "простой"
+    ],
+    "core_items": [
+      "power_treads",
+      "mage_slayer",
+      "blink",
+      "black_king_bar",
+      "manta",
+      "greater_crit"
+    ],
+    "skill_priority": "Макси Breathe Fire (дыхание для фарма и снижения урона врага), затем пассивку/стан по линии; ульт Elder Dragon Form всегда на 6/12/18.",
+    "buttons_tip": "Превратись в дракона заранее -> Blink на ключевую цель -> мгновенный Dragon Tail (стан) -> Breathe Fire -> включи BKB и бей, потом ломай вышку.",
+    "counter_tip": "Он очень плотный с бронёй — бери магический урон, снижение брони (Desolator, Assault) или Silver Edge (отключает его пассивку на броню и реген).",
+    "needs_review": false
+  },
+  "drow_ranger": {
+    "id": "drow_ranger",
+    "opendota_id": 6,
+    "name_en": "Drow Ranger",
+    "name_ru": "Дроу Рейнджер",
+    "primary_attr": "agi",
+    "attack_type": "Ranged",
+    "roles": [
+      "carry"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "дровка",
+      "тракса",
+      "дроу",
+      "дроу рейнджер",
+      "drow",
+      "drow ranger"
+    ],
+    "tags": [
+      "физ_урон",
+      "сайленс_и_рут",
+      "много_хп_броня",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "power_treads",
+      "dragon_lance",
+      "manta",
+      "hurricane_pike",
+      "black_king_bar",
+      "butterfly"
+    ],
+    "skill_priority": "Макси Frost Arrows (ледяные стрелы) и Multishot (залп для фарма), Gust (сайленс и отталкивание) в 1; Marksmanship всегда на 6/12/18.",
+    "buttons_tip": "Всегда стой далеко позади своей команды (если враг вплотную, ульт выключается!) -> бей с Frost Arrows -> если на тебя прыгнули, оттолкни врага Gust или Hurricane Pike и нажми BKB.",
+    "counter_tip": "Прыгай прямо вплотную к ней через Blink Dagger или Shadow Blade — в ближнем радиусе её ульт отключается и она теряет броню и урон! Против Gust бери Manta или BKB.",
+    "needs_review": false
+  },
+  "earth_spirit": {
+    "id": "earth_spirit",
+    "opendota_id": 107,
+    "name_en": "Earth Spirit",
+    "name_ru": "Земеля",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "soft_support",
+      "mid"
+    ],
+    "difficulty": "hard",
+    "aliases": [
+      "земеля",
+      "ерс спирит",
+      "земляной спирит",
+      "earth spirit",
+      "es"
+    ],
+    "tags": [
+      "эскейп",
+      "массовый_контроль",
+      "сайленс_и_рут",
+      "маг_прокаст"
+    ],
+    "core_items": [
+      "urn_of_shadows",
+      "spirit_vessel",
+      "blade_mail",
+      "black_king_bar",
+      "cyclone"
+    ],
+    "skill_priority": "Макси Rolling Boulder (вкат со станом) и Geomagnetic Grip (сайленс), Boulder Smash в 1–2; ульт Magnetize по уровню.",
+    "buttons_tip": "Вкатывайся Rolling Boulder с камнем в цель -> вытолкни её к команде через Smash -> дай Grip (сайленс) -> повесь Magnetize и обновляй камнями.",
+    "counter_tip": "Купи предмет на диспел (Manta Style, Eul's, Lotus Orb, BKB), чтобы мгновенно снимать его сайленс и яд от ульта Magnetize; уклоняйся от вката в сторону.",
+    "needs_review": false
+  },
+  "earthshaker": {
+    "id": "earthshaker",
+    "opendota_id": 7,
+    "name_en": "Earthshaker",
+    "name_ru": "Шейкер",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "soft_support",
+      "offlane",
+      "mid"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "шейкер",
+      "ерсшейкер",
+      "earthshaker",
+      "shaker"
+    ],
+    "tags": [
+      "массовый_контроль",
+      "взрывной_берст",
+      "маг_прокаст",
+      "точечный_контроль"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "blink",
+      "ultimate_scepter",
+      "black_king_bar",
+      "octarine_core"
+    ],
+    "skill_priority": "Макси Aftershock (пассивный стан вокруг себя) и Fissure (борозда) или Enchant Totem (если кор); ульт Echo Slam на 6/12/18.",
+    "buttons_tip": "Заранее прожми Enchant Totem перед прыжком -> Blink в скопление врагов -> Echo Slam -> удар тотемом -> ещё Enchant Totem -> перекрой отход Fissure.",
+    "counter_tip": "Никогда не стойте впятером в одной пачке крипов или в узком проходе! Покупай BKB, Aeon Disk и держи вижен по флангам, чтобы сбивать ему Blink.",
+    "needs_review": false
+  },
+  "elder_titan": {
+    "id": "elder_titan",
+    "opendota_id": 103,
+    "name_en": "Elder Titan",
+    "name_ru": "Элдер Титан",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "soft_support",
+      "hard_support",
+      "offlane"
+    ],
+    "difficulty": "hard",
+    "aliases": [
+      "титан",
+      "элдер",
+      "элдер титан",
+      "elder titan",
+      "et"
+    ],
+    "tags": [
+      "массовый_контроль",
+      "физ_урон",
+      "маг_прокаст"
+    ],
+    "core_items": [
+      "tranquil_boots",
+      "aghanims_shard",
+      "black_king_bar",
+      "solar_crest",
+      "force_staff"
+    ],
+    "skill_priority": "Макси Astral Spirit (дух) и Natural Order (аура снятия брони/резиста), Echo Stomp (сон) держи на 2–3; ульт по уровню.",
+    "buttons_tip": "Отправь Astral Spirit через крипов и врагов -> усыпи Echo Stomp -> сразу кинь Earth Splitter (ульт) под спящих -> верни духа, получи огромный урон с руки и бей.",
+    "counter_tip": "Аура Natural Order снимает ВСЮ базовую броню (особенно больно ловкачам) — собирай предметы с прямой бронёй (+броня: Assault Cuirass, Shiva's, Lotus Orb) и BKB.",
+    "needs_review": false
+  },
+  "ember_spirit": {
+    "id": "ember_spirit",
+    "opendota_id": 106,
+    "name_en": "Ember Spirit",
+    "name_ru": "Эмбер Спирит",
+    "primary_attr": "agi",
+    "attack_type": "Melee",
+    "roles": [
+      "mid"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "эмбер",
+      "эмбер спирит",
+      "огненный спирит",
+      "ember",
+      "ember spirit"
+    ],
+    "tags": [
+      "эскейп",
+      "маг_прокаст",
+      "сайленс_и_рут",
+      "физ_урон"
+    ],
+    "core_items": [
+      "phase_boots",
+      "mage_slayer",
+      "maelstrom",
+      "black_king_bar",
+      "shivas_guard",
+      "kaya_and_sange"
+    ],
+    "skill_priority": "Макси Sleight of Fist (фисты) и Flame Guard (огненный щит) или Searing Chains (цепи); Fire Remnant всегда на 6/12/18.",
+    "buttons_tip": "ВСЕГДА ставь запасной Remnant в безопасном месте перед дракой -> входи через Sleight of Fist + Searing Chains -> включай Flame Guard и BKB -> при фокусе мгновенно улетай на запасной Remnant.",
+    "counter_tip": "Лови его сайленсом или мгновенным контролем (Orchid, Scythe of Vyse, Rod of Atos / Gleipnir) — в сайленсе он не может улететь на Remnant! Eul's и Nullifier снимают его огненный щит.",
+    "needs_review": false
+  },
+  "enchantress": {
+    "id": "enchantress",
+    "opendota_id": 58,
+    "name_en": "Enchantress",
+    "name_ru": "Энча",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "hard_support",
+      "soft_support",
+      "offlane"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "энча",
+      "коза",
+      "энчантресс",
+      "enchantress",
+      "ench"
+    ],
+    "tags": [
+      "хил_и_реген",
+      "сильные_пассивки",
+      "сильные_баффы",
+      "пуш_и_саммоны"
+    ],
+    "core_items": [
+      "power_treads",
+      "dragon_lance",
+      "hurricane_pike",
+      "force_staff",
+      "black_king_bar",
+      "orchid"
+    ],
+    "skill_priority": "Макси Impetus (чистый урон с дистанции) и Enchant (приручение крипов / замедление и диспел врагов) или Nature's Attendants (лечение); Untouchable всегда по уровню.",
+    "buttons_tip": "Держи максимальную дистанцию -> кинь Enchant на врага, чтобы снять его баффы и замедлить -> закидывай Impetus с автокаста -> нажимай Nature's Attendants при получении урона и отпрыгивай Hurricane Pike.",
+    "counter_tip": "У Энчи очень мало HP, и её ульт Untouchable защищает только от обычных атак с руки! Убивай её магическим прокастом или купи Silver Edge (выключает Untouchable) и антихил (Spirit Vessel).",
+    "needs_review": false
+  },
+  "enigma": {
+    "id": "enigma",
+    "opendota_id": 33,
+    "name_en": "Enigma",
+    "name_ru": "Энигма",
+    "primary_attr": "all",
+    "attack_type": "Ranged",
+    "roles": [
+      "offlane",
+      "soft_support"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "энигма",
+      "енигма",
+      "блекхол",
+      "enigma"
+    ],
+    "tags": [
+      "бкб_контроль",
+      "массовый_контроль",
+      "пуш_и_саммоны",
+      "маг_прокаст"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "vladmir",
+      "blink",
+      "black_king_bar",
+      "refresher",
+      "octarine_core"
+    ],
+    "skill_priority": "Макси Demonic Summoning (эйдолоны для фарма и пуша) и Malefice (микростаны), Midnight Pulse в 1–2; Black Hole всегда на 6/12/18.",
+    "buttons_tip": "Не жди идеального Блекхола в пятерых — забери 1–2 главных коров! Положи Midnight Pulse -> нажми BKB -> Blink -> Black Hole (держит сквозь BKB!) и не двигайся, чтобы не отменить каст.",
+    "counter_tip": "НИКОГДА не кучкуйся с союзниками в драке и у Рошана! Покупай Linken's Sphere, Aeon Disk и держи одного героя с контролем сквозь BKB далеко сзади, чтобы мгновенно сбить Black Hole.",
+    "needs_review": false
+  },
+  "faceless_void": {
+    "id": "faceless_void",
+    "opendota_id": 41,
+    "name_en": "Faceless Void",
+    "name_ru": "Войд",
+    "primary_attr": "agi",
+    "attack_type": "Melee",
+    "roles": [
+      "carry"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "войд",
+      "фейслесс войд",
+      "faceless void",
+      "void"
+    ],
+    "tags": [
+      "бкб_контроль",
+      "массовый_контроль",
+      "эскейп",
+      "физ_урон"
+    ],
+    "core_items": [
+      "power_treads",
+      "maelstrom",
+      "manta",
+      "black_king_bar",
+      "mjollnir",
+      "butterfly"
+    ],
+    "skill_priority": "Макси Time Walk (откат HP и прыжок) и Time Lock (пассивный баш), Time Dilation в 1–2; Chronosphere всегда на 6/12/18.",
+    "buttons_tip": "Не прыгай первым вслепую — дождись, пока 2–3 врага встанут рядом (и не поймай своих союзников!) -> Time Walk -> поставь Chronosphere -> включи BKB и забери самого опасного врага.",
+    "counter_tip": "Держи широкую позиционку, чтобы не попасть в Хроносферу всей командой! Покупай Aeon Disk, Wind Waker или саппорт-сейвы снаружи купола, а самого Войда лови сайленсом до Time Walk.",
+    "needs_review": false
+  },
+  "furion": {
+    "id": "furion",
+    "opendota_id": 53,
+    "name_en": "Nature's Prophet",
+    "name_ru": "Фурион",
+    "primary_attr": "all",
+    "attack_type": "Ranged",
+    "roles": [
+      "soft_support",
+      "hard_support",
+      "offlane",
+      "carry"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "фурион",
+      "фура",
+      "нп",
+      "np",
+      "профет",
+      "natures prophet"
+    ],
+    "tags": [
+      "глобалка",
+      "пуш_и_саммоны",
+      "сайленс_и_рут",
+      "физ_урон"
+    ],
+    "core_items": [
+      "power_treads",
+      "urn_of_shadows",
+      "orchid",
+      "maelstrom",
+      "black_king_bar",
+      "gungir"
+    ],
+    "skill_priority": "Макси Teleportation (глобальный ТП по всей карте) и Sprout (деревья с уроном/хилом), Nature's Call (энты) по роли; Wrath of Nature всегда по уровню.",
+    "buttons_tip": "Смотри на мини-карту каждые 5 секунд -> прилетай через Teleportation за спину врага -> закрой его в Sprout -> повесь Orchid/Urn и забери фраг, а затем пушь пустые линии.",
+    "counter_tip": "ВСЕМ в команде нужен Quelling Blade, Battle Fury или Force Staff, чтобы мгновенно выходить из его деревьев Sprout! Всегда носи Town Portal Scroll против его сплит-пуша и не ходи с низким HP под его глобальный ульт.",
+    "needs_review": false
+  },
+  "grimstroke": {
+    "id": "grimstroke",
+    "opendota_id": 121,
+    "name_en": "Grimstroke",
+    "name_ru": "Гримстрок",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "hard_support",
+      "soft_support"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "грим",
+      "гримстрок",
+      "художник",
+      "grimstroke"
+    ],
+    "tags": [
+      "сайленс_и_рут",
+      "маг_прокаст",
+      "массовый_контроль",
+      "точечный_контроль"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "aether_lens",
+      "glimmer_cape",
+      "force_staff",
+      "aghanims_shard",
+      "sheepstick"
+    ],
+    "skill_priority": "Макси Stroke of Fate (мазок кистью) и Ink Swell (стан на союзника), Phantom's Embrace (призрак-сайленс) в 1–2; Soulbind всегда на 6/12/18.",
+    "buttons_tip": "Повесь Ink Swell на своего инициатора перед прыжком -> свяжи двух врагов через Soulbind -> кинь в них Phantom's Embrace (призрак сядет сразу на двоих!) -> добей Stroke of Fate.",
+    "counter_tip": "ВСЕГДА быстро убей призрака (Phantom's Embrace) 2–3 тычками, иначе он обновит кулдаун и даст огромный урон! Покупай Manta Style, Lotus Orb, BKB и держи дистанцию от союзника под Soulbind.",
+    "needs_review": false
+  },
+  "gyrocopter": {
+    "id": "gyrocopter",
+    "opendota_id": 72,
+    "name_en": "Gyrocopter",
+    "name_ru": "Гирокоптер",
+    "primary_attr": "agi",
+    "attack_type": "Ranged",
+    "roles": [
+      "carry",
+      "soft_support",
+      "hard_support"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "гиро",
+      "гирокоптер",
+      "вертолет",
+      "gyro",
+      "gyrocopter"
+    ],
+    "tags": [
+      "физ_урон",
+      "маг_прокаст",
+      "взрывной_берст",
+      "иллюзии",
+      "простой"
+    ],
+    "core_items": [
+      "power_treads",
+      "ultimate_scepter",
+      "greater_crit",
+      "black_king_bar",
+      "satanic",
+      "butterfly"
+    ],
+    "skill_priority": "На керри макси Flak Cannon (залп по всем) для стаков и фарма + Rocket Barrage; на саппорте — Rocket Barrage и Homing Missile. Call Down всегда по уровню.",
+    "buttons_tip": "Кинь Call Down (ульт) в центр драки -> включи Flak Cannon + BKB и бей ближайшую цель, чтобы залп накрывал всех врагов -> если враг подошёл близко, жми Rocket Barrage.",
+    "counter_tip": "В начале игры не стой с ним 1 на 1 без крипов (Rocket Barrage бьёт только тебя)! Против его урона бери Ghost Scepter, Crimson Guard, Heaven's Halberd и Blade Mail.",
+    "needs_review": false
+  },
+  "hoodwink": {
+    "id": "hoodwink",
+    "opendota_id": 123,
+    "name_en": "Hoodwink",
+    "name_ru": "Худвинк",
+    "primary_attr": "agi",
+    "attack_type": "Ranged",
+    "roles": [
+      "soft_support",
+      "hard_support"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "белка",
+      "худвинк",
+      "hoodwink"
+    ],
+    "tags": [
+      "маг_прокаст",
+      "точечный_контроль",
+      "сильные_пассивки",
+      "эскейп",
+      "взрывной_берст"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "maelstrom",
+      "gungir",
+      "force_staff",
+      "aether_lens",
+      "sheepstick"
+    ],
+    "skill_priority": "Макси Acorn Shot (жёлудь) и Bushwhack (стан к дереву), Scurry (уклонение и бег по деревьям) в 1; Sharpshooter всегда на 6/12/18.",
+    "buttons_tip": "Кинь Acorn Shot на землю рядом с врагом (вырастет дерево) -> сразу кинь Bushwhack в это дерево (мгновенный стан!) -> заряди Sharpshooter (даёт Break и огромный урон).",
+    "counter_tip": "Не стой рядом с деревьями на линии и руби их Quelling Blade! В мидгейме покупай Force Staff, Glimmer Cape, Pipe и BKB, чтобы уходить от её сетки и снайперского выстрела.",
+    "needs_review": false
+  },
+  "huskar": {
+    "id": "huskar",
+    "opendota_id": 59,
+    "name_en": "Huskar",
+    "name_ru": "Хускар",
+    "primary_attr": "str",
+    "attack_type": "Ranged",
+    "roles": [
+      "mid",
+      "carry",
+      "offlane"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "хускар",
+      "хуск",
+      "huskar"
+    ],
+    "tags": [
+      "хил_и_реген",
+      "сильные_пассивки",
+      "физ_урон",
+      "маг_прокаст",
+      "сайленс_и_рут"
+    ],
+    "core_items": [
+      "armlet",
+      "black_king_bar",
+      "heavens_halberd",
+      "satanic",
+      "ultimate_scepter"
+    ],
+    "skill_priority": "Макси Berserker's Blood (пассивка скорости и регена) и Burning Spear (огненные копья); Inner Fire в 1 для отталкивания, ульт по уровню.",
+    "buttons_tip": "Включи Armlet -> прыгай ультом Life Break в цель -> дай Inner Fire (обезоружит ближников) -> включи BKB и закидывай копьями; на низком HP держи Armlet активным.",
+    "counter_tip": "Главные контры — антихил (Spirit Vessel, Shiva's Guard, Skadi) и отключение пассивки (Silver Edge). Не дерись с ним 1 на 1 в начале игры, бей втроём под станом.",
+    "needs_review": false
+  },
+  "invoker": {
+    "id": "invoker",
+    "opendota_id": 74,
+    "name_en": "Invoker",
+    "name_ru": "Инвокер",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "mid",
+      "soft_support"
+    ],
+    "difficulty": "hard",
+    "aliases": [
+      "инвокер",
+      "вокера",
+      "вокер",
+      "каэль",
+      "invoker",
+      "invo"
+    ],
+    "tags": [
+      "маг_прокаст",
+      "массовый_контроль",
+      "глобалка",
+      "инвиз",
+      "взрывной_берст"
+    ],
+    "core_items": [
+      "urn_of_shadows",
+      "spirit_vessel",
+      "hand_of_midas",
+      "black_king_bar",
+      "ultimate_scepter",
+      "sheepstick"
+    ],
+    "skill_priority": "Выбери одну ветку на старт: Quas-Wex (контроль, EMP, роум) или Quas-Exort (Sun Strike, Forge Spirit, урон) и качай Invoke по уровню.",
+    "buttons_tip": "Держи Tornado + EMP (или Cold Snap + Meteor) наготове -> инициируй или лови в контроль союзника -> нажимай BKB, чтобы дать полный прокаст, и уходи в Ghost Walk при фокусе.",
+    "counter_tip": "Покупай Black King Bar, Force Staff (выпрыгнуть из Метеора/Катака), Dust of Appearance (против его инвиза Ghost Walk) и сайленс (Orchid) — без кнопок Инвокер очень уязвим.",
+    "needs_review": false
+  },
+  "jakiro": {
+    "id": "jakiro",
+    "opendota_id": 64,
+    "name_en": "Jakiro",
+    "name_ru": "Джакиро",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "hard_support",
+      "soft_support"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "джакиро",
+      "тхд",
+      "драконы",
+      "jakiro",
+      "thd"
+    ],
+    "tags": [
+      "маг_прокаст",
+      "массовый_контроль",
+      "пуш_и_саммоны",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "glimmer_cape",
+      "force_staff",
+      "cyclone",
+      "aether_lens",
+      "ultimate_scepter"
+    ],
+    "skill_priority": "Макси Dual Breath (замедление и урон) и Ice Path (ледяная дорожка-стан), Liquid Fire в 1 для харасса и пуша вышек; Macropyre на 6/12/18.",
+    "buttons_tip": "Стой за спинами команды -> поставь Ice Path по линии врагов -> сразу положи сверху Macropyre + Dual Breath -> поджигай вышки через Liquid Fire.",
+    "counter_tip": "Не стой в его огненной дорожке Macropyre — сразу делай шаг в сторону (Force Staff, BKB, Pipe, Glimmer Cape)! Особенно осторожен будь, если у Джакиро есть Aghanim's Scepter (огонь пробивает BKB).",
+    "needs_review": false
+  },
+  "juggernaut": {
+    "id": "juggernaut",
+    "opendota_id": 8,
+    "name_en": "Juggernaut",
+    "name_ru": "Джаггернаут",
+    "primary_attr": "agi",
+    "attack_type": "Melee",
+    "roles": [
+      "carry"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "джаггер",
+      "джагер",
+      "джага",
+      "джаггернаут",
+      "юра",
+      "juggernaut",
+      "jugg"
+    ],
+    "tags": [
+      "физ_урон",
+      "хил_и_реген",
+      "взрывной_берст",
+      "сильные_баффы",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "phase_boots",
+      "bfury",
+      "manta",
+      "butterfly",
+      "aghanims_shard",
+      "abyssal_blade"
+    ],
+    "skill_priority": "Макси Blade Fury (крутилка для защиты и фарма), затем Blade Dance (крит) и Healing Ward (лечащий тотем); Omnislash всегда на 6/12/18.",
+    "buttons_tip": "Поставь Healing Ward чуть позади драки -> войди на цель через Omnislash (когда рядом нет пачки крипов!) -> если на тебя кинули сайленс, сними его Manta Style -> используй крутилку как защиту от магии или для безопасного ТП.",
+    "counter_tip": "Ghost Scepter, Eul's Scepter, Glimmer Cape и Lotus Orb полностью спасают от его Omnislash! Ломай его Healing Ward одним ударом в драке и держи контроль сквозь BKB против крутилки+ТП.",
+    "needs_review": false
+  },
+  "keeper_of_the_light": {
+    "id": "keeper_of_the_light",
+    "opendota_id": 90,
+    "name_en": "Keeper of the Light",
+    "name_ru": "Котл",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "mid",
+      "soft_support",
+      "hard_support"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "котл",
+      "kotl",
+      "кипер",
+      "дед на коне",
+      "keeper of the light"
+    ],
+    "tags": [
+      "маг_прокаст",
+      "пуш_и_саммоны",
+      "массовый_контроль",
+      "уклон_миссы",
+      "эскейп"
+    ],
+    "core_items": [
+      "travel_boots",
+      "spirit_vessel",
+      "dagon",
+      "ethereal_blade",
+      "force_staff",
+      "ultimate_scepter"
+    ],
+    "skill_priority": "Макси Illuminate (волна коней) и Chakra Magic (залив маны и сокращение кулдаунов), Solar Bind следом; Spirit Form всегда на 6/12/18.",
+    "buttons_tip": "Включи Spirit Form (тогда можно заряжать Illuminate и двигаться!) -> повесь Solar Bind на врага -> заряди коней и залей Chakra Magic себе или союзному магу -> при нападении оттолкни врага Blinding Light.",
+    "counter_tip": "Котл очень тонкий, но быстро бегает — лови его мгновенным контролем/рутом (Orchid, Rod of Atos, Blink + стан)! Против его промахов (Blinding Light) и магии бери BKB, Manta и Pipe.",
+    "needs_review": false
+  },
+  "kez": {
+    "id": "kez",
+    "opendota_id": 145,
+    "name_en": "Kez",
+    "name_ru": "Кез",
+    "primary_attr": "agi",
+    "attack_type": "Melee",
+    "roles": [
+      "carry",
+      "mid"
+    ],
+    "difficulty": "hard",
+    "aliases": [
+      "кез",
+      "kez"
+    ],
+    "tags": [
+      "физ_урон",
+      "эскейп",
+      "взрывной_берст",
+      "точечный_контроль"
+    ],
+    "core_items": [
+      "power_treads",
+      "falcon_blade",
+      "bfury",
+      "desolator",
+      "black_king_bar",
+      "satanic"
+    ],
+    "skill_priority": "Макси ключевые боевые стойки Катаны/Сая и переключение дисциплины по ситуации (герой механически сложный — уточни детали в игре).",
+    "buttons_tip": "Заходи со стойки Сая для контроля/парирования или Катаны для взрывного урона -> жми BKB до вражеского фокуса -> добивай через переключение стоек.",
+    "counter_tip": "Лови его мгновенным контролем и сайленсом (Orchid, Scythe of Vyse, Rod of Atos), саппортам обязательны Ghost Scepter, Force Staff и Glimmer Cape против его взрывного физ-урона.",
+    "needs_review": true
+  },
+  "kunkka": {
+    "id": "kunkka",
+    "opendota_id": 23,
+    "name_en": "Kunkka",
+    "name_ru": "Кункка",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "mid",
+      "offlane"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "кункка",
+      "кунка",
+      "адмирал",
+      "kunkka"
+    ],
+    "tags": [
+      "массовый_контроль",
+      "маг_прокаст",
+      "много_хп_броня",
+      "точечный_контроль"
+    ],
+    "core_items": [
+      "phase_boots",
+      "blade_mail",
+      "ultimate_scepter",
+      "black_king_bar",
+      "shivas_guard"
+    ],
+    "skill_priority": "Макси Tidebringer (сплеш с меча) на линии, затем X Marks the Spot и Torrent; ульт Ghostship всегда на 6/12/18.",
+    "buttons_tip": "Повесь крест (X Marks) на врага -> пусти Корабль и поставь Torrent на точку креста -> нажми возврат креста ровно перед срабатыванием торрента -> бей с руки.",
+    "counter_tip": "Против комбинации крест+торрент спасают Eul's Scepter (подними себя в ветра в момент возврата) и Black King Bar; в драке не кучкуйся под его корабль и ром.",
+    "needs_review": false
+  },
+  "largo": {
+    "id": "largo",
+    "opendota_id": 155,
+    "name_en": "Largo",
+    "name_ru": "Ларго",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "offlane",
+      "soft_support"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "ларго",
+      "largo"
+    ],
+    "tags": [
+      "много_хп_броня",
+      "массовый_контроль",
+      "физ_урон"
+    ],
+    "core_items": [
+      "phase_boots",
+      "blink",
+      "black_king_bar",
+      "crimson_guard",
+      "assault"
+    ],
+    "skill_priority": "Макси основной боевой скилл на урон/контроль и бери ульт на 6/12/18 (уточни приоритет в игре по текущему патчу).",
+    "buttons_tip": "Инициируй драку спереди через Blink -> дай основной контроль -> нажми BKB/защитные слоты и прими фокус врагов на себя.",
+    "counter_tip": "Держи дистанцию (Force Staff, Hurricane Pike), не кучкуйся под его контроль и бери предметы против плотных силовиков (Spirit Vessel, Skadi, Silver Edge).",
+    "needs_review": true
+  },
+  "legion_commander": {
+    "id": "legion_commander",
+    "opendota_id": 104,
+    "name_en": "Legion Commander",
+    "name_ru": "Легион Коммандер",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "offlane"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "лк",
+      "lc",
+      "легионка",
+      "легион",
+      "легион коммандер",
+      "legion commander"
+    ],
+    "tags": [
+      "бкб_контроль",
+      "точечный_контроль",
+      "физ_урон",
+      "сильные_баффы",
+      "простой"
+    ],
+    "core_items": [
+      "phase_boots",
+      "blade_mail",
+      "blink",
+      "black_king_bar",
+      "ultimate_scepter"
+    ],
+    "skill_priority": "Макси Overwhelming Odds (урон и скорость атаки) и Press the Attack (хил и диспел); Moment of Courage в 1, Duel всегда по уровню.",
+    "buttons_tip": "Нажми Press the Attack на себя -> включи Blade Mail (и BKB при наличии) -> Blink на тонкую цель -> сразу жми Overwhelming Odds и Duel.",
+    "counter_tip": "Linken's Sphere полностью блокирует Дуэль! Саппорту против LC бери Glimmer Cape, Ghost Scepter, Aeon Disk, Eul's или Force Staff и держи вижен, чтобы не отдавать бесплатный урон.",
+    "needs_review": false
+  },
+  "leshrac": {
+    "id": "leshrac",
+    "opendota_id": 52,
+    "name_en": "Leshrac",
+    "name_ru": "Лешрак",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "mid",
+      "offlane"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "лешрак",
+      "леший",
+      "козел",
+      "leshrac",
+      "lesh"
+    ],
+    "tags": [
+      "маг_прокаст",
+      "пуш_и_саммоны",
+      "хил_и_реген",
+      "массовый_контроль"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "kaya_and_sange",
+      "bloodstone",
+      "eternal_shroud",
+      "black_king_bar",
+      "shivas_guard"
+    ],
+    "skill_priority": "Макси Split Earth (стан) и Diabolic Edict (взрывы по врагам и башням) или Lightning Storm; Pulse Nova всегда на 6/12/18.",
+    "buttons_tip": "Включи Pulse Nova + Diabolic Edict + BKB -> подойди вплотную к врагам -> дай Split Earth -> как только тебя фокусят, нажми Bloodstone (даст огромный маг-вампиризм!) и бегай вокруг цели.",
+    "counter_tip": "Обязательны Black King Bar, Pipe of Insight, Mage Slayer и антихил (Spirit Vessel, Shiva's Guard, Skadi) против его Bloodstone! Не стой с ним один под Diabolic Edict — весь урон пойдёт в тебя.",
+    "needs_review": false
+  },
+  "lich": {
+    "id": "lich",
+    "opendota_id": 31,
+    "name_en": "Lich",
+    "name_ru": "Лич",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "hard_support",
+      "soft_support"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "лич",
+      "lich"
+    ],
+    "tags": [
+      "маг_прокаст",
+      "точечный_контроль",
+      "массовый_контроль",
+      "сильные_баффы",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "tranquil_boots",
+      "glimmer_cape",
+      "force_staff",
+      "aghanims_shard",
+      "aether_lens",
+      "blink"
+    ],
+    "skill_priority": "Макси Frost Blast (нюк и замедление на линии) и Frost Shield (мощный щит от физ-урона на кора), Sinister Gaze в 1–2; Chain Frost всегда по уровню.",
+    "buttons_tip": "Вешай Frost Shield на своего кора перед дракой -> кинь Chain Frost (чайник) в группу из 2+ врагов (или в свой Ice Spire с Шарда) -> притяни опасного врага через Sinister Gaze.",
+    "counter_tip": "Как только видишь летящий ледяной шар (Chain Frost) — МГНОВЕННО РАЗБЕГАЙТЕСЬ от союзников, чтобы шар не прыгал между вами! Против Лича помогают Force Staff, Glimmer Cape, Pipe и BKB.",
+    "needs_review": false
+  },
+  "life_stealer": {
+    "id": "life_stealer",
+    "opendota_id": 54,
+    "name_en": "Lifestealer",
+    "name_ru": "Лайфстилер",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "carry"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "гуля",
+      "наикс",
+      "лайфстилер",
+      "лш",
+      "lifestealer",
+      "naix"
+    ],
+    "tags": [
+      "хил_и_реген",
+      "физ_урон",
+      "много_хп_броня",
+      "сильные_баффы",
+      "простой"
+    ],
+    "core_items": [
+      "phase_boots",
+      "armlet",
+      "radiance",
+      "sange_and_yasha",
+      "basher",
+      "nullifier"
+    ],
+    "skill_priority": "Макси Feast (вампиризм от HP врага) и Rage (встроенное BKB), Ghoul Frenzy (замедление) следом; Infest на 6/12/18.",
+    "buttons_tip": "Включай Armlet -> подбеги или вылезь из союзника через Infest -> нажми Rage заранее против контроля -> бей цель, а при опасности прячься в союзника или крипа.",
+    "counter_tip": "Кайти его во время Rage через Force Staff, Ghost Scepter или Heaven's Halberd (после Rage). Бери антихил (Spirit Vessel, Shiva's, Skadi) и контроль сквозь BKB.",
+    "needs_review": false
+  },
+  "lina": {
+    "id": "lina",
+    "opendota_id": 25,
+    "name_en": "Lina",
+    "name_ru": "Лина",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "mid",
+      "carry",
+      "soft_support"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "лина",
+      "lina"
+    ],
+    "tags": [
+      "взрывной_берст",
+      "маг_прокаст",
+      "физ_урон",
+      "массовый_контроль",
+      "простой"
+    ],
+    "core_items": [
+      "travel_boots",
+      "maelstrom",
+      "black_king_bar",
+      "gungir",
+      "greater_crit",
+      "satanic"
+    ],
+    "skill_priority": "Макси Dragon Slave (волна для фарма и стаков Fiery Soul) и Fiery Soul (огромная скорость атаки и бега), Light Strike Array (стан) в 1–2; Laguna Blade всегда по уровню.",
+    "buttons_tip": "Держи стаки Fiery Soul на крипах -> кинь Gleipnir или союзный контроль -> поставь под врага Light Strike Array -> дай Dragon Slave + Laguna Blade -> нажми BKB и добей быстрыми тычками с дистанции.",
+    "counter_tip": "Лина очень хрупкая и без встроенного побега — прыгай в неё с Blink Dagger первым! Против её взрывного урона спасают Black King Bar, Blade Mail, Aeon Disk, Glimmer Cape и Infused Raindrops на линии.",
+    "needs_review": false
+  },
+  "lion": {
+    "id": "lion",
+    "opendota_id": 26,
+    "name_en": "Lion",
+    "name_ru": "Лион",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "hard_support",
+      "soft_support"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "лион",
+      "lion"
+    ],
+    "tags": [
+      "точечный_контроль",
+      "взрывной_берст",
+      "маг_прокаст",
+      "манадрейн",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "tranquil_boots",
+      "blink",
+      "glimmer_cape",
+      "force_staff",
+      "aether_lens",
+      "aghanims_shard"
+    ],
+    "skill_priority": "Макси Earth Spike (стан) и Hex (мгновенное превращение), Mana Drain в 1–2 на линии (убивает иллюзии и забирает ману!); Finger of Death на 6/12/18.",
+    "buttons_tip": "Blink в радиус -> сначала нажми Hex (он МГНОВЕННЫЙ, враг не успеет нажать BKB!) -> через 2 секунды продли станом Earth Spike -> добей ультом Finger of Death и отбеги за союзников.",
+    "counter_tip": "Покупай Linken's Sphere, Lotus Orb, Black King Bar, Glimmer Cape и Infused Raindrops! Никогда не жди вплотную — Лион сам очень тонкий и быстро умирает, если прыгнуть в него первым.",
+    "needs_review": false
+  },
+  "lone_druid": {
+    "id": "lone_druid",
+    "opendota_id": 80,
+    "name_en": "Lone Druid",
+    "name_ru": "Лон Друид",
+    "primary_attr": "agi",
+    "attack_type": "Ranged",
+    "roles": [
+      "carry",
+      "mid",
+      "offlane"
+    ],
+    "difficulty": "hard",
+    "aliases": [
+      "лд",
+      "ld",
+      "лон друид",
+      "друид",
+      "медведь",
+      "lone druid"
+    ],
+    "tags": [
+      "пуш_и_саммоны",
+      "физ_урон",
+      "сайленс_и_рут",
+      "много_хп_броня"
+    ],
+    "core_items": [
+      "phase_boots",
+      "diffusal_blade",
+      "harpoon",
+      "assault",
+      "basher",
+      "disperser"
+    ],
+    "skill_priority": "Макси Summon Spirit Bear (медведь) и Spirit Link (вампиризм и скорость), Savage Roar (страх) в 1; True Form на 6/12/18.",
+    "buttons_tip": "Покупай боевые слоты медведю -> отправляй медведя вперёд бить цель и вышки -> сам стой позади -> если на тебя прыгнули, жми Savage Roar и превращайся в True Form.",
+    "counter_tip": "Фокуси самого Друида в драке, если он вышел вперёд, либо бери Crimson Guard, Ghost Scepter, Heaven's Halberd и броню против медведя; защищай башни заранее.",
+    "needs_review": false
+  },
+  "luna": {
+    "id": "luna",
+    "opendota_id": 48,
+    "name_en": "Luna",
+    "name_ru": "Луна",
+    "primary_attr": "agi",
+    "attack_type": "Ranged",
+    "roles": [
+      "carry"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "луна",
+      "luna"
+    ],
+    "tags": [
+      "физ_урон",
+      "маг_прокаст",
+      "пуш_и_саммоны",
+      "взрывной_берст",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "power_treads",
+      "mask_of_madness",
+      "manta",
+      "black_king_bar",
+      "butterfly",
+      "satanic"
+    ],
+    "skill_priority": "Макси Lucent Beam (луч для линии и ульта) и Moon Glaives (отскоки для сверхбыстрого фарма леса), Lunar Blessing следом; Eclipse на 6/12/18.",
+    "buttons_tip": "Включи BKB + Eclipse (ульт) в начале драки рядом с врагами (желательно без крипов) -> нажми Manta Style -> включи Mask of Madness / Satanic и бей, потом быстро ломай вышки и бараки.",
+    "counter_tip": "У Луны мало здоровья в начале — дави её и ломай стаки в лесу! В драке против Eclipse спасают Black King Bar, Pipe, Glimmer Cape, а против её тычек — Crimson Guard и Blade Mail.",
+    "needs_review": false
+  },
+  "lycan": {
+    "id": "lycan",
+    "opendota_id": 77,
+    "name_en": "Lycan",
+    "name_ru": "Ликан",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "offlane",
+      "carry"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "ликан",
+      "волк",
+      "lycan"
+    ],
+    "tags": [
+      "пуш_и_саммоны",
+      "физ_урон",
+      "эскейп"
+    ],
+    "core_items": [
+      "helm_of_the_dominator",
+      "helm_of_the_overlord",
+      "assault",
+      "black_king_bar",
+      "nullifier"
+    ],
+    "skill_priority": "Макси Summon Wolves (волков) и Feral Impulse (урон и реген), Howl в 1–2 для снижения брони врагов; Shapeshift на 6/12/18.",
+    "buttons_tip": "Призови волков и доминированного крипа заранее -> нажми Shapeshift -> дай Howl -> беги на максимальной скорости в тонкого саппорта, затем сразу ломай башню.",
+    "counter_tip": "Crimson Guard резко снижает урон его волков и крипов; саппортам обязателен Ghost Scepter и Force Staff. Всегда носи ТП, чтобы защищать вышки от быстрого пуша.",
+    "needs_review": false
+  },
+  "magnataur": {
+    "id": "magnataur",
+    "opendota_id": 97,
+    "name_en": "Magnus",
+    "name_ru": "Магнус",
+    "primary_attr": "all",
+    "attack_type": "Melee",
+    "roles": [
+      "offlane",
+      "mid",
+      "soft_support"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "магнус",
+      "магнатавр",
+      "рп",
+      "magnus",
+      "magnataur"
+    ],
+    "tags": [
+      "бкб_контроль",
+      "массовый_контроль",
+      "сильные_баффы",
+      "эскейп"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "blink",
+      "harpoon",
+      "black_king_bar",
+      "force_staff",
+      "refresher"
+    ],
+    "skill_priority": "Макси Empower (бафф урона и сплеша себе или керри!) и Shockwave / Skewer; Reverse Polarity всегда на 6/12/18.",
+    "buttons_tip": "Постоянно держи Empower на своём керри -> в драке Blink в 2+ врагов -> Reverse Polarity (стяжка сквозь BKB!) -> развернись к своей команде и увези врагов через Skewer (или Harpoon + Skewer).",
+    "counter_tip": "Держи широкую позиционку — не стойте вплотную друг к другу! Покупай Aeon Disk, Eul's Scepter (чтобы сбивать ему Blink и спасать союзников) и ставь варды по флангам.",
+    "needs_review": false
+  },
+  "marci": {
+    "id": "marci",
+    "opendota_id": 136,
+    "name_en": "Marci",
+    "name_ru": "Марси",
+    "primary_attr": "all",
+    "attack_type": "Melee",
+    "roles": [
+      "soft_support",
+      "hard_support",
+      "carry",
+      "offlane"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "марси",
+      "marci"
+    ],
+    "tags": [
+      "взрывной_берст",
+      "физ_урон",
+      "точечный_контроль",
+      "эскейп",
+      "хил_и_реген"
+    ],
+    "core_items": [
+      "phase_boots",
+      "black_king_bar",
+      "basher",
+      "solar_crest",
+      "lesser_crit",
+      "satanic"
+    ],
+    "skill_priority": "Макси Rebound (прыжок со станом/скоростью) и Bodyguard/Sidekick (бафф урона и вампиризма), Dispose (бросок за спину) в 1–2; Unleash всегда по уровню.",
+    "buttons_tip": "Повесь Sidekick/Bodyguard на себя и союзника -> прыгни Rebound к врагу -> перекинь его за спину через Dispose -> включи BKB + Unleash и сотри цель быстрой серией ударов.",
+    "counter_tip": "Ghost Scepter, Force Staff, Eul's Scepter и Heaven's Halberd полностью ломают её ульт Unleash! Также помогают антихил (Spirit Vessel) против её вампиризма и аккуратная позиция у башен.",
+    "needs_review": false
+  },
+  "mars": {
+    "id": "mars",
+    "opendota_id": 129,
+    "name_en": "Mars",
+    "name_ru": "Марс",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "offlane"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "марс",
+      "mars"
+    ],
+    "tags": [
+      "массовый_контроль",
+      "много_хп_броня",
+      "взрывной_берст",
+      "физ_урон"
+    ],
+    "core_items": [
+      "phase_boots",
+      "blink",
+      "black_king_bar",
+      "desolator",
+      "refresher"
+    ],
+    "skill_priority": "Макси God's Rebuke (удар щитом) и Spear of Mars (копьё), пассивку Bulwark бери в 1–2; Арену всегда по уровню.",
+    "buttons_tip": "Blink в цель -> ставь Arena of Blood -> сразу прибей врага Spear of Mars к стене Арены -> ударь God's Rebuke -> нажми BKB и стой лицом к стрелкам.",
+    "counter_tip": "Black King Bar позволяет спокойно выйти из Арены Марса и не получить стан от копья! Не стой рядом со стенами и деревьями на линии.",
+    "needs_review": false
+  },
+  "medusa": {
+    "id": "medusa",
+    "opendota_id": 94,
+    "name_en": "Medusa",
+    "name_ru": "Медуза",
+    "primary_attr": "agi",
+    "attack_type": "Ranged",
+    "roles": [
+      "carry"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "медуза",
+      "дуза",
+      "горгона",
+      "medusa"
+    ],
+    "tags": [
+      "много_хп_броня",
+      "физ_урон",
+      "массовый_контроль",
+      "бкб_контроль",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "power_treads",
+      "manta",
+      "butterfly",
+      "skadi",
+      "disperser",
+      "greater_crit"
+    ],
+    "skill_priority": "Макси Mystic Snake (змейка для маны и урона) и Split Shot (стрельба по нескольким целям), Mana Shield качается автоматически/следом; Stone Gaze на 6/12/18.",
+    "buttons_tip": "Всегда держи Split Shot включённым в драке -> кидай Mystic Snake в скопление врагов (восстановит много маны = щит!) -> если враги прыгнули на тебя, нажми Stone Gaze и Manta Style.",
+    "counter_tip": "Главная контра Медузы — выжигание маны (Diffusal Blade / Disperser, Anti-Mage, Nyx, Lion)! Когда она включает Stone Gaze — просто ОТВЕРНИСЬ на пару секунд, чтобы не окаменеть.",
+    "needs_review": false
+  },
+  "meepo": {
+    "id": "meepo",
+    "opendota_id": 82,
+    "name_en": "Meepo",
+    "name_ru": "Мипо",
+    "primary_attr": "all",
+    "attack_type": "Melee",
+    "roles": [
+      "mid",
+      "carry"
+    ],
+    "difficulty": "hard",
+    "aliases": [
+      "мипо",
+      "мипарь",
+      "meepo"
+    ],
+    "tags": [
+      "пуш_и_саммоны",
+      "сайленс_и_рут",
+      "физ_урон",
+      "взрывной_берст"
+    ],
+    "core_items": [
+      "power_treads",
+      "diffusal_blade",
+      "blink",
+      "ultimate_scepter",
+      "aghanims_shard",
+      "sheepstick"
+    ],
+    "skill_priority": "Макси Poof (быстрый фарм и телепорт клонов) и Ransack (вампиризм), Earthbind (сетка) в 1–2; Divided We Stand всегда на 4/11/18.",
+    "buttons_tip": "Фарми лес и линии разными группами клонов -> в драке нажми Poof клонами на главного -> Blink главным в цель -> кинь Earthbind (сетку) -> бей всеми и прячь раненого клона через Dig (Шард) или MegaMeepo (Аганим).",
+    "counter_tip": "Помни: если убить ХОТЯ БЫ ОДНОГО клона, умирают все Мипо! Фокуси одного раненого клона всей командой; покупай Black King Bar (защита от сетки), Force Staff, Crimson Guard и Shiva's Guard.",
+    "needs_review": false
+  },
+  "mirana": {
+    "id": "mirana",
+    "opendota_id": 9,
+    "name_en": "Mirana",
+    "name_ru": "Мирана",
+    "primary_attr": "agi",
+    "attack_type": "Ranged",
+    "roles": [
+      "soft_support",
+      "hard_support",
+      "carry"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "мирана",
+      "потма",
+      "потм",
+      "кошка",
+      "mirana",
+      "potm"
+    ],
+    "tags": [
+      "инвиз",
+      "точечный_контроль",
+      "эскейп",
+      "маг_прокаст"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "solar_crest",
+      "force_staff",
+      "glimmer_cape",
+      "gungir",
+      "sheepstick"
+    ],
+    "skill_priority": "Макси Starstorm (звездопад), затем Leap (прыжок) и Sacred Arrow (стрела — в 1 на старте); Moonlight Shadow всегда на 6/12/18.",
+    "buttons_tip": "Кидай Sacred Arrow в цель, которую уже застанил союзник (или в рут от Rod of Atos/Gleipnir) -> подпрыгни Leap -> дай Starstorm -> используй ульт Moonlight Shadow для ганка всей командой или спасения союзников.",
+    "counter_tip": "Вся вражеская команда может бегать в инвизе под её ультом — ставь Sentry Ward на линиях и подходах и всегда носи Dust of Appearance! Не стой неподвижно при добивании крипов, чтобы не поймать стрелу.",
+    "needs_review": false
+  },
+  "monkey_king": {
+    "id": "monkey_king",
+    "opendota_id": 114,
+    "name_en": "Monkey King",
+    "name_ru": "Манки Кинг",
+    "primary_attr": "agi",
+    "attack_type": "Melee",
+    "roles": [
+      "carry",
+      "mid",
+      "soft_support"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "мк",
+      "mk",
+      "манки кинг",
+      "обезьяна",
+      "макака",
+      "monkey king"
+    ],
+    "tags": [
+      "физ_урон",
+      "эскейп",
+      "массовый_контроль",
+      "хил_и_реген"
+    ],
+    "core_items": [
+      "phase_boots",
+      "echo_sabre",
+      "maelstrom",
+      "black_king_bar",
+      "desolator",
+      "satanic"
+    ],
+    "skill_priority": "Макси Jingu Mastery (4 удара = огромный урон и вампиризм) и Boundless Strike (палка), Tree Dance в 1–2; Wukong's Command на 6/12/18.",
+    "buttons_tip": "Прыгни с дерева Primal Spring -> набей 4 удара Jingu -> нажми BKB -> поставь арену Wukong's Command -> ударь заряженной палкой Boundless Strike по нескольким врагам.",
+    "counter_tip": "На линии НЕ давай ему набить 4 удара по тебе! В драке просто выходи из его круга ульта (или вытолкни самого МК из круга Force Staff — арена сразу исчезнет). Руби дерево под ним Quelling Blade, чтобы застанить его.",
+    "needs_review": false
+  },
+  "morphling": {
+    "id": "morphling",
+    "opendota_id": 10,
+    "name_en": "Morphling",
+    "name_ru": "Морфлинг",
+    "primary_attr": "agi",
+    "attack_type": "Ranged",
+    "roles": [
+      "carry",
+      "mid"
+    ],
+    "difficulty": "hard",
+    "aliases": [
+      "морф",
+      "морфлинг",
+      "водичка",
+      "morph",
+      "morphling"
+    ],
+    "tags": [
+      "взрывной_берст",
+      "физ_урон",
+      "эскейп",
+      "хил_и_реген"
+    ],
+    "core_items": [
+      "power_treads",
+      "manta",
+      "angels_demise",
+      "black_king_bar",
+      "butterfly",
+      "satanic"
+    ],
+    "skill_priority": "Макси Attribute Shift (перекачка ловкости/силы) и Adaptive Strike (урон/стан), Waveform следом; Morph по ситуации.",
+    "buttons_tip": "Держи достаточно силы, чтобы не умереть за один стан -> залетай на Waveform -> дай Adaptive Strike -> включи Manta/BKB и бей; при фокусе немедленно перекачивайся в силу.",
+    "counter_tip": "Обязательны антихил (Spirit Vessel, Shiva's, Skadi) — они режут его перекачку в силу! Лови его мгновенным сайленсом или хексом (Orchid, Scythe of Vyse), пока он не начал перекачку.",
+    "needs_review": false
+  },
+  "muerta": {
+    "id": "muerta",
+    "opendota_id": 138,
+    "name_en": "Muerta",
+    "name_ru": "Муэрта",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "carry",
+      "soft_support",
+      "hard_support"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "муэрта",
+      "муерта",
+      "muerta"
+    ],
+    "tags": [
+      "маг_прокаст",
+      "взрывной_берст",
+      "сайленс_и_рут",
+      "физ_урон"
+    ],
+    "core_items": [
+      "power_treads",
+      "maelstrom",
+      "dragon_lance",
+      "black_king_bar",
+      "hurricane_pike",
+      "gungir"
+    ],
+    "skill_priority": "Макси Dead Shot (рикошет со страхом) и Gunslinger (двойной выстрел), The Calling (зона сайленса и замедления) в 1–2; Pierce the Veil всегда по уровню.",
+    "buttons_tip": "Поставь The Calling на врагов -> при начале фокуса нажми BKB + Pierce the Veil (становишься неуязвимой к физ-урону и бьёшь огромным маг-уроном!) -> расстреливай цели, отталкивая опасных через Dead Shot и Hurricane Pike.",
+    "counter_tip": "Во время её ульта Pierce the Veil её НЕЛЬЗЯ бить физ-атаками, а её тычки наносят магический урон — сразу нажимай Black King Bar, Pipe или Glimmer Cape и просто пережди 6–8 секунд ульта!",
+    "needs_review": false
+  },
+  "naga_siren": {
+    "id": "naga_siren",
+    "opendota_id": 89,
+    "name_en": "Naga Siren",
+    "name_ru": "Нага Сирена",
+    "primary_attr": "agi",
+    "attack_type": "Melee",
+    "roles": [
+      "carry",
+      "soft_support",
+      "hard_support"
+    ],
+    "difficulty": "hard",
+    "aliases": [
+      "нага",
+      "нага сирена",
+      "сирена",
+      "naga",
+      "naga siren"
+    ],
+    "tags": [
+      "иллюзии",
+      "сайленс_и_рут",
+      "массовый_контроль",
+      "пуш_и_саммоны"
+    ],
+    "core_items": [
+      "power_treads",
+      "manta",
+      "orchid",
+      "butterfly",
+      "heart",
+      "bloodthorn"
+    ],
+    "skill_priority": "На керри макси Mirror Image (иллюзии для фарма всей карты) и Rip Tide (минус броня), Ensnare (сетка) в 1; Song of the Siren всегда по уровню.",
+    "buttons_tip": "Отправляй иллюзии фармить линии и лес -> в драке кинь Ensnare (сетку) на цель -> нажми Manta и окружи иллюзиями -> используй Song of the Siren (сон), чтобы уйти из плохой драки или идеально расставить команду.",
+    "counter_tip": "Бери AoE-урон (Mjollnir, Battle Fury, Shiva's Guard, Radiance) и Crimson Guard против иллюзий; Black King Bar защищает от её сетки и сна.",
+    "needs_review": false
+  },
+  "necrolyte": {
+    "id": "necrolyte",
+    "opendota_id": 36,
+    "name_en": "Necrophos",
+    "name_ru": "Некрофос",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "offlane",
+      "mid"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "некр",
+      "некрофос",
+      "некролит",
+      "necro",
+      "necrophos",
+      "necrolyte"
+    ],
+    "tags": [
+      "хил_и_реген",
+      "маг_прокаст",
+      "сильные_баффы",
+      "взрывной_берст",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "radiance",
+      "aghanims_shard",
+      "eternal_shroud",
+      "shivas_guard",
+      "kaya_and_sange"
+    ],
+    "skill_priority": "Макси Death Pulse (хил и урон вокруг себя) и Heartstopper Aura (сжигает процент HP), Ghost Shroud в 1–2; Reaper's Scythe (коса) всегда по уровню.",
+    "buttons_tip": "Спами Death Pulse в центре драки -> когда тебя бьют с руки, нажми Ghost Shroud (защита от физ-урона и усиленный хил, но осторожнее с магией!) -> добивай цель с 35–40% HP через Reaper's Scythe.",
+    "counter_tip": "ОБЯЗАТЕЛЬНЫ антихил (Spirit Vessel, Shiva's Guard, Eye of Skadi) и Nullifier (мгновенно снимает его Ghost Shroud)! Против его Косы спасают Glimmer Cape, Pipe, Linken's Sphere и BKB.",
+    "needs_review": false
+  },
+  "nevermore": {
+    "id": "nevermore",
+    "opendota_id": 11,
+    "name_en": "Shadow Fiend",
+    "name_ru": "Шадоу Финд",
+    "primary_attr": "agi",
+    "attack_type": "Ranged",
+    "roles": [
+      "mid",
+      "carry"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "сф",
+      "sf",
+      "финд",
+      "невермор",
+      "шадоу финд",
+      "shadow fiend"
+    ],
+    "tags": [
+      "взрывной_берст",
+      "маг_прокаст",
+      "физ_урон",
+      "массовый_контроль"
+    ],
+    "core_items": [
+      "power_treads",
+      "dragon_lance",
+      "black_king_bar",
+      "blink",
+      "greater_crit",
+      "satanic"
+    ],
+    "skill_priority": "Макси Shadowraze (койлы) и Necromastery (души для урона), Presence of the Dark Lord (минус броня) следом; Requiem of Souls на 6/12/18.",
+    "buttons_tip": "Копи души на крипах -> в драке включай BKB заранее -> на физ-СФе бей с дистанции и дай Requiem вплотную, если на тебя прыгнули; на маг-СФе Blink/Eul вплотную и Requiem + койлы.",
+    "counter_tip": "СФ очень тонкий и без побега — ганкай его в смоке в миде с саппортом! Покупай BKB (от страха Requiem), Blade Mail, Ghost Scepter и броню против его ауры.",
+    "needs_review": false
+  },
+  "night_stalker": {
+    "id": "night_stalker",
+    "opendota_id": 60,
+    "name_en": "Night Stalker",
+    "name_ru": "Найт Сталкер",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "offlane"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "нс",
+      "ns",
+      "баланар",
+      "найт сталкер",
+      "night stalker"
+    ],
+    "tags": [
+      "сайленс_и_рут",
+      "физ_урон",
+      "много_хп_броня",
+      "точечный_контроль",
+      "простой"
+    ],
+    "core_items": [
+      "phase_boots",
+      "echo_sabre",
+      "blink",
+      "black_king_bar",
+      "harpoon",
+      "nullifier"
+    ],
+    "skill_priority": "Макси Void (замедление и мини-стан ночью) и Hunter in the Night (скорость ночью), Crippling Fear (сайленс вокруг себя) в 1–2; ульт на 6/12/18.",
+    "buttons_tip": "Включай ульт Dark Ascension заранее перед дракой -> лети на вражеского саппорта или мага -> нажми Crippling Fear (сайленс) + BKB -> дай Void и забирай цель.",
+    "counter_tip": "Покупай Force Staff (вытолкнуть себя из его круга сайленса), Ghost Scepter и BKB. Ночью не ходи в одиночку — он видит сквозь деревья и летает очень быстро.",
+    "needs_review": false
+  },
+  "nyx_assassin": {
+    "id": "nyx_assassin",
+    "opendota_id": 88,
+    "name_en": "Nyx Assassin",
+    "name_ru": "Никс Ассасин",
+    "primary_attr": "all",
+    "attack_type": "Melee",
+    "roles": [
+      "soft_support",
+      "mid"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "никс",
+      "никс ассасин",
+      "nyx",
+      "nyx assassin"
+    ],
+    "tags": [
+      "инвиз",
+      "взрывной_берст",
+      "маг_прокаст",
+      "точечный_контроль",
+      "манадрейн"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "dagon",
+      "aghanims_shard",
+      "blink",
+      "force_staff",
+      "ultimate_scepter"
+    ],
+    "skill_priority": "Макси Impale (стан) и Mind Flare (огромный урон по героям с высокой маной/интеллектом), Spiked Carapace в 1–2; Vendetta всегда на 6/12/18.",
+    "buttons_tip": "Ищи тонкого вражеского мага или саппорта в инвизе Vendetta -> ударь из инвиза -> мгновенно дай Impale -> Dagon + Mind Flare -> нажми Spiked Carapace, чтобы отразить ответный удар и застанить врага.",
+    "counter_tip": "Всегда ставь Sentry Ward на подходах и носи Dust of Appearance! Магам и тонким саппортам обязательны Glimmer Cape, Pipe, Aeon Disk и Black King Bar; не ходи в одиночку по тёмной карте.",
+    "needs_review": false
+  },
+  "obsidian_destroyer": {
+    "id": "obsidian_destroyer",
+    "opendota_id": 76,
+    "name_en": "Outworld Devourer",
+    "name_ru": "ОД (Аутворлд Девоурер)",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "mid",
+      "offlane"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "од",
+      "od",
+      "дестр",
+      "дестроер",
+      "аутворлд",
+      "outworld destroyer",
+      "outworld devourer"
+    ],
+    "tags": [
+      "взрывной_берст",
+      "маг_прокаст",
+      "точечный_контроль",
+      "сильные_баффы"
+    ],
+    "core_items": [
+      "power_treads",
+      "witch_blade",
+      "hurricane_pike",
+      "blink",
+      "black_king_bar",
+      "sheepstick"
+    ],
+    "skill_priority": "Макси Arcane Orb (чистый урон с руки) и Astral Imprisonment (прятка и кража маны), Essence Flux следом; Sanity's Eclipse на 6/12/18.",
+    "buttons_tip": "Прячь опасного врага (или себя/союзника для сейва) в Astral Imprisonment -> включи BKB и расстреливай врагов через Arcane Orb (набирай стаки маны) -> когда враги просели по HP, жми Sanity's Eclipse.",
+    "counter_tip": "Black King Bar полностью блокирует его Arcane Orb, Astral и ульт! Также помогают Linken's Sphere, Lotus Orb и мгновенный сайленс/хекс до того, как он спрячется в астрал.",
+    "needs_review": false
+  },
+  "ogre_magi": {
+    "id": "ogre_magi",
+    "opendota_id": 84,
+    "name_en": "Ogre Magi",
+    "name_ru": "Огр Маг",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "hard_support",
+      "soft_support",
+      "offlane"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "огр",
+      "огр маг",
+      "огрмаг",
+      "ogre",
+      "ogre magi"
+    ],
+    "tags": [
+      "точечный_контроль",
+      "маг_прокаст",
+      "много_хп_броня",
+      "сильные_баффы",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "hand_of_midas",
+      "glimmer_cape",
+      "force_staff",
+      "solar_crest",
+      "sheepstick"
+    ],
+    "skill_priority": "Макси Ignite (огонь и замедление на линии), затем Fireblast (стан); Bloodlust на 1–2 для баффа кора и ульт Multicast всегда по уровню.",
+    "buttons_tip": "Перед дракой кинь Bloodlust на своего керри -> в драке кидай Ignite и Fireblast по ключевому врагу -> держи Glimmer/Force на сейв союзников.",
+    "counter_tip": "На линии не разменивайся с ним тычками вплотную (у него много брони и HP); против Ignite помогают диспел (Manta, Lotus Orb) и Magic Wand.",
+    "needs_review": false
+  },
+  "omniknight": {
+    "id": "omniknight",
+    "opendota_id": 57,
+    "name_en": "Omniknight",
+    "name_ru": "Омникнайт",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "hard_support",
+      "offlane"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "омник",
+      "омни",
+      "омникнайт",
+      "omniknight",
+      "omni"
+    ],
+    "tags": [
+      "хил_и_реген",
+      "сильные_баффы",
+      "много_хп_броня",
+      "простой"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "solar_crest",
+      "force_staff",
+      "holy_locket",
+      "guardian_greaves"
+    ],
+    "skill_priority": "Макси Purification (хил и чистый урон вокруг цели) и Repel (сильный диспел и защита); Guardian Angel всегда по уровню.",
+    "buttons_tip": "Стой чуть позади своего кора -> как только кора фокусят, сними дебаффы через Repel -> дай Purification -> включи Guardian Angel против вражеского физ-урона.",
+    "counter_tip": "Nullifier полностью снимает и Repel, и Guardian Angel! Против его лечения покупай Spirit Vessel или Shiva's Guard и фокуси самого Омника первым в драке.",
+    "needs_review": false
+  },
+  "oracle": {
+    "id": "oracle",
+    "opendota_id": 111,
+    "name_en": "Oracle",
+    "name_ru": "Оракл",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "hard_support",
+      "soft_support"
+    ],
+    "difficulty": "hard",
+    "aliases": [
+      "оракл",
+      "оракул",
+      "oracle"
+    ],
+    "tags": [
+      "хил_и_реген",
+      "сильные_баффы",
+      "сайленс_и_рут",
+      "маг_прокаст"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "glimmer_cape",
+      "force_staff",
+      "holy_locket",
+      "aether_lens",
+      "blink"
+    ],
+    "skill_priority": "Макси Purifying Flames (хил/нюк) и Fortune's End (диспел и рут), Fate's Edict в 1–2; False Promise всегда на 6/12/18.",
+    "buttons_tip": "Держись далеко сзади -> когда фокусят союзного кора, сразу дай на него False Promise (снимает станы и откладывает весь урон!) -> повесь Glimmer/Fate's Edict и залей Purifying Flames (хил удваивается!).",
+    "counter_tip": "В КАЖДОЙ драке фокуси самого Оракла первым, чтобы он отдал False Promise в себя, а не в своего керри! Покупай антихил (Spirit Vessel, Shiva's, Skadi) — в ульте он режет лечение.",
+    "needs_review": false
+  },
+  "pangolier": {
+    "id": "pangolier",
+    "opendota_id": 120,
+    "name_en": "Pangolier",
+    "name_ru": "Пангольер",
+    "primary_attr": "all",
+    "attack_type": "Melee",
+    "roles": [
+      "mid",
+      "offlane"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "панго",
+      "пангольер",
+      "броненосец",
+      "pangolier",
+      "pango"
+    ],
+    "tags": [
+      "массовый_контроль",
+      "эскейп",
+      "физ_урон",
+      "сильные_баффы"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "diffusal_blade",
+      "blink",
+      "ultimate_scepter",
+      "black_king_bar",
+      "shivas_guard"
+    ],
+    "skill_priority": "Макси Swashbuckle (серия выпадов) и Shield Crash (прыжок со щитом), Lucky Shot в 1; Rolling Thunder (шар) всегда на 6/12/18.",
+    "buttons_tip": "Включи Rolling Thunder ДО входа в драку -> катайся по врагам и отскакивай от стен -> нажимай Shield Crash в воздухе (даёт огромный щит!) и Blink поверх цели -> добивай через Swashbuckle.",
+    "counter_tip": "Контроль сквозь BKB и руты останавливают его шар Rolling Thunder (или просто держись на открытом месте вдали от узких стен)! Покупай Black King Bar, Force Staff и Ghost Scepter.",
+    "needs_review": false
+  },
+  "phantom_assassin": {
+    "id": "phantom_assassin",
+    "opendota_id": 44,
+    "name_en": "Phantom Assassin",
+    "name_ru": "Фантом Ассасин",
+    "primary_attr": "agi",
+    "attack_type": "Melee",
+    "roles": [
+      "carry"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "па",
+      "pa",
+      "мортра",
+      "фантомка",
+      "фантом ассасин",
+      "phantom assassin"
+    ],
+    "tags": [
+      "физ_урон",
+      "взрывной_берст",
+      "уклон_миссы",
+      "сильные_пассивки",
+      "инвиз",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "power_treads",
+      "bfury",
+      "desolator",
+      "black_king_bar",
+      "satanic",
+      "abyssal_blade"
+    ],
+    "skill_priority": "Макси Stifling Dagger (кортик) и Phantom Strike (прыжок со скоростью атаки), Blur (уклонение) следом; Coup de Grace (крит) всегда по уровню.",
+    "buttons_tip": "Включи Blur заранее, чтобы тебя не было видно на мини-карте -> жди, пока враги отдадут главные станы -> кинь Dagger в тонкого саппорта -> включи BKB -> прыгни Phantom Strike и забери за криты.",
+    "counter_tip": "Корам обязателен Monkey King Bar (бьёт сквозь уклонение) или Silver Edge (выключает крит и уклонение); саппортам — Ghost Scepter, Aeon Disk и Glimmer Cape; оффлейнеру — Blade Mail и Heaven's Halberd.",
+    "needs_review": false
+  },
+  "phantom_lancer": {
+    "id": "phantom_lancer",
+    "opendota_id": 12,
+    "name_en": "Phantom Lancer",
+    "name_ru": "Фантом Лансер",
+    "primary_attr": "agi",
+    "attack_type": "Melee",
+    "roles": [
+      "carry"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "пл",
+      "pl",
+      "лансер",
+      "фантом лансер",
+      "phantom lancer"
+    ],
+    "tags": [
+      "иллюзии",
+      "манадрейн",
+      "эскейп",
+      "физ_урон"
+    ],
+    "core_items": [
+      "power_treads",
+      "diffusal_blade",
+      "ultimate_scepter",
+      "manta",
+      "heart",
+      "skadi"
+    ],
+    "skill_priority": "Макси Spirit Lance (копьё) и Phantom Rush (рывок), Doppelganger (перепрыжка и сброс эффектов) следом; Juxtapose всегда на 6/12/18.",
+    "buttons_tip": "Начинай драку со Spirit Lance -> залетай на Phantom Rush -> жми Manta Style для снятия сайленса и новых иллюзий -> держи Doppelganger, чтобы увернуться от станов и запутать врага.",
+    "counter_tip": "Главные контры — AoE-урон (Mjollnir, Battle Fury, Shiva's Guard, Radiance) и Crimson Guard (режет урон иллюзий почти в ноль). Не трать точечные ульты, пока не увидишь настоящего по полоске урона.",
+    "needs_review": false
+  },
+  "phoenix": {
+    "id": "phoenix",
+    "opendota_id": 110,
+    "name_en": "Phoenix",
+    "name_ru": "Феникс",
+    "primary_attr": "str",
+    "attack_type": "Ranged",
+    "roles": [
+      "soft_support",
+      "hard_support",
+      "offlane"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "феникс",
+      "птица",
+      "яйцо",
+      "phoenix"
+    ],
+    "tags": [
+      "маг_прокаст",
+      "массовый_контроль",
+      "хил_и_реген",
+      "эскейп"
+    ],
+    "core_items": [
+      "tranquil_boots",
+      "spirit_vessel",
+      "shivas_guard",
+      "aghanims_shard",
+      "refresher"
+    ],
+    "skill_priority": "Макси Fire Spirits (птички режут скорость атаки врагов), затем Sun Ray (луч лечения и урона); Icarus Dive в 1, Supernova всегда по уровню.",
+    "buttons_tip": "Залетай на Icarus Dive -> раскидай Fire Spirits по вражеским корам (чтобы не сломали яйцо!) -> включи Shiva's Guard -> ставь Supernova (яйцо) чуть в стороне или на возвышенности.",
+    "counter_tip": "Ломай его яйцо всей командой, если рядом нет сильного контроля (помогает BKB, чтобы птички не резали скорость атаки), либо просто отойди из радиуса взрыва.",
+    "needs_review": false
+  },
+  "primal_beast": {
+    "id": "primal_beast",
+    "opendota_id": 137,
+    "name_en": "Primal Beast",
+    "name_ru": "Праймл Бист",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "offlane",
+      "mid"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "праймл",
+      "праймл бист",
+      "бист",
+      "динозавр",
+      "primal beast",
+      "pb"
+    ],
+    "tags": [
+      "бкб_контроль",
+      "массовый_контроль",
+      "маг_прокаст",
+      "много_хп_броня",
+      "взрывной_берст"
+    ],
+    "core_items": [
+      "phase_boots",
+      "blade_mail",
+      "black_king_bar",
+      "shivas_guard",
+      "heart",
+      "ultimate_scepter"
+    ],
+    "skill_priority": "Макси Trample (главный урон при беге), затем Uproar (броня и урон); Onslaught в 1–2 для врыва, ульт Pulverize на 6/12/18.",
+    "buttons_tip": "Заряди Onslaught с тумана войны и врежься во врагов -> включи BKB + Trample и бегай поверх цели -> схвати опасного врага в Pulverize (пробивает BKB).",
+    "counter_tip": "Против его магического урона от Trample бери BKB, Pipe или Eternal Shroud; его ульт и разбег сбиваются любым мгновенным станом/хексом или блокируются Linken's Sphere.",
+    "needs_review": false
+  },
+  "puck": {
+    "id": "puck",
+    "opendota_id": 13,
+    "name_en": "Puck",
+    "name_ru": "Пак",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "mid"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "пак",
+      "puck"
+    ],
+    "tags": [
+      "эскейп",
+      "массовый_контроль",
+      "сайленс_и_рут",
+      "маг_прокаст"
+    ],
+    "core_items": [
+      "power_treads",
+      "witch_blade",
+      "blink",
+      "devastator",
+      "ultimate_scepter",
+      "sphere"
+    ],
+    "skill_priority": "Макси Illusory Orb (шар) и Waning Rift (прыжок с сайленсом), Phase Shift в 1–2; Dream Coil всегда на 6/12/18.",
+    "buttons_tip": "Blink в врагов -> Waning Rift (сайленс) -> Dream Coil (привязка) -> кинь Illusory Orb в сторону отхода -> спрячься в Phase Shift, пока шар летит -> выпрыгни на шар или Blink обратно.",
+    "counter_tip": "Главные контры Пака — мгновенный сайленс, рут или хекс (Orchid, Scythe of Vyse, Rod of Atos / Gleipnir)! Если попал в Dream Coil — нажми BKB, чтобы спокойно разорвать поводок без стана.",
+    "needs_review": false
+  },
+  "pudge": {
+    "id": "pudge",
+    "opendota_id": 14,
+    "name_en": "Pudge",
+    "name_ru": "Пудж",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "soft_support",
+      "offlane",
+      "mid",
+      "carry"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "пудж",
+      "падж",
+      "мясник",
+      "хук",
+      "pudge"
+    ],
+    "tags": [
+      "бкб_контроль",
+      "точечный_контроль",
+      "много_хп_броня",
+      "маг_прокаст"
+    ],
+    "core_items": [
+      "phase_boots",
+      "vanguard",
+      "blink",
+      "ultimate_scepter",
+      "eternal_shroud",
+      "black_king_bar"
+    ],
+    "skill_priority": "Макси Meat Hook (хук) и Rot (вонь) по роли, Flesh Heap (блок урона) в 1–2; Dismember всегда на 6/12/18.",
+    "buttons_tip": "Попади хуком (или прыгни с Blink) -> включи Rot и Flesh Heap -> сразу жми Dismember (держит сквозь BKB) и не отменяй каст раньше времени.",
+    "counter_tip": "Всегда прячься за крипами на линии и ставь варды по бокам от линии! Покупай Linken's Sphere (блокирует ульт), Force Staff и Spirit Vessel против его огромного запаса HP.",
+    "needs_review": false
+  },
+  "pugna": {
+    "id": "pugna",
+    "opendota_id": 45,
+    "name_en": "Pugna",
+    "name_ru": "Пугна",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "soft_support",
+      "hard_support",
+      "mid"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "пугна",
+      "pugna"
+    ],
+    "tags": [
+      "маг_прокаст",
+      "пуш_и_саммоны",
+      "хил_и_реген",
+      "сильные_баффы",
+      "простой"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "aether_lens",
+      "glimmer_cape",
+      "force_staff",
+      "aghanims_shard",
+      "dagon"
+    ],
+    "skill_priority": "Макси Nether Blast (урон по врагам и башням) и Nether Ward (тотем бьёт врагов за трату маны), Decrepify в 1–2; Life Drain всегда по уровню.",
+    "buttons_tip": "В начале драки поставь Nether Ward в кустах/позади -> используй Decrepify на вражеского керри (чтобы не бил) или на союзника для сейва -> нажми Glimmer и лечи кора через Life Drain.",
+    "counter_tip": "Ломай его Nether Ward сразу, как увидишь (особенно магам)! Против его Decrepify (астрал) и огромного хила помогают Black King Bar, Nullifier, Mage Slayer и любой стан, сбивающий Life Drain.",
+    "needs_review": false
+  },
+  "queenofpain": {
+    "id": "queenofpain",
+    "opendota_id": 39,
+    "name_en": "Queen of Pain",
+    "name_ru": "Квопа",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "mid",
+      "offlane",
+      "soft_support"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "квопа",
+      "копа",
+      "qop",
+      "queen of pain",
+      "акаша"
+    ],
+    "tags": [
+      "эскейп",
+      "маг_прокаст",
+      "взрывной_берст",
+      "простой"
+    ],
+    "core_items": [
+      "power_treads",
+      "witch_blade",
+      "kaya_and_sange",
+      "black_king_bar",
+      "shivas_guard",
+      "ultimate_scepter"
+    ],
+    "skill_priority": "Макси Scream of Pain (крик для фарма и урона) и Blink (мобильность), Shadow Strike (кинжал) в 1–2 на линии; Sonic Wave всегда по уровню.",
+    "buttons_tip": "Не прыгай Blink в центр пятерых врагов без BKB! Заходи с фланга -> дай Shadow Strike + Scream of Pain + Sonic Wave (чистый урон!) -> включай BKB/Shiva's и выпрыгивай Blink в безопасность.",
+    "counter_tip": "Лови её сайленсом или рутом (Orchid, Rod of Atos / Gleipnir, Scythe of Vyse), чтобы она не упрыгнула на Blink! Против её урона на линии бери Magic Wand и Infused Raindrops, а в мидгейме — Pipe и Blade Mail.",
+    "needs_review": false
+  },
+  "rattletrap": {
+    "id": "rattletrap",
+    "opendota_id": 51,
+    "name_en": "Clockwerk",
+    "name_ru": "Клокверк",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "soft_support",
+      "hard_support",
+      "offlane"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "клок",
+      "клокверк",
+      "clockwerk",
+      "clock",
+      "rattletrap"
+    ],
+    "tags": [
+      "бкб_контроль",
+      "точечный_контроль",
+      "массовый_контроль",
+      "много_хп_броня"
+    ],
+    "core_items": [
+      "tranquil_boots",
+      "blade_mail",
+      "force_staff",
+      "spirit_vessel",
+      "lotus_orb"
+    ],
+    "skill_priority": "Макси Battery Assault (микростаны) или Rocket Flare (разведка/урон), Power Cogs в 1–2; Hookshot всегда по уровню.",
+    "buttons_tip": "Разведай цель ракетой -> попади Hookshot -> мгновенно закрой врага в Power Cogs -> включи Battery Assault и Blade Mail; при опасности вытолкни себя Force Staff.",
+    "counter_tip": "Force Staff и Hurricane Pike — главный контр-предмет: они мгновенно выталкивают тебя из его когов! Также помогает Black King Bar.",
+    "needs_review": false
+  },
+  "razor": {
+    "id": "razor",
+    "opendota_id": 15,
+    "name_en": "Razor",
+    "name_ru": "Разор",
+    "primary_attr": "agi",
+    "attack_type": "Ranged",
+    "roles": [
+      "offlane",
+      "carry",
+      "mid"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "разор",
+      "razor"
+    ],
+    "tags": [
+      "физ_урон",
+      "маг_прокаст",
+      "много_хп_броня",
+      "простой"
+    ],
+    "core_items": [
+      "phase_boots",
+      "falcon_blade",
+      "black_king_bar",
+      "sange_and_yasha",
+      "shivas_guard",
+      "refresher"
+    ],
+    "skill_priority": "Макси Plasma Field (кольцо урона) и Static Link (высасывание урона с руки), Storm Surge в 1–2; Eye of the Storm всегда на 6/12/18.",
+    "buttons_tip": "Включи Eye of the Storm + BKB -> повесь Static Link на главного вражеского керри (украдёшь весь его урон!) -> держись рядом с ним, нажми Plasma Field и бей.",
+    "counter_tip": "Если Разор кинул на тебя Static Link — немедленно разорви связь (Force Staff, Hurricane Pike, Blink или просто отбеги)! Не стой на месте, обмениваясь с ним ударами.",
+    "needs_review": false
+  },
+  "riki": {
+    "id": "riki",
+    "opendota_id": 32,
+    "name_en": "Riki",
+    "name_ru": "Рики",
+    "primary_attr": "agi",
+    "attack_type": "Melee",
+    "roles": [
+      "carry",
+      "mid",
+      "soft_support"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "рики",
+      "рикимару",
+      "riki",
+      "rikimaru"
+    ],
+    "tags": [
+      "инвиз",
+      "сайленс_и_рут",
+      "физ_урон",
+      "эскейп",
+      "простой"
+    ],
+    "core_items": [
+      "power_treads",
+      "diffusal_blade",
+      "manta",
+      "ultimate_scepter",
+      "disperser",
+      "nullifier"
+    ],
+    "skill_priority": "Макси Blink Strike (прыжки) и Tricks of the Trade (удары в неуязвимости), Smoke Screen (тучка сайленса) следом; Cloak and Dagger на 6/12/18.",
+    "buttons_tip": "Подойди в инвизе к тонкому герою -> поставь Smoke Screen (тучку) -> бей в спину с Diffusal -> при фокусе уйди в Tricks of the Trade -> выпрыгни на союзника через Blink Strike.",
+    "counter_tip": "ОБЯЗАТЕЛЬНЫ Force Staff (мгновенно выталкивает из его тучки!), Dust of Appearance, Sentry Ward и Ghost Scepter / Black King Bar (в БКБ тучка не даёт промахи и сайленс).",
+    "needs_review": false
+  },
+  "ringmaster": {
+    "id": "ringmaster",
+    "opendota_id": 131,
+    "name_en": "Ring Master",
+    "name_ru": "Рингмастер",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "hard_support",
+      "soft_support"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "рингмастер",
+      "ринг мастер",
+      "кукловод",
+      "ringmaster",
+      "ring master"
+    ],
+    "tags": [
+      "массовый_контроль",
+      "маг_прокаст",
+      "сильные_баффы"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "glimmer_cape",
+      "force_staff",
+      "aether_lens",
+      "rod_of_atos",
+      "sheepstick"
+    ],
+    "skill_priority": "Макси Tame the Beasts (кнут со страхом) и Impalement Arts (кинжалы), Escape Act (коробка-сейв) в 1–2; Wheel of Wonder всегда по уровню.",
+    "buttons_tip": "Стой позади своей команды -> прячь союзного кора в коробку Escape Act, когда его поймали -> кидай Wheel of Wonder в центр драки и сразу заряжай Tame the Beasts под него.",
+    "counter_tip": "Отворачивайся от его колеса Wheel of Wonder, чтобы не попасть в гипноз, или включай Black King Bar! Против его контроля и кинжалов помогают Force Staff, Glimmer Cape и фокус самого Рингмастера.",
+    "needs_review": true
+  },
+  "rubick": {
+    "id": "rubick",
+    "opendota_id": 86,
+    "name_en": "Rubick",
+    "name_ru": "Рубик",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "soft_support",
+      "hard_support",
+      "mid"
+    ],
+    "difficulty": "hard",
+    "aliases": [
+      "рубик",
+      "rubick"
+    ],
+    "tags": [
+      "точечный_контроль",
+      "маг_прокаст",
+      "массовый_контроль"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "aether_lens",
+      "blink",
+      "force_staff",
+      "glimmer_cape",
+      "ultimate_scepter"
+    ],
+    "skill_priority": "Макси Fade Bolt (урон и снижение урона врагов) и Arcane Supremacy (дальность и усиление спеллов), Telekinesis в 1–2; Spell Steal всегда по уровню.",
+    "buttons_tip": "Держи максимальную дистанцию -> жди, пока вражеский инициатор нажмёт главный ульт, и мгновенно воруй его Spell Steal -> подними опасного врага Telekinesis -> дай Fade Bolt и ворованный ульт.",
+    "counter_tip": "Сразу после своего важного ульта нажимай любой дешёвый скилл, чтобы Рубик не украл твой ульт! Он очень тонкий — фокуси его первым и покупай BKB/Lotus Orb.",
+    "needs_review": false
+  },
+  "sand_king": {
+    "id": "sand_king",
+    "opendota_id": 16,
+    "name_en": "Sand King",
+    "name_ru": "Сэнд Кинг",
+    "primary_attr": "all",
+    "attack_type": "Melee",
+    "roles": [
+      "offlane",
+      "mid"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "ск",
+      "sk",
+      "сэнд кинг",
+      "сенд кинг",
+      "скорпион",
+      "песок",
+      "sand king"
+    ],
+    "tags": [
+      "массовый_контроль",
+      "маг_прокаст",
+      "взрывной_берст",
+      "эскейп",
+      "простой"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "blink",
+      "eternal_shroud",
+      "ultimate_scepter",
+      "shivas_guard",
+      "black_king_bar"
+    ],
+    "skill_priority": "Макси Sand Storm (песчаная буря для фарма и драки) и Burrowstrike (подкоп-стан), Stinger следом; Epicenter всегда на 6/12/18.",
+    "buttons_tip": "Заряди Epicenter в кустах/тумане войны -> ровно в конце каста прыгни Blink в центр врагов -> мгновенно дай Burrowstrike -> включи Sand Storm + Shiva's Guard и двигайся вместе с бурей.",
+    "counter_tip": "Покупай Black King Bar, Pipe of Insight, Mage Slayer и ставь варды по флангам, чтобы видеть его и сбивать каст Epicenter / Blink! Не дерись внутри его песчаной бури без защиты от магии.",
+    "needs_review": false
+  },
+  "shadow_demon": {
+    "id": "shadow_demon",
+    "opendota_id": 79,
+    "name_en": "Shadow Demon",
+    "name_ru": "Шадоу Демон",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "hard_support",
+      "soft_support"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "сд",
+      "sd",
+      "шадоу демон",
+      "шд",
+      "shadow demon"
+    ],
+    "tags": [
+      "сильные_баффы",
+      "бкб_контроль",
+      "иллюзии",
+      "маг_прокаст",
+      "сильные_пассивки"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "aether_lens",
+      "glimmer_cape",
+      "force_staff",
+      "blink",
+      "ultimate_scepter"
+    ],
+    "skill_priority": "Макси Shadow Poison (яд) или Disseminate (отражение урона) и Disruption (прятка с иллюзиями); Demonic Purge всегда на 6/12/18.",
+    "buttons_tip": "Используй Disruption, чтобы спасти союзника от фокуса или спрятать вражеского керри и создать его сильные иллюзии -> кинь Demonic Purge на вражеского кора (замедляет сквозь BKB и постоянно снимает баффы!).",
+    "counter_tip": "На линии НЕ давай ему накидать на тебя 4–5 стаков Shadow Poison (урон растёт в геометрической прогрессии — отойди на пару секунд)! В драке покупай Linken's Sphere, Force Staff и фокуси самого СД.",
+    "needs_review": false
+  },
+  "shadow_shaman": {
+    "id": "shadow_shaman",
+    "opendota_id": 27,
+    "name_en": "Shadow Shaman",
+    "name_ru": "Шадоу Шаман",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "hard_support",
+      "soft_support"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "шаман",
+      "раста",
+      "шадоу шаман",
+      "shadow shaman",
+      "rhasta"
+    ],
+    "tags": [
+      "точечный_контроль",
+      "пуш_и_саммоны",
+      "маг_прокаст",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "blink",
+      "aether_lens",
+      "glimmer_cape",
+      "force_staff",
+      "aghanims_shard"
+    ],
+    "skill_priority": "Макси Ether Shock (молния на линии) и Shackles (долгая сетка) или Hex (мгновенная курица); Mass Serpent Ward (змеи на башни) всегда на 6/12/18.",
+    "buttons_tip": "Blink в радиус -> сначала дай Hex (мгновенно!) -> поставь змей Mass Serpent Ward прямо вокруг врага (или под вражескую вышку!) -> держи врага в Shackles, нажав Glimmer Cape на себя.",
+    "counter_tip": "Шаман стоит на месте во время Shackles — мгновенно сбивай ему каст любым станом/сайленсом! Против его контроля бери Linken's Sphere, Lotus Orb, BKB и всегда защищай вышки от его змей.",
+    "needs_review": false
+  },
+  "shredder": {
+    "id": "shredder",
+    "opendota_id": 98,
+    "name_en": "Timbersaw",
+    "name_ru": "Тимберсоу",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "offlane",
+      "mid"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "тимбер",
+      "тимберсоу",
+      "лесоруб",
+      "timbersaw",
+      "timber",
+      "shredder"
+    ],
+    "tags": [
+      "много_хп_броня",
+      "хил_и_реген",
+      "эскейп",
+      "взрывной_берст",
+      "сильные_пассивки"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "kaya_and_sange",
+      "eternal_shroud",
+      "shivas_guard",
+      "lotus_orb",
+      "ultimate_scepter"
+    ],
+    "skill_priority": "Макси Timber Chain (цепь) и Whirling Death (крутилка), Reactive Armor (броня и реген) в 2–3 на линии; Chakram на 6/12/18.",
+    "buttons_tip": "Залетай на Timber Chain к дереву сквозь врага -> нажми Whirling Death (особенно больно силовикам и рядом с деревьями) -> кинь Chakram и нажми Shiva's/Lotus.",
+    "counter_tip": "Покупай антихил (Spirit Vessel, Shiva's, Skadi), Silver Edge (отключает броню и реген от Reactive Armor) и сайленс (Orchid) — без кнопок Тимбер быстро умирает.",
+    "needs_review": false
+  },
+  "silencer": {
+    "id": "silencer",
+    "opendota_id": 75,
+    "name_en": "Silencer",
+    "name_ru": "Сайленсер",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "hard_support",
+      "soft_support",
+      "mid"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "сайленсер",
+      "сало",
+      "silencer"
+    ],
+    "tags": [
+      "сайленс_и_рут",
+      "глобалка",
+      "бкб_контроль",
+      "маг_прокаст",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "force_staff",
+      "glimmer_cape",
+      "aghanims_shard",
+      "refresher",
+      "sheepstick"
+    ],
+    "skill_priority": "Макси Arcane Curse (проклятие) и Glaives of Wisdom (чистый урон с руки) или Last Word; Global Silence всегда на 6/12/18.",
+    "buttons_tip": "Держись сзади, чтобы не умереть до нажатия ульта -> жми Global Silence прямо в момент вражеского врыва или для сбития ульта (Enigma, CM, Witch Doctor) -> кидай Arcane Curse и бей с дистанции.",
+    "counter_tip": "ОБЯЗАТЕЛЕН предмет на диспел (Manta Style, Lotus Orb, Eul's Scepter, Guardian Greaves, Black King Bar), чтобы сразу сбросить Global Silence! Не жми BKB раньше ульта Сайленсера, если можешь подождать.",
+    "needs_review": false
+  },
+  "skeleton_king": {
+    "id": "skeleton_king",
+    "opendota_id": 42,
+    "name_en": "Wraith King",
+    "name_ru": "Врейс Кинг",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "carry",
+      "offlane"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "вк",
+      "wk",
+      "врейс кинг",
+      "леорик",
+      "скелет",
+      "wraith king"
+    ],
+    "tags": [
+      "физ_урон",
+      "хил_и_реген",
+      "много_хп_броня",
+      "пуш_и_саммоны",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "phase_boots",
+      "radiance",
+      "armlet",
+      "blink",
+      "black_king_bar",
+      "abyssal_blade"
+    ],
+    "skill_priority": "Макси Bone Guard (скелетов для фарма) или Mortal Strike (крит), Wraithfire Blast (стан) в 1–2; ульт Reincarnation (вторая жизнь) всегда по уровню.",
+    "buttons_tip": "Включи Armlet (если купил) -> Blink к тонкому врагу -> кинь Wraithfire Blast (стан) -> включи BKB и бей; не бойся принимать первый фокус, если готов ульт.",
+    "counter_tip": "Выжигай ему ману (Diffusal Blade, Anti-Mage, Lion, Nyx) — без маны ульт не сработает (пока у него нет Шарда)! Кайти его через Force Staff и Ghost Scepter.",
+    "needs_review": false
+  },
+  "skywrath_mage": {
+    "id": "skywrath_mage",
+    "opendota_id": 101,
+    "name_en": "Skywrath Mage",
+    "name_ru": "Скаймаг",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "soft_support",
+      "hard_support",
+      "mid"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "скай",
+      "скаймаг",
+      "петух",
+      "skywrath",
+      "skywrath mage"
+    ],
+    "tags": [
+      "взрывной_берст",
+      "маг_прокаст",
+      "сайленс_и_рут",
+      "простой"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "rod_of_atos",
+      "aether_lens",
+      "force_staff",
+      "glimmer_cape",
+      "ultimate_scepter"
+    ],
+    "skill_priority": "Макси Arcane Bolt (спам на линии) и Ancient Seal (мгновенный сайленс и усиление маг-урона), Concussive Shot в 1–2; Mystic Flare на 6/12/18.",
+    "buttons_tip": "Нажми Rod of Atos (привяжи цель к месту) -> мгновенно дай Ancient Seal (сайленс) -> кинь Mystic Flare прямо под врага -> спамь Arcane Bolt и Concussive Shot.",
+    "counter_tip": "FORCE STAFF — идеальная контра: мгновенно выталкивает тебя из его ульта Mystic Flare! Также спасают Glimmer Cape, BKB, Pipe, Manta Style (снять сайленс) и Blade Mail (Скаймаг сам себя убьёт).",
+    "needs_review": false
+  },
+  "slardar": {
+    "id": "slardar",
+    "opendota_id": 28,
+    "name_en": "Slardar",
+    "name_ru": "Слардар",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "offlane",
+      "carry"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "слардар",
+      "селедка",
+      "slardar"
+    ],
+    "tags": [
+      "физ_урон",
+      "точечный_контроль",
+      "бкб_контроль",
+      "массовый_контроль",
+      "простой"
+    ],
+    "core_items": [
+      "power_treads",
+      "echo_sabre",
+      "blink",
+      "black_king_bar",
+      "harpoon",
+      "assault"
+    ],
+    "skill_priority": "Макси Bash of the Deep (пассивный баш на 4-м ударе) и Slithereen Crush (стан), Sprint в 1–2; ульт Corrosive Haze (минус броня и вижен) на 6/12/18.",
+    "buttons_tip": "Подготовь 3 удара по крипам заранее -> Blink в цель -> Slithereen Crush -> сразу повесь ульт (минус броня) -> включи BKB и бей, следующий удар даст баш.",
+    "counter_tip": "Снимай его ульт (минус броня) через диспел: Manta Style, Lotus Orb, Eul's или Guardian Greaves! Покупай Ghost Scepter, Force Staff и броню.",
+    "needs_review": false
+  },
+  "slark": {
+    "id": "slark",
+    "opendota_id": 93,
+    "name_en": "Slark",
+    "name_ru": "Сларк",
+    "primary_attr": "agi",
+    "attack_type": "Melee",
+    "roles": [
+      "carry"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "сларк",
+      "рыба",
+      "жаба",
+      "slark"
+    ],
+    "tags": [
+      "эскейп",
+      "сайленс_и_рут",
+      "хил_и_реген",
+      "физ_урон",
+      "инвиз"
+    ],
+    "core_items": [
+      "power_treads",
+      "diffusal_blade",
+      "ultimate_scepter",
+      "black_king_bar",
+      "skadi",
+      "aghanims_shard"
+    ],
+    "skill_priority": "Макси Dark Pact (снятие дебаффов и фарм) и Pounce (прыжок с привязкой), Essence Shift в 1–2 на линии; Shadow Dance всегда на 6/12/18.",
+    "buttons_tip": "Прыгай Pounce на цель -> нажми Dark Pact заранее, чтобы сбросить вражеский стан -> набей стаки Essence Shift -> когда тебя бьют, нажми Shadow Dance (тучка неуязвимости) и отбеги отхилиться в туман войны.",
+    "counter_tip": "Не отдавай стан в секунду, когда Сларк прожал Dark Pact — подожди 1.5 секунды! Против Pounce спасает Force Staff (разрывает поводок); в драке помогают Ghost Scepter, AoE-контроль и Orchid/Hex.",
+    "needs_review": false
+  },
+  "snapfire": {
+    "id": "snapfire",
+    "opendota_id": 128,
+    "name_en": "Snapfire",
+    "name_ru": "Снэпфайр",
+    "primary_attr": "all",
+    "attack_type": "Ranged",
+    "roles": [
+      "soft_support",
+      "hard_support",
+      "mid"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "бабка",
+      "снэпфайр",
+      "снепфайр",
+      "snapfire",
+      "snap"
+    ],
+    "tags": [
+      "маг_прокаст",
+      "массовый_контроль",
+      "взрывной_берст",
+      "физ_урон",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "force_staff",
+      "glimmer_cape",
+      "aghanims_shard",
+      "solar_crest",
+      "gungir"
+    ],
+    "skill_priority": "Макси Scatterblast (дробовик — вблизи урон больше!) и Firesnap Cookie (печенька-прыжок со станом), Lil' Shredder в 1–2; Mortimer Kisses всегда по уровню.",
+    "buttons_tip": "Стой далеко позади драки -> как только врагов застанили, включи Mortimer Kisses (плевки лавой по зоне!) -> кинь Firesnap Cookie на союзника или себя для прыжка со станом -> дай Scatterblast и Lil' Shredder.",
+    "counter_tip": "Когда Бабка стреляет Mortimer Kisses — НЕ беги по прямой, а беги вбок или прыгай прямо к ней вплотную (в ближнем радиусе она не может плевать под себя)! Против её урона бери Pipe, Force Staff и BKB.",
+    "needs_review": false
+  },
+  "sniper": {
+    "id": "sniper",
+    "opendota_id": 35,
+    "name_en": "Sniper",
+    "name_ru": "Снайпер",
+    "primary_attr": "agi",
+    "attack_type": "Ranged",
+    "roles": [
+      "mid",
+      "carry"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "снайпер",
+      "дед",
+      "кардан",
+      "sniper"
+    ],
+    "tags": [
+      "физ_урон",
+      "взрывной_берст",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "power_treads",
+      "dragon_lance",
+      "maelstrom",
+      "hurricane_pike",
+      "black_king_bar",
+      "greater_crit"
+    ],
+    "skill_priority": "Макси Shrapnel (шрапнель для линии и фарма) и Headshot (прок урона), Take Aim следом; Assassinate на 6/12/18.",
+    "buttons_tip": "ВСЕГДА держи максимальную дистанцию за спинами союзников -> кинь Shrapnel в зону драки -> включи Take Aim и расстреливай цели -> если на тебя прыгнули, сразу оттолкни врага Hurricane Pike и нажми BKB.",
+    "counter_tip": "Снайпер мгновенно умирает, если до него добраться! Покупай Blink Dagger, Shadow Blade / Silver Edge или Ghost Scepter + Blade Mail и в каждой драке фокуси именно Снайпера первым.",
+    "needs_review": false
+  },
+  "spectre": {
+    "id": "spectre",
+    "opendota_id": 67,
+    "name_en": "Spectre",
+    "name_ru": "Спектра",
+    "primary_attr": "agi",
+    "attack_type": "Melee",
+    "roles": [
+      "carry"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "спектра",
+      "spectre",
+      "spec"
+    ],
+    "tags": [
+      "глобалка",
+      "много_хп_броня",
+      "сильные_пассивки",
+      "иллюзии",
+      "физ_урон",
+      "простой"
+    ],
+    "core_items": [
+      "power_treads",
+      "blade_mail",
+      "orchid",
+      "manta",
+      "skadi",
+      "bloodthorn"
+    ],
+    "skill_priority": "Макси Spectral Dagger (кинжал) и Dispersion (отражение урона) или Desolate (чистый урон по одиночкам); Shadow Step всегда на 6/12/18.",
+    "buttons_tip": "Фарми на другом конце карты -> как только видишь одинокого врага или начало драки, жми Shadow Step прямо на тонкого саппорта -> дай Orchid + Manta Style + кинжал -> забери цель и вернись обратно.",
+    "counter_tip": "Не ходи в одиночку по карте с низким HP (иначе Desolate снесёт тебя за секунду — держись рядом с союзником или крипами)! В мидгейме покупай Silver Edge (выключает Dispersion) и Ghost Scepter/Force Staff.",
+    "needs_review": false
+  },
+  "spirit_breaker": {
+    "id": "spirit_breaker",
+    "opendota_id": 71,
+    "name_en": "Spirit Breaker",
+    "name_ru": "Баратрум",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "soft_support",
+      "offlane"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "бара",
+      "баратрум",
+      "спирит брейкер",
+      "сб",
+      "sb",
+      "spirit breaker"
+    ],
+    "tags": [
+      "бкб_контроль",
+      "точечный_контроль",
+      "глобалка",
+      "много_хп_броня",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "phase_boots",
+      "blade_mail",
+      "invis_sword",
+      "black_king_bar",
+      "octarine_core"
+    ],
+    "skill_priority": "Макси Greater Bash (главный урон и баш) и Charge of Darkness (разбег), Bulldoze (сопротивление эффектам) следом; ульт Nether Strike по уровню.",
+    "buttons_tip": "Включи Bulldoze прямо во время разбега Charge -> врежься в цель -> нажми Blade Mail -> дай ульт Nether Strike (пробивает BKB) -> уйди и жди новый разбег.",
+    "counter_tip": "Eul's Scepter, Linken's Sphere и любой быстрый стан сбивают его разбег! Не фарми далеко от союзников на пустой линии без вижена — Бара летит через всю карту.",
+    "needs_review": false
+  },
+  "storm_spirit": {
+    "id": "storm_spirit",
+    "opendota_id": 17,
+    "name_en": "Storm Spirit",
+    "name_ru": "Шторм Спирит",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "mid"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "шторм",
+      "шторм спирит",
+      "storm",
+      "storm spirit"
+    ],
+    "tags": [
+      "эскейп",
+      "взрывной_берст",
+      "маг_прокаст",
+      "точечный_контроль"
+    ],
+    "core_items": [
+      "power_treads",
+      "witch_blade",
+      "kaya_and_sange",
+      "orchid",
+      "black_king_bar",
+      "sheepstick"
+    ],
+    "skill_priority": "Макси Overload (дополнительный маг-урон после каждого спелла) и Static Remnant (фарм), Electric Vortex в 1–2; Ball Lightning всегда по уровню.",
+    "buttons_tip": "Залетай на коротком Ball Lightning (следи за маной!) -> дай тычку с Overload -> повесь Orchid/Vortex -> снова короткий полёт + тычка -> при фокусе жми BKB и улетай до того, как кончится мана.",
+    "counter_tip": "Шторм боится мгновенного сайленса, рута и хекса (Orchid, Scythe of Vyse, Rod of Atos / Gleipnir) и выжигания маны! Против его врыва саппорту нужны Glimmer Cape, Aeon Disk и Force Staff.",
+    "needs_review": false
+  },
+  "sven": {
+    "id": "sven",
+    "opendota_id": 18,
+    "name_en": "Sven",
+    "name_ru": "Свен",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "carry"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "свен",
+      "рыцарь",
+      "sven"
+    ],
+    "tags": [
+      "физ_урон",
+      "взрывной_берст",
+      "массовый_контроль",
+      "много_хп_броня",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "power_treads",
+      "mask_of_madness",
+      "echo_sabre",
+      "blink",
+      "black_king_bar",
+      "greater_crit"
+    ],
+    "skill_priority": "Макси Great Cleave (сплеш для сверхбыстрого фарма леса), затем Warcry (броня и скорость) и Storm Hammer (стан); God's Strength всегда по уровню.",
+    "buttons_tip": "Включи God's Strength + Warcry + BKB ДО врыва -> Blink прямо на тонкого врага -> дай Storm Hammer -> включи Mask of Madness и забери цель за 2–3 удара.",
+    "counter_tip": "Главное против Свена — пережить его ульт и BKB: бери Ghost Scepter, Force Staff, Eul's, Heaven's Halberd (после BKB) и не стой рядом с союзниками под его сплеш.",
+    "needs_review": false
+  },
+  "techies": {
+    "id": "techies",
+    "opendota_id": 105,
+    "name_en": "Techies",
+    "name_ru": "Течис",
+    "primary_attr": "all",
+    "attack_type": "Ranged",
+    "roles": [
+      "soft_support",
+      "hard_support",
+      "mid"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "течис",
+      "минер",
+      "techies"
+    ],
+    "tags": [
+      "маг_прокаст",
+      "взрывной_берст",
+      "массовый_контроль",
+      "уклон_миссы"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "glimmer_cape",
+      "force_staff",
+      "aether_lens",
+      "aghanims_shard",
+      "ethereal_blade"
+    ],
+    "skill_priority": "Макси Sticky Bomb (липучка) и Blast Off (прыжок с огромным уроном и станом), Reactive Tazer в 1–2; Proximity Mines всегда на 6/12/18.",
+    "buttons_tip": "Включи Reactive Tazer заранее (обезоружит врагов при касании) -> прыгни Blast Off в центр цели -> сразу поставь под оглушённого врага 1–2 Proximity Mines и кинь Sticky Bomb.",
+    "counter_tip": "Покупай Black King Bar, Pipe of Insight, Glimmer Cape и Eternal Shroud! Когда слышишь писк красной мины Proximity Mine — быстро ударь её 1 раз с руки (за неё дают золото!) или отойди.",
+    "needs_review": false
+  },
+  "templar_assassin": {
+    "id": "templar_assassin",
+    "opendota_id": 46,
+    "name_en": "Templar Assassin",
+    "name_ru": "Темплар Ассасин",
+    "primary_attr": "agi",
+    "attack_type": "Ranged",
+    "roles": [
+      "mid",
+      "carry"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "та",
+      "ta",
+      "темпларка",
+      "ланая",
+      "темплар ассасин",
+      "templar assassin"
+    ],
+    "tags": [
+      "взрывной_берст",
+      "физ_урон",
+      "сильные_баффы",
+      "инвиз",
+      "много_хп_броня"
+    ],
+    "core_items": [
+      "power_treads",
+      "desolator",
+      "blink",
+      "dragon_lance",
+      "black_king_bar",
+      "greater_crit"
+    ],
+    "skill_priority": "Макси Refraction (щит и бонусный урон) и Meld (минус броня), Psi Blades в 2–3 для фарма стаков; Psionic Trap всегда на 6/12/18.",
+    "buttons_tip": "Заранее включи Refraction -> Blink вплотную к тонкой цели -> ударь из Meld -> включи BKB и добей за 2–3 тычки; ставь ловушки у Рошана и на рунах.",
+    "counter_tip": "Сбивай её щит Refraction частым периодическим уроном (Radiance, Urn/Spirit Vessel, Orb of Venom, скиллы с тиками) и носи Dust против Meld! Бери броню и Ghost Scepter против её огромного физ-бёрста.",
+    "needs_review": false
+  },
+  "terrorblade": {
+    "id": "terrorblade",
+    "opendota_id": 109,
+    "name_en": "Terrorblade",
+    "name_ru": "Террорблейд",
+    "primary_attr": "agi",
+    "attack_type": "Melee",
+    "roles": [
+      "carry"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "тб",
+      "tb",
+      "террор",
+      "террорблейд",
+      "terrorblade"
+    ],
+    "tags": [
+      "иллюзии",
+      "физ_урон",
+      "пуш_и_саммоны",
+      "много_хп_броня"
+    ],
+    "core_items": [
+      "power_treads",
+      "dragon_lance",
+      "manta",
+      "skadi",
+      "black_king_bar",
+      "butterfly"
+    ],
+    "skill_priority": "Макси Conjure Image (иллюзии для фарма) и Metamorphosis (дальний бой и огромный урон), Reflection в 1; Sunder всегда на 6/12/18.",
+    "buttons_tip": "Включай Metamorphosis только когда уверен, что драка началась -> нажми Manta + BKB и расстреливай цели -> когда HP упало до 20–25%, обменяйся здоровьем с полным врагом через Sunder!",
+    "counter_tip": "У ТБ очень мало HP против магии — убивай его магическим прокастом за один стан, не давая нажать Sunder! Покупай Linken's Sphere (блокирует Sunder), Shiva's Guard, Mjollnir и Crimson Guard.",
+    "needs_review": false
+  },
+  "tidehunter": {
+    "id": "tidehunter",
+    "opendota_id": 29,
+    "name_en": "Tidehunter",
+    "name_ru": "Тайдхантер",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "offlane"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "тайд",
+      "тайдхантер",
+      "арбуз",
+      "tidehunter",
+      "tide"
+    ],
+    "tags": [
+      "массовый_контроль",
+      "много_хп_броня",
+      "сильные_пассивки",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "pipe",
+      "blink",
+      "shivas_guard",
+      "vladmir",
+      "refresher"
+    ],
+    "skill_priority": "Макси Anchor Smash (режет урон врагов и фармит) и Kraken Shell (блок урона и самодиспел); Gush в 1, Ravage всегда по уровню.",
+    "buttons_tip": "Blink в центр драки -> сразу нажми Ravage (огромный массовый стан) -> дай Anchor Smash + Gush -> включи Pipe/Shiva's и держи переднюю линию.",
+    "counter_tip": "Против Ravage обязателен Black King Bar (и широкая позиционка, не стойте впятером рядом); чтобы быстро убить самого Тайда, нужен Silver Edge (отключает Kraken Shell).",
+    "needs_review": false
+  },
+  "tinker": {
+    "id": "tinker",
+    "opendota_id": 34,
+    "name_en": "Tinker",
+    "name_ru": "Тинкер",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "mid",
+      "soft_support",
+      "hard_support"
+    ],
+    "difficulty": "hard",
+    "aliases": [
+      "тинкер",
+      "tinker"
+    ],
+    "tags": [
+      "маг_прокаст",
+      "эскейп",
+      "уклон_миссы",
+      "сильные_баффы",
+      "пуш_и_саммоны"
+    ],
+    "core_items": [
+      "blink",
+      "aether_lens",
+      "arcane_boots",
+      "ultimate_scepter",
+      "sheepstick",
+      "wind_waker"
+    ],
+    "skill_priority": "Макси Laser (чистый урон и промахи) и March of the Machines (машинки для фарма и отпуша) или Defense Matrix (щит); Rearm всегда по уровню.",
+    "buttons_tip": "Вешай Defense Matrix на себя или кора -> кидай March of the Machines в зону драки -> давай Laser в вражеского керри -> перезаряжайся через Rearm в безопасных кустах за дракой.",
+    "counter_tip": "Ставь Observer Ward на края карты и возвышенности, чтобы видеть, куда он блинкается! Покупай Black King Bar, Pipe, Nullifier (снимает Defense Matrix), Lotus Orb и лови его в сайленс/хекс.",
+    "needs_review": false
+  },
+  "tiny": {
+    "id": "tiny",
+    "opendota_id": 19,
+    "name_en": "Tiny",
+    "name_ru": "Тини",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "mid",
+      "carry",
+      "soft_support",
+      "offlane"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "тини",
+      "камень",
+      "tiny"
+    ],
+    "tags": [
+      "взрывной_берст",
+      "маг_прокаст",
+      "физ_урон",
+      "массовый_контроль",
+      "пуш_и_саммоны"
+    ],
+    "core_items": [
+      "power_treads",
+      "blink",
+      "echo_sabre",
+      "black_king_bar",
+      "silver_edge",
+      "greater_crit"
+    ],
+    "skill_priority": "Макси Avalanche (камнепад) и Toss (бросок) для прокаста, Tree Grab в 1 на линии (или макси на керри); Grow всегда по уровню.",
+    "buttons_tip": "Blink вплотную к тонкой цели -> мгновенно нажми Avalanche + Toss одновременно (урон удваивается!) -> ударь деревом и включи BKB.",
+    "counter_tip": "Против его прокаста спасают Infused Raindrops на линии, Glimmer Cape, Pipe, Aeon Disk и BKB; в лейте бери броню/Ghost Scepter и не ходи один в темноту.",
+    "needs_review": false
+  },
+  "treant": {
+    "id": "treant",
+    "opendota_id": 83,
+    "name_en": "Treant Protector",
+    "name_ru": "Трент Протектор",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "hard_support",
+      "soft_support"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "трент",
+      "дерево",
+      "трент протектор",
+      "treant",
+      "treant protector"
+    ],
+    "tags": [
+      "бкб_контроль",
+      "массовый_контроль",
+      "сайленс_и_рут",
+      "хил_и_реген",
+      "простой"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "blink",
+      "aghanims_shard",
+      "solar_crest",
+      "meteor_hammer",
+      "lotus_orb"
+    ],
+    "skill_priority": "Макси Leech Seed (лечение и замедление на линии) и Living Armor (глобальная броня/хил союзников и башен), Nature's Grasp в 1–2; Overgrowth по уровню.",
+    "buttons_tip": "Прячься в деревьях -> кидай Living Armor на союзников и башни по кулдауну -> в драке заходи с Blink или из деревьев и жми Overgrowth (рут сквозь BKB) + Leech Seed.",
+    "counter_tip": "Бери Quelling Blade на линии (руби деревья, чтобы лишить его скорости и инвиза с Шарда) и предметы на диспел (Manta Style, Lotus Orb, Eul's, BKB после ульта), чтобы снять Overgrowth.",
+    "needs_review": false
+  },
+  "troll_warlord": {
+    "id": "troll_warlord",
+    "opendota_id": 95,
+    "name_en": "Troll Warlord",
+    "name_ru": "Тролль Варлорд",
+    "primary_attr": "agi",
+    "attack_type": "Ranged",
+    "roles": [
+      "carry"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "тролль",
+      "троль",
+      "тролль варлорд",
+      "troll",
+      "troll warlord"
+    ],
+    "tags": [
+      "физ_урон",
+      "сайленс_и_рут",
+      "уклон_миссы",
+      "пуш_и_саммоны",
+      "хил_и_реген",
+      "простой"
+    ],
+    "core_items": [
+      "phase_boots",
+      "bfury",
+      "sange_and_yasha",
+      "black_king_bar",
+      "basher",
+      "satanic"
+    ],
+    "skill_priority": "Макси Whirling Axes (топоры на замедление и промахи) и Fervor (скорость атаки), Berserker's Rage в 1–2; Battle Trance всегда по уровню.",
+    "buttons_tip": "Кинь дальние топоры для замедления -> переключись в ближний бой -> включи BKB и ближние топоры (дадут промахи врагам) -> жми Battle Trance, когда тебя фокусят, чтобы не умереть и отхилиться.",
+    "counter_tip": "Не бей его во время Battle Trance (он бессмертен и дико отхиливается) — просто кайти его через Ghost Scepter, Eul's Scepter, Force Staff или Heaven's Halberd! Также помогают Monkey King Bar и антихил.",
+    "needs_review": false
+  },
+  "tusk": {
+    "id": "tusk",
+    "opendota_id": 100,
+    "name_en": "Tusk",
+    "name_ru": "Тускар",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "soft_support",
+      "hard_support"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "тускар",
+      "туск",
+      "морж",
+      "tusk"
+    ],
+    "tags": [
+      "бкб_контроль",
+      "точечный_контроль",
+      "взрывной_берст"
+    ],
+    "core_items": [
+      "tranquil_boots",
+      "blink",
+      "solar_crest",
+      "force_staff",
+      "aghanims_shard",
+      "black_king_bar"
+    ],
+    "skill_priority": "Макси Ice Shards (стенка) и Snowball (снежок для сейва и стана), Tag Team / Drinking Buddies следом; Walrus Punch всегда по уровню.",
+    "buttons_tip": "Используй Snowball, чтобы спасти союзника из-под вражеского ульта или залететь в цель -> после выката дай Walrus Punch (пробивает BKB) -> перекрой отход Ice Shards.",
+    "counter_tip": "Force Staff легко перепрыгивает его ледяные осколки (Ice Shards); не стой с низким HP на линии под его комбо и не трать главные ульты, пока у Тускара не в кулдауне Snowball.",
+    "needs_review": false
+  },
+  "undying": {
+    "id": "undying",
+    "opendota_id": 85,
+    "name_en": "Undying",
+    "name_ru": "Андаинг",
+    "primary_attr": "str",
+    "attack_type": "Melee",
+    "roles": [
+      "hard_support",
+      "soft_support",
+      "offlane"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "андаинг",
+      "зомби",
+      "томба",
+      "undying"
+    ],
+    "tags": [
+      "хил_и_реген",
+      "пуш_и_саммоны",
+      "много_хп_броня",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "mekansm",
+      "guardian_greaves",
+      "pipe",
+      "blade_mail",
+      "lotus_orb"
+    ],
+    "skill_priority": "Макси Tombstone (томба с зомби) и Decay (кража силы), Soul Rip (сильный хил/урон) в 1–2 на линии; Flesh Golem всегда по уровню.",
+    "buttons_tip": "В начале драки поставь Tombstone чуть на возвышенности/сзади -> включи Flesh Golem -> спамь Decay по врагам и лечи союзного кора через Soul Rip и Greaves.",
+    "counter_tip": "ВСЕГДА фокуси и ломай его Tombstone в первую секунду драки (или отойди из радиуса зомби)! Не дерись с ним долго на линии, пока на тебе много стаков Decay.",
+    "needs_review": false
+  },
+  "ursa": {
+    "id": "ursa",
+    "opendota_id": 70,
+    "name_en": "Ursa",
+    "name_ru": "Урса",
+    "primary_attr": "agi",
+    "attack_type": "Melee",
+    "roles": [
+      "carry"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "урса",
+      "мишка",
+      "ursa"
+    ],
+    "tags": [
+      "физ_урон",
+      "взрывной_берст",
+      "много_хп_броня",
+      "сильные_баффы",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "phase_boots",
+      "bfury",
+      "blink",
+      "basher",
+      "black_king_bar",
+      "abyssal_blade"
+    ],
+    "skill_priority": "Макси Fury Swipes (нарастающий урон с каждого удара) и Overpower (серия сверхбыстрых ударов), Earthshock в 1–2; Enrage всегда по уровню.",
+    "buttons_tip": "Заранее прожми Overpower ДО прыжка (так удастся сделать 2 серии подряд!) -> Blink + Earthshock -> включи BKB -> сотри цель; нажимай Enrage, чтобы снять дебаффы и снизить входящий урон на 80%.",
+    "counter_tip": "Главное против Урсы — кайт! Обязательны Ghost Scepter, Eul's Scepter, Force Staff, Wind Waker и Heaven's Halberd. Никогда не дерись с ней 1 на 1 вплотную и контролируй Рошана с 15-й минуты.",
+    "needs_review": false
+  },
+  "vengefulspirit": {
+    "id": "vengefulspirit",
+    "opendota_id": 20,
+    "name_en": "Vengeful Spirit",
+    "name_ru": "Венга",
+    "primary_attr": "agi",
+    "attack_type": "Ranged",
+    "roles": [
+      "hard_support",
+      "soft_support",
+      "offlane"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "венга",
+      "венгфул",
+      "венгфул спирит",
+      "venge",
+      "vengeful spirit"
+    ],
+    "tags": [
+      "точечный_контроль",
+      "бкб_контроль",
+      "сильные_баффы",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "solar_crest",
+      "force_staff",
+      "aghanims_shard",
+      "ultimate_scepter",
+      "vladmir"
+    ],
+    "skill_priority": "Макси Magic Missile (стан) и Wave of Terror (минус броня и разведка), Vengeance Aura следом; Nether Swap всегда на 6/12/18.",
+    "buttons_tip": "Держись позади своего кора -> кидай Wave of Terror и Magic Missile в фокусную цель -> используй Nether Swap (обмен местами), чтобы вытащить союзного кора из-под фокуса или закинуть одинокого врага к своей команде.",
+    "counter_tip": "Linken's Sphere блокирует Nether Swap! Если Венга купила Aghanim's Scepter (после смерти появляется её иллюзия со скиллами) — не игнорируй призрака, быстро убей его или отойди.",
+    "needs_review": false
+  },
+  "venomancer": {
+    "id": "venomancer",
+    "opendota_id": 40,
+    "name_en": "Venomancer",
+    "name_ru": "Веномансер",
+    "primary_attr": "all",
+    "attack_type": "Ranged",
+    "roles": [
+      "soft_support",
+      "hard_support",
+      "offlane"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "веник",
+      "веномансер",
+      "веном",
+      "venomancer",
+      "veno"
+    ],
+    "tags": [
+      "маг_прокаст",
+      "пуш_и_саммоны",
+      "массовый_контроль",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "spirit_vessel",
+      "force_staff",
+      "glimmer_cape",
+      "pipe",
+      "solar_crest"
+    ],
+    "skill_priority": "Макси Plague Ward (змеи для вижена, пуша и фарма) и Poison Sting (яд на тычках и змеях), Venomous Gale в 1–2; Noxious Plague всегда по уровню.",
+    "buttons_tip": "Заранее расставь Plague Wards вокруг зоны драки и Рошана (они сбивают врагам Blink Dagger!) -> кинь Venomous Gale + Noxious Plague на вражеского кора -> держи дистанцию и прикрывай команду Force/Pipe.",
+    "counter_tip": "Против его тонны ядов и замедлений ОБЯЗАТЕЛЬНЫ Pipe of Insight, Black King Bar, Manta Style / Lotus Orb (снимают яд и Gale) и Force Staff. Ломай его змей и не беги в них без БКБ.",
+    "needs_review": false
+  },
+  "viper": {
+    "id": "viper",
+    "opendota_id": 47,
+    "name_en": "Viper",
+    "name_ru": "Вайпер",
+    "primary_attr": "agi",
+    "attack_type": "Ranged",
+    "roles": [
+      "mid",
+      "offlane",
+      "carry"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "вайпер",
+      "випер",
+      "змея",
+      "viper"
+    ],
+    "tags": [
+      "сильные_пассивки",
+      "маг_прокаст",
+      "много_хп_броня",
+      "бкб_контроль",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "power_treads",
+      "dragon_lance",
+      "mage_slayer",
+      "hurricane_pike",
+      "black_king_bar",
+      "manta"
+    ],
+    "skill_priority": "Макси Poison Attack (плевок) и Corrosive Skin (маг-резист и ответный яд), Nethertoxin (лужа с Break) в 1–2; Viper Strike всегда на 6/12/18.",
+    "buttons_tip": "Повесь Viper Strike на главного врага (отключает пассивки и сильно замедляет) -> кинь Nethertoxin под него -> включи BKB и расстреливай через Poison Attack, держа дистанцию с Hurricane Pike.",
+    "counter_tip": "Не дерись с Вайпером долго на линии 1 на 1 — он выигрывает любые затяжные размены! Против его ядов и лужи спасают Force Staff (сразу выйди из лужи), Manta Style, Pipe и Black King Bar.",
+    "needs_review": false
+  },
+  "visage": {
+    "id": "visage",
+    "opendota_id": 92,
+    "name_en": "Visage",
+    "name_ru": "Визаж",
+    "primary_attr": "all",
+    "attack_type": "Ranged",
+    "roles": [
+      "mid",
+      "offlane"
+    ],
+    "difficulty": "hard",
+    "aliases": [
+      "визаж",
+      "гаргульи",
+      "птицы",
+      "visage"
+    ],
+    "tags": [
+      "пуш_и_саммоны",
+      "физ_урон",
+      "сильные_пассивки",
+      "взрывной_берст",
+      "много_хп_броня"
+    ],
+    "core_items": [
+      "vladmir",
+      "assault",
+      "orchid",
+      "solar_crest",
+      "bloodthorn",
+      "aghanims_shard"
+    ],
+    "skill_priority": "Макси Soul Assumption (заряд урона) и Gravekeeper's Cloak (слои брони от урона), Grave Chill в 1–2; Summon Familiars (гаргульи) всегда по уровню.",
+    "buttons_tip": "Кинь Grave Chill на цель -> отправь гаргулий бить врага (и сажай их в камень для стана по очереди!) -> стреляй заряженным Soul Assumption -> после убийства сразу ломай вышки под аурами.",
+    "counter_tip": "Сбивай его слои пассивки Gravekeeper's Cloak частым периодическим уроном (Radiance, Urn, яды) или отключай её через Silver Edge! Против урона гаргулий отлично работает Crimson Guard.",
+    "needs_review": false
+  },
+  "void_spirit": {
+    "id": "void_spirit",
+    "opendota_id": 126,
+    "name_en": "Void Spirit",
+    "name_ru": "Войд Спирит",
+    "primary_attr": "all",
+    "attack_type": "Melee",
+    "roles": [
+      "mid"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "войд спирит",
+      "фиолетовый спирит",
+      "void spirit"
+    ],
+    "tags": [
+      "эскейп",
+      "взрывной_берст",
+      "маг_прокаст",
+      "точечный_контроль",
+      "сильные_баффы"
+    ],
+    "core_items": [
+      "power_treads",
+      "echo_sabre",
+      "manta",
+      "ultimate_scepter",
+      "black_king_bar",
+      "harpoon"
+    ],
+    "skill_priority": "Макси Resonant Pulse (щит и сайленс с Аганимом) и Dissimilate (порталы урона), Aether Remnant в 1–2; Astral Step всегда по уровню.",
+    "buttons_tip": "Залетай первым зарядом Astral Step -> дай Resonant Pulse (получишь щит!) -> поставь Aether Remnant -> прыгни в Dissimilate -> второй заряд Astral Step ВСЕГДА держи для отхода или добивания.",
+    "counter_tip": "Лови его мгновенным сайленсом, рутом или хексом (Orchid, Scythe of Vyse, Rod of Atos / Gleipnir) — без кнопок Войд Спирит очень хрупкий! Против его Аганима (сайленс) бери Manta Style, Lotus Orb или BKB.",
+    "needs_review": false
+  },
+  "warlock": {
+    "id": "warlock",
+    "opendota_id": 37,
+    "name_en": "Warlock",
+    "name_ru": "Варлок",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "hard_support",
+      "soft_support"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "варлок",
+      "голем",
+      "warlock"
+    ],
+    "tags": [
+      "бкб_контроль",
+      "массовый_контроль",
+      "пуш_и_саммоны",
+      "хил_и_реген",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "aghanims_shard",
+      "glimmer_cape",
+      "force_staff",
+      "ultimate_scepter",
+      "refresher"
+    ],
+    "skill_priority": "Макси Fatal Bonds (делит урон между врагами) и Upheaval (сильнейшее замедление с бесёнками от Шарда), Shadow Word в 1–2 на линию; Chaotic Offering (Голем) всегда по уровню.",
+    "buttons_tip": "Кинь Fatal Bonds в группу врагов -> сразу урони туда Голема (Chaotic Offering — оглушает сквозь BKB!) -> нажми Glimmer Cape на себя и кастуй Upheaval по драке, отправляя Голема бить саппортов.",
+    "counter_tip": "Сбивай его каст Upheaval станом/сайленсом и не кучкуйся с крипами под Fatal Bonds! Против Голема и замедления помогают Force Staff, BKB и диспел (Manta/Lotus снимают Fatal Bonds).",
+    "needs_review": false
+  },
+  "weaver": {
+    "id": "weaver",
+    "opendota_id": 63,
+    "name_en": "Weaver",
+    "name_ru": "Вивер",
+    "primary_attr": "agi",
+    "attack_type": "Ranged",
+    "roles": [
+      "carry",
+      "soft_support",
+      "hard_support"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "вивер",
+      "жук",
+      "weaver"
+    ],
+    "tags": [
+      "инвиз",
+      "эскейп",
+      "физ_урон",
+      "хил_и_реген"
+    ],
+    "core_items": [
+      "falcon_blade",
+      "maelstrom",
+      "dragon_lance",
+      "sphere",
+      "greater_crit",
+      "gungir"
+    ],
+    "skill_priority": "Макси Shukuchi (инвиз и бег) и Geminate Attack (двойная тычка), The Swarm (жуки) в 1–2; Time Lapse всегда на 6/12/18.",
+    "buttons_tip": "Кинь The Swarm (жуки снимают броню и дают вижен) -> бегай вокруг драки на Shukuchi и наноси двойные удары -> когда получил контроль или упало HP, нажми Time Lapse (откат времени).",
+    "counter_tip": "Обязательны Dust of Appearance, Sentry Ward и мгновенный сайленс/стан (Orchid, Scythe of Vyse, Rod of Atos / Gleipnir) — без возможности нажать Time Lapse Вивер умирает за 2 секунды!",
+    "needs_review": false
+  },
+  "windrunner": {
+    "id": "windrunner",
+    "opendota_id": 21,
+    "name_en": "Windranger",
+    "name_ru": "Виндрейнджер",
+    "primary_attr": "all",
+    "attack_type": "Ranged",
+    "roles": [
+      "carry",
+      "mid",
+      "soft_support",
+      "offlane"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "вр",
+      "wr",
+      "врка",
+      "виндраннер",
+      "виндрейнджер",
+      "windranger",
+      "windrunner"
+    ],
+    "tags": [
+      "уклон_миссы",
+      "эскейп",
+      "физ_урон",
+      "точечный_контроль",
+      "сильные_баффы",
+      "простой"
+    ],
+    "core_items": [
+      "power_treads",
+      "maelstrom",
+      "black_king_bar",
+      "gungir",
+      "greater_crit",
+      "blink"
+    ],
+    "skill_priority": "Макси Powershot (выстрел для линии и фарма) и Windrun (100% уклонение и бег), Shackleshot в 1–2; Focus Fire всегда на 6/12/18.",
+    "buttons_tip": "Свяжи врага к дереву или крипу через Shackleshot -> включи BKB + Focus Fire и беги вокруг цели под Windrun -> добей убегающего через Powershot.",
+    "counter_tip": "ОБЯЗАТЕЛЬНЫ Monkey King Bar (бьёт сквозь её 100% уклонение Windrun!), Nullifier (снимает Windrun и инвиз от Аганима) и Blade Mail (включи шипы под её Focus Fire — она сама себя убьёт!).",
+    "needs_review": false
+  },
+  "winter_wyvern": {
+    "id": "winter_wyvern",
+    "opendota_id": 112,
+    "name_en": "Winter Wyvern",
+    "name_ru": "Виверна",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "hard_support",
+      "soft_support",
+      "mid"
+    ],
+    "difficulty": "medium",
+    "aliases": [
+      "виверна",
+      "винтер виверна",
+      "ww",
+      "winter wyvern",
+      "wyvern"
+    ],
+    "tags": [
+      "бкб_контроль",
+      "массовый_контроль",
+      "хил_и_реген",
+      "сильные_баффы"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "glimmer_cape",
+      "force_staff",
+      "holy_locket",
+      "aether_lens",
+      "blink"
+    ],
+    "skill_priority": "Макси Splinter Blast (урон и замедление) и Cold Embrace (колба с защитой от физ-урона и хилом), Arctic Burn в 1–2; Winter's Curse всегда по уровню.",
+    "buttons_tip": "Стой далеко сзади -> в драке повесь Winter's Curse на саппорта, рядом с которым стоит вражеский керри (керри сам его убьёт!) -> спасай своего кора через Cold Embrace (осторожно: в колбе союзник получает маг-урон!).",
+    "counter_tip": "НЕ стойте вплотную друг к другу рядом со своим физ-керри (иначе Winter's Curse заставит вас убить союзника)! Против её колбы (Cold Embrace) бей магическим уроном и бери Linken's Sphere / Lotus Orb.",
+    "needs_review": false
+  },
+  "wisp": {
+    "id": "wisp",
+    "opendota_id": 91,
+    "name_en": "Io",
+    "name_ru": "Висп (Ио)",
+    "primary_attr": "all",
+    "attack_type": "Ranged",
+    "roles": [
+      "hard_support",
+      "soft_support"
+    ],
+    "difficulty": "hard",
+    "aliases": [
+      "висп",
+      "ио",
+      "шар",
+      "io",
+      "wisp"
+    ],
+    "tags": [
+      "хил_и_реген",
+      "глобалка",
+      "сильные_баффы"
+    ],
+    "core_items": [
+      "mekansm",
+      "holy_locket",
+      "glimmer_cape",
+      "pipe",
+      "guardian_greaves",
+      "solar_crest"
+    ],
+    "skill_priority": "Макси Tether (связь, передающая всё лечение и скорость!) и Overcharge (скорость атаки и реген), Spirits по ситуации; Relocate всегда на 6/12/18.",
+    "buttons_tip": "Держись на максимальной длине луча Tether позади своего керри -> жми Overcharge, Holy Locket и Mekansm в драке (весь хил перельётся в кора!) -> используй Relocate, чтобы спасти кора на базу или прилететь на ганк.",
+    "counter_tip": "В КАЖДОЙ драке фокуси самого Виспа первым, пока он не вылечил своего кора до полного HP! Обязательно покупай антихил (Spirit Vessel, Shiva's Guard, Eye of Skadi) — он ломает всю идею героя.",
+    "needs_review": false
+  },
+  "witch_doctor": {
+    "id": "witch_doctor",
+    "opendota_id": 30,
+    "name_en": "Witch Doctor",
+    "name_ru": "Вич Доктор",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "hard_support",
+      "soft_support"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "вд",
+      "wd",
+      "вич доктор",
+      "witch doctor"
+    ],
+    "tags": [
+      "взрывной_берст",
+      "массовый_контроль",
+      "хил_и_реген",
+      "физ_урон",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "glimmer_cape",
+      "aghanims_shard",
+      "force_staff",
+      "ultimate_scepter",
+      "black_king_bar"
+    ],
+    "skill_priority": "Макси Maledict (проклятие, сносящее огромный урон) и Paralyzing Cask (кокос-отскок), Voodoo Restoration (хил) в 1; Death Ward всегда на 6/12/18.",
+    "buttons_tip": "Кинь кокос (Paralyzing Cask) в двух врагов -> сразу повесь Maledict -> поставь Death Ward и мгновенно нажми Glimmer Cape (не прерывает ульт!) -> при фокусе прячься в Voodoo Switcheroo (Шард).",
+    "counter_tip": "ВСЕГДА держи стан/сайленс, чтобы мгновенно сбить его Death Ward, и носи Dust of Appearance против его Glimmer Cape! Против его ульта спасают Ghost Scepter (урон от варда физический!) и Force Staff.",
+    "needs_review": false
+  },
+  "zuus": {
+    "id": "zuus",
+    "opendota_id": 22,
+    "name_en": "Zeus",
+    "name_ru": "Зевс",
+    "primary_attr": "int",
+    "attack_type": "Ranged",
+    "roles": [
+      "mid",
+      "soft_support",
+      "hard_support"
+    ],
+    "difficulty": "easy",
+    "aliases": [
+      "зевс",
+      "зус",
+      "zeus",
+      "zuus"
+    ],
+    "tags": [
+      "глобалка",
+      "маг_прокаст",
+      "взрывной_берст",
+      "простой",
+      "новичку"
+    ],
+    "core_items": [
+      "arcane_boots",
+      "phylactery",
+      "kaya_and_sange",
+      "ultimate_scepter",
+      "aghanims_shard",
+      "octarine_core"
+    ],
+    "skill_priority": "Макси Arc Lightning (цепочка для фарма) и Lightning Bolt (молния с просветом невидимых и вардов!), Heavenly Jump в 1; Thundergod's Wrath всегда по уровню.",
+    "buttons_tip": "Держись сзади -> в начале драки (не жди последнего HP!) жми Thundergod's Wrath (покажет всех врагов и снимет много HP) -> спамь Arc Lightning и Lightning Bolt -> отпрыгивай Heavenly Jump от врагов.",
+    "counter_tip": "На линии ОБЯЗАТЕЛЬНЫ Magic Wand и Infused Raindrops! В мидгейме покупай Pipe of Insight, Eternal Shroud, Glimmer Cape, Black King Bar и прыгай в Зевса с Blink — он очень медленный и хрупкий.",
+    "needs_review": false
+  }
+}

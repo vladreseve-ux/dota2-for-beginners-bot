@@ -1,0 +1,2246 @@
+{
+  "apex": {
+    "id": "apex",
+    "opendota_id": 366,
+    "name_en": "Apex",
+    "name_ru": "Апекс (Apex)",
+    "tier": 5,
+    "aliases": [
+      "апекс",
+      "apex"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid",
+      "offlane"
+    ],
+    "purpose": "Огромная прибавка к основному атрибуту героя в глубоком лейте (60+ минута)",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "ascetic_cap": {
+    "id": "ascetic_cap",
+    "opendota_id": 825,
+    "name_en": "Ascetic's Cap",
+    "name_ru": "Аскетик Кэп",
+    "tier": 4,
+    "aliases": [
+      "аскетик",
+      "аскетик кэп",
+      "ascetics cap"
+    ],
+    "best_for_roles": [
+      "offlane",
+      "carry"
+    ],
+    "purpose": "Даёт сопротивление эффектам (станы короче!), когда на тебя накладывают дебафф",
+    "counters_tags": [
+      "точечный_контроль",
+      "массовый_контроль",
+      "сайленс_и_рут"
+    ],
+    "needs_review": false
+  },
+  "ash_legion_shield": {
+    "id": "ash_legion_shield",
+    "opendota_id": 1717,
+    "name_en": "Ash Legion Shield",
+    "name_ru": "Эш Легион Шилд",
+    "tier": 1,
+    "aliases": [
+      "эш легион шилд",
+      "ash legion shield"
+    ],
+    "best_for_roles": [
+      "offlane",
+      "hard_support",
+      "soft_support"
+    ],
+    "purpose": "Даёт щит от физ-урона тебе и союзникам вокруг за счёт небольшого замедления себя",
+    "counters_tags": [
+      "физ_урон"
+    ],
+    "needs_review": true
+  },
+  "avianas_feather": {
+    "id": "avianas_feather",
+    "opendota_id": 1160,
+    "name_en": "Aviana's Feather",
+    "name_ru": "Перо Авианы",
+    "tier": 4,
+    "aliases": [
+      "перо авианы",
+      "авиана",
+      "avianas feather"
+    ],
+    "best_for_roles": [
+      "hard_support",
+      "soft_support",
+      "mid"
+    ],
+    "purpose": "Даёт уклонение и скорость бега, а при падении ниже 30% HP позволяет перелетать через деревья и скалы",
+    "counters_tags": [
+      "физ_урон"
+    ],
+    "needs_review": false
+  },
+  "berserkers_hood": {
+    "id": "berserkers_hood",
+    "opendota_id": 1881,
+    "name_en": "Berserker's Hood",
+    "name_ru": "Капюшон Берсерка",
+    "tier": "unknown",
+    "aliases": [
+      "капюшон берсерка",
+      "berserkers hood"
+    ],
+    "best_for_roles": [
+      "offlane",
+      "carry"
+    ],
+    "purpose": "Вводит в ярость с высоким сопротивлением эффектам и бонусами, сужая обзор до узкого конуса впереди",
+    "counters_tags": [
+      "точечный_контроль"
+    ],
+    "needs_review": true
+  },
+  "book_of_shadows": {
+    "id": "book_of_shadows",
+    "opendota_id": 677,
+    "name_en": "Book of Shadows",
+    "name_ru": "Книга теней (Book of Shadows)",
+    "tier": 5,
+    "aliases": [
+      "книга теней",
+      "бук оф шадоус",
+      "book of shadows"
+    ],
+    "best_for_roles": [
+      "hard_support",
+      "soft_support",
+      "mid"
+    ],
+    "purpose": "Снимает дебаффы и делает союзника/себя (или врага!) неуязвимым к целенаправленным атакам и скиллам",
+    "counters_tags": [
+      "точечный_контроль",
+      "бкб_контроль",
+      "физ_урон"
+    ],
+    "needs_review": false
+  },
+  "chipped_vest": {
+    "id": "chipped_vest",
+    "opendota_id": 565,
+    "name_en": "Chipped Vest",
+    "name_ru": "Чиппед Вест (Шипастая жилетка)",
+    "tier": 1,
+    "aliases": [
+      "чиппед вест",
+      "жилетка",
+      "chipped vest"
+    ],
+    "best_for_roles": [
+      "offlane",
+      "carry"
+    ],
+    "purpose": "Возвращает урон крипам и героям при каждой их атаке — заметно ускоряет ранний фарм леса",
+    "counters_tags": [
+      "иллюзии",
+      "пуш_и_саммоны"
+    ],
+    "needs_review": false
+  },
+  "claszian_timepiece": {
+    "id": "claszian_timepiece",
+    "opendota_id": 1884,
+    "name_en": "Claszian Timepiece",
+    "name_ru": "Клазиан Таймпис",
+    "tier": "unknown",
+    "aliases": [
+      "таймпис",
+      "клазиан таймпис",
+      "claszian timepiece"
+    ],
+    "best_for_roles": [
+      "mid",
+      "hard_support",
+      "soft_support"
+    ],
+    "purpose": "Ускоряет анимацию заклинаний и взаимодействует с перезарядками при касте скиллов",
+    "counters_tags": [],
+    "needs_review": true
+  },
+  "cloak_of_flames": {
+    "id": "cloak_of_flames",
+    "opendota_id": 574,
+    "name_en": "Cloak of Flames",
+    "name_ru": "Плащ пламени (Cloak of Flames)",
+    "tier": 3,
+    "aliases": [
+      "плащ пламени",
+      "клок оф флеймс",
+      "cloak of flames"
+    ],
+    "best_for_roles": [
+      "offlane",
+      "carry"
+    ],
+    "purpose": "Пассивно жжёт врагов и крипов вокруг (мини-Радианс) — помогает фармить и сбивать врагам Blink",
+    "counters_tags": [
+      "иллюзии",
+      "пуш_и_саммоны"
+    ],
+    "needs_review": false
+  },
+  "conjurers_catalyst": {
+    "id": "conjurers_catalyst",
+    "opendota_id": 1864,
+    "name_en": "Conjurer's Catalyst",
+    "name_ru": "Катализатор заклинателя",
+    "tier": "unknown",
+    "aliases": [
+      "катализатор",
+      "conjurers catalyst"
+    ],
+    "best_for_roles": [
+      "mid",
+      "soft_support"
+    ],
+    "purpose": "После нанесения урона заклинаниями перегревает врага и вызывает взрыв урона по области",
+    "counters_tags": [
+      "иллюзии"
+    ],
+    "needs_review": true
+  },
+  "craggy_coat": {
+    "id": "craggy_coat",
+    "opendota_id": 298,
+    "name_en": "Craggy Coat",
+    "name_ru": "Крэгги Коат",
+    "tier": 3,
+    "aliases": [
+      "крэгги коат",
+      "крагги коат",
+      "craggy coat"
+    ],
+    "best_for_roles": [
+      "offlane",
+      "hard_support"
+    ],
+    "purpose": "Даёт солидную прибавку к броне в обмен на небольшую потерю скорости бега — хорошо против физ-коров",
+    "counters_tags": [
+      "физ_урон"
+    ],
+    "needs_review": false
+  },
+  "crippling_crossbow": {
+    "id": "crippling_crossbow",
+    "opendota_id": 1601,
+    "name_en": "Crippling Crossbow",
+    "name_ru": "Арбалет (Crippling Crossbow)",
+    "tier": 4,
+    "aliases": [
+      "арбалет",
+      "крипплинг кроссбоу",
+      "crippling crossbow"
+    ],
+    "best_for_roles": [
+      "soft_support",
+      "hard_support",
+      "offlane"
+    ],
+    "purpose": "Активный выстрел сильно замедляет врага и режет ему лечение (антихил) — отличный контр-артефакт",
+    "counters_tags": [
+      "хил_и_реген",
+      "эскейп"
+    ],
+    "needs_review": false
+  },
+  "defiant_shell": {
+    "id": "defiant_shell",
+    "opendota_id": 950,
+    "name_en": "Defiant Shell",
+    "name_ru": "Дефайант Шелл",
+    "tier": 3,
+    "aliases": [
+      "дефайант шелл",
+      "ракушка",
+      "defiant shell"
+    ],
+    "best_for_roles": [
+      "offlane",
+      "carry"
+    ],
+    "purpose": "Когда тебя бьют с руки, герой автоматически наносит контратаку — отлично силовикам и ближним корам",
+    "counters_tags": [
+      "физ_урон"
+    ],
+    "needs_review": false
+  },
+  "demonicon": {
+    "id": "demonicon",
+    "opendota_id": 370,
+    "name_en": "Book of the Dead",
+    "name_ru": "Книга мёртвых (Book of the Dead)",
+    "tier": 5,
+    "aliases": [
+      "книга мертвых",
+      "демоникон",
+      "book of the dead",
+      "demonicon"
+    ],
+    "best_for_roles": [
+      "offlane",
+      "hard_support",
+      "soft_support",
+      "mid"
+    ],
+    "purpose": "Призывает 4 сильных демонов (с True Sight против инвиза!), которые быстро сносят вышки и помогают в драке",
+    "counters_tags": [
+      "инвиз"
+    ],
+    "needs_review": false
+  },
+  "dezun_bloodrite": {
+    "id": "dezun_bloodrite",
+    "opendota_id": 1642,
+    "name_en": "Dezun Bloodrite",
+    "name_ru": "Дезун Бладрайт",
+    "tier": 4,
+    "aliases": [
+      "дезун",
+      "дезун бладрайт",
+      "dezun bloodrite"
+    ],
+    "best_for_roles": [
+      "mid",
+      "soft_support",
+      "offlane"
+    ],
+    "purpose": "Увеличивает радиус (AoE) всех твоих заклинаний, но скиллы дополнительно тратят немного HP",
+    "counters_tags": [],
+    "needs_review": true
+  },
+  "divine_regalia": {
+    "id": "divine_regalia",
+    "opendota_id": 1644,
+    "name_en": "Divine Regalia",
+    "name_ru": "Дивайн Регалия",
+    "tier": 5,
+    "aliases": [
+      "регалия",
+      "дивайн регалия",
+      "divine regalia"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid"
+    ],
+    "purpose": "Повышает весь исходящий урон на 25%, но навсегда ломается при твоей смерти — бери, если уверен в выживании",
+    "counters_tags": [],
+    "needs_review": true
+  },
+  "dormant_curio": {
+    "id": "dormant_curio",
+    "opendota_id": 1638,
+    "name_en": "Dormant Curio",
+    "name_ru": "Дормант Курио",
+    "tier": 1,
+    "aliases": [
+      "курио",
+      "дормант курио",
+      "dormant curio"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid",
+      "hard_support",
+      "soft_support"
+    ],
+    "purpose": "Жадный выбор 1-го тира: усиливает мощность следующего нейтрального артефакта, который ты скрафтишь позже",
+    "counters_tags": [],
+    "needs_review": true
+  },
+  "eldwurms_edda": {
+    "id": "eldwurms_edda",
+    "opendota_id": 1850,
+    "name_en": "Eldwurm's Edda",
+    "name_ru": "Эдда Древнего Дракона",
+    "tier": "unknown",
+    "aliases": [
+      "эдда",
+      "eldwurms edda"
+    ],
+    "best_for_roles": [
+      "hard_support",
+      "soft_support",
+      "mid"
+    ],
+    "purpose": "Специальный расходуемый артефакт, усиливающий базовый интеллект (уточни условия получения в текущем патче)",
+    "counters_tags": [],
+    "needs_review": true
+  },
+  "enchanted_quiver": {
+    "id": "enchanted_quiver",
+    "opendota_id": 361,
+    "name_en": "Enchanted Quiver",
+    "name_ru": "Зачарованный колчан",
+    "tier": 3,
+    "aliases": [
+      "колчан",
+      "квивер",
+      "enchanted quiver"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid"
+    ],
+    "purpose": "Периодически даёт усиленный дальний выстрел с бонусным маг-уроном и True Strike (не промахивается!)",
+    "counters_tags": [
+      "уклон_миссы"
+    ],
+    "needs_review": false
+  },
+  "enchanters_bauble": {
+    "id": "enchanters_bauble",
+    "opendota_id": 1862,
+    "name_en": "Enchanter's Bauble",
+    "name_ru": "Безделушка чародея",
+    "tier": "unknown",
+    "aliases": [
+      "энчантерс бобл",
+      "enchanters bauble"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid",
+      "offlane",
+      "soft_support",
+      "hard_support"
+    ],
+    "purpose": "Усиливает бонусы выбранного нейтрального зачарования (Enchantment)",
+    "counters_tags": [],
+    "needs_review": true
+  },
+  "enhancement_alert": {
+    "id": "enhancement_alert",
+    "opendota_id": 1584,
+    "name_en": "Alert",
+    "name_ru": "Зачарование: Alert (Бдительность)",
+    "tier": "enhancement",
+    "aliases": [
+      "чарка alert",
+      "alert",
+      "бдительность"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid"
+    ],
+    "purpose": "Нейтральное зачарование: даёт скорость атаки, ночной обзор и дальность атаки — отлично керри с руки",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "enhancement_audacious": {
+    "id": "enhancement_audacious",
+    "opendota_id": 1581,
+    "name_en": "Audacious",
+    "name_ru": "Зачарование: Audacious (Дерзость)",
+    "tier": "enhancement",
+    "aliases": [
+      "чарка audacious",
+      "audacious",
+      "дерзость"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid"
+    ],
+    "purpose": "Нейтральное зачарование: даёт скорость атаки и маг-урон к тычкам, но увеличивает входящий урон — бери на дальних дамагеров",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "enhancement_boundless": {
+    "id": "enhancement_boundless",
+    "opendota_id": 1590,
+    "name_en": "Boundless",
+    "name_ru": "Зачарование: Boundless (Безграничность)",
+    "tier": "enhancement",
+    "aliases": [
+      "чарка boundless",
+      "boundless"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid",
+      "hard_support",
+      "soft_support"
+    ],
+    "purpose": "Нейтральное зачарование: увеличивает дальность атаки и дальность применения способностей",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "enhancement_brawny": {
+    "id": "enhancement_brawny",
+    "opendota_id": 1585,
+    "name_en": "Brawny",
+    "name_ru": "Зачарование: Brawny (Крепкость)",
+    "tier": "enhancement",
+    "aliases": [
+      "чарка brawny",
+      "brawny"
+    ],
+    "best_for_roles": [
+      "offlane",
+      "carry"
+    ],
+    "purpose": "Нейтральное зачарование: добавляет здоровье, реген HP и вампиризм — отличный выбор для танков и ближников",
+    "counters_tags": [
+      "взрывной_берст"
+    ],
+    "needs_review": false
+  },
+  "enhancement_crude": {
+    "id": "enhancement_crude",
+    "opendota_id": 1589,
+    "name_en": "Crude",
+    "name_ru": "Зачарование: Crude (Грубость)",
+    "tier": "enhancement",
+    "aliases": [
+      "чарка crude",
+      "crude"
+    ],
+    "best_for_roles": [
+      "carry",
+      "offlane"
+    ],
+    "purpose": "Нейтральное зачарование: ускоряет базовую атаку и усиливает лечение, чуть снижая интеллект",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "enhancement_curious": {
+    "id": "enhancement_curious",
+    "opendota_id": 1651,
+    "name_en": "Unleashed",
+    "name_ru": "Зачарование: Unleashed",
+    "tier": "enhancement",
+    "aliases": [
+      "чарка unleashed",
+      "unleashed"
+    ],
+    "best_for_roles": [
+      "mid",
+      "soft_support",
+      "hard_support"
+    ],
+    "purpose": "Нейтральное зачарование: усиливает мощность выбранного нейтрального артефакта",
+    "counters_tags": [],
+    "needs_review": true
+  },
+  "enhancement_dominant": {
+    "id": "enhancement_dominant",
+    "opendota_id": 1648,
+    "name_en": "Dominant",
+    "name_ru": "Зачарование: Dominant",
+    "tier": "enhancement",
+    "aliases": [
+      "чарка dominant",
+      "dominant"
+    ],
+    "best_for_roles": [
+      "carry",
+      "offlane",
+      "mid"
+    ],
+    "purpose": "Нейтральное зачарование: даёт скорость атаки, сопротивление магии и бонусное HP для поздних драк",
+    "counters_tags": [
+      "маг_прокаст"
+    ],
+    "needs_review": true
+  },
+  "enhancement_evolved": {
+    "id": "enhancement_evolved",
+    "opendota_id": 1596,
+    "name_en": "Evolved",
+    "name_ru": "Зачарование: Evolved (Эволюция)",
+    "tier": "enhancement",
+    "aliases": [
+      "чарка evolved",
+      "evolved"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid",
+      "offlane"
+    ],
+    "purpose": "Нейтральное зачарование высокого тира: сильно повышает основной атрибут и мощность артефакта",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "enhancement_feverish": {
+    "id": "enhancement_feverish",
+    "opendota_id": 1587,
+    "name_en": "Feverish",
+    "name_ru": "Зачарование: Feverish (Лихорадка)",
+    "tier": "enhancement",
+    "aliases": [
+      "чарка feverish",
+      "feverish"
+    ],
+    "best_for_roles": [
+      "mid",
+      "offlane",
+      "soft_support",
+      "hard_support"
+    ],
+    "purpose": "Нейтральное зачарование: сокращает перезарядки скиллов и предметов ценой части запаса маны",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "enhancement_fierce": {
+    "id": "enhancement_fierce",
+    "opendota_id": 1647,
+    "name_en": "Fierce",
+    "name_ru": "Зачарование: Fierce",
+    "tier": "enhancement",
+    "aliases": [
+      "чарка fierce",
+      "fierce"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid"
+    ],
+    "purpose": "Нейтральное зачарование: даёт скорость бега, ночной обзор и прямой урон с руки",
+    "counters_tags": [],
+    "needs_review": true
+  },
+  "enhancement_fleetfooted": {
+    "id": "enhancement_fleetfooted",
+    "opendota_id": 1588,
+    "name_en": "Fleetfooted",
+    "name_ru": "Зачарование: Fleetfooted (Быстроногость)",
+    "tier": "enhancement",
+    "aliases": [
+      "чарка fleetfooted",
+      "fleetfooted"
+    ],
+    "best_for_roles": [
+      "soft_support",
+      "hard_support",
+      "offlane",
+      "carry"
+    ],
+    "purpose": "Нейтральное зачарование: заметно повышает скорость передвижения для кайта, роума и позиционки",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "enhancement_greedy": {
+    "id": "enhancement_greedy",
+    "opendota_id": 1593,
+    "name_en": "Greedy",
+    "name_ru": "Зачарование: Greedy (Жадность)",
+    "tier": "enhancement",
+    "aliases": [
+      "чарка greedy",
+      "greedy"
+    ],
+    "best_for_roles": [
+      "hard_support",
+      "soft_support"
+    ],
+    "purpose": "Нейтральное зачарование для саппортов: пассивно капает дополнительное золото в минуту и даёт ману",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "enhancement_hulking": {
+    "id": "enhancement_hulking",
+    "opendota_id": 1866,
+    "name_en": "Hulking",
+    "name_ru": "Зачарование: Hulking",
+    "tier": "enhancement",
+    "aliases": [
+      "чарка hulking",
+      "hulking"
+    ],
+    "best_for_roles": [
+      "offlane"
+    ],
+    "purpose": "Нейтральное зачарование для танков: заметно повышает процент HP и регена ценой скорости атаки",
+    "counters_tags": [
+      "взрывной_берст"
+    ],
+    "needs_review": true
+  },
+  "enhancement_keen_eyed": {
+    "id": "enhancement_keen_eyed",
+    "opendota_id": 1595,
+    "name_en": "Keen-eyed",
+    "name_ru": "Зачарование: Keen-eyed (Зоркость)",
+    "tier": "enhancement",
+    "aliases": [
+      "чарка keen eyed",
+      "keen eyed"
+    ],
+    "best_for_roles": [
+      "hard_support",
+      "soft_support",
+      "mid"
+    ],
+    "purpose": "Нейтральное зачарование для саппортов и магов: даёт дальность каста и реген маны",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "enhancement_manic": {
+    "id": "enhancement_manic",
+    "opendota_id": 1867,
+    "name_en": "Manic",
+    "name_ru": "Зачарование: Manic",
+    "tier": "enhancement",
+    "aliases": [
+      "чарка manic",
+      "manic"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid"
+    ],
+    "purpose": "Нейтральное зачарование: ускоряет атаки и анимацию скиллов, чуть снижая обзор — хорошо для агрессивных коров",
+    "counters_tags": [],
+    "needs_review": true
+  },
+  "enhancement_mystical": {
+    "id": "enhancement_mystical",
+    "opendota_id": 1583,
+    "name_en": "Mystical",
+    "name_ru": "Зачарование: Mystical (Мистичность)",
+    "tier": "enhancement",
+    "aliases": [
+      "чарка mystical",
+      "mystical"
+    ],
+    "best_for_roles": [
+      "mid",
+      "hard_support",
+      "soft_support",
+      "offlane"
+    ],
+    "purpose": "Нейтральное зачарование: даёт реген маны, сопротивление магии и снижает расход маны",
+    "counters_tags": [
+      "маг_прокаст",
+      "манадрейн"
+    ],
+    "needs_review": false
+  },
+  "enhancement_nimble": {
+    "id": "enhancement_nimble",
+    "opendota_id": 1874,
+    "name_en": "Nimble",
+    "name_ru": "Зачарование: Nimble",
+    "tier": "enhancement",
+    "aliases": [
+      "чарка nimble",
+      "nimble"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid"
+    ],
+    "purpose": "Нейтральное зачарование: даёт процентную скорость бега и урон с руки ценой регена HP",
+    "counters_tags": [],
+    "needs_review": true
+  },
+  "enhancement_quickened": {
+    "id": "enhancement_quickened",
+    "opendota_id": 1577,
+    "name_en": "Quickened",
+    "name_ru": "Зачарование: Quickened (Проворство)",
+    "tier": "enhancement",
+    "aliases": [
+      "чарка quickened",
+      "quickened"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid",
+      "soft_support"
+    ],
+    "purpose": "Нейтральное зачарование: даёт скорость бега, ману и уклонение от физических атак",
+    "counters_tags": [
+      "физ_урон"
+    ],
+    "needs_review": false
+  },
+  "enhancement_restorative": {
+    "id": "enhancement_restorative",
+    "opendota_id": 1649,
+    "name_en": "Restorative",
+    "name_ru": "Зачарование: Restorative",
+    "tier": "enhancement",
+    "aliases": [
+      "чарка restorative",
+      "restorative"
+    ],
+    "best_for_roles": [
+      "hard_support",
+      "soft_support",
+      "offlane"
+    ],
+    "purpose": "Нейтральное зачарование для хилеров и саппортов: усиливает лечение, даёт ману и реген HP",
+    "counters_tags": [],
+    "needs_review": true
+  },
+  "enhancement_thick": {
+    "id": "enhancement_thick",
+    "opendota_id": 1650,
+    "name_en": "Thick",
+    "name_ru": "Зачарование: Thick",
+    "tier": "enhancement",
+    "aliases": [
+      "чарка thick",
+      "thick"
+    ],
+    "best_for_roles": [
+      "offlane",
+      "hard_support"
+    ],
+    "purpose": "Нейтральное зачарование на выживаемость: добавляет здоровье, броню и реген маны",
+    "counters_tags": [
+      "физ_урон"
+    ],
+    "needs_review": true
+  },
+  "enhancement_timeless": {
+    "id": "enhancement_timeless",
+    "opendota_id": 1592,
+    "name_en": "Timeless",
+    "name_ru": "Зачарование: Timeless (Вне времени)",
+    "tier": "enhancement",
+    "aliases": [
+      "чарка timeless",
+      "timeless"
+    ],
+    "best_for_roles": [
+      "mid",
+      "soft_support",
+      "hard_support",
+      "offlane"
+    ],
+    "purpose": "Нейтральное зачарование для магов и дизейблеров: продлевает длительность твоих станов/дебаффов и усиливает маг-урон",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "enhancement_titanic": {
+    "id": "enhancement_titanic",
+    "opendota_id": 1597,
+    "name_en": "Titanic",
+    "name_ru": "Зачарование: Titanic (Титаничность)",
+    "tier": "enhancement",
+    "aliases": [
+      "чарка titanic",
+      "titanic"
+    ],
+    "best_for_roles": [
+      "offlane",
+      "carry"
+    ],
+    "purpose": "Нейтральное зачарование: даёт большой процент базового урона и сопротивление эффектам (станы короче!)",
+    "counters_tags": [
+      "точечный_контроль",
+      "массовый_контроль"
+    ],
+    "needs_review": false
+  },
+  "enhancement_tough": {
+    "id": "enhancement_tough",
+    "opendota_id": 1586,
+    "name_en": "Tough",
+    "name_ru": "Зачарование: Tough (Стойкость)",
+    "tier": "enhancement",
+    "aliases": [
+      "чарка tough",
+      "tough"
+    ],
+    "best_for_roles": [
+      "offlane",
+      "carry"
+    ],
+    "purpose": "Нейтральное зачарование: даёт урон, броню и защиту от отталкивания",
+    "counters_tags": [
+      "физ_урон"
+    ],
+    "needs_review": false
+  },
+  "enhancement_vampiric": {
+    "id": "enhancement_vampiric",
+    "opendota_id": 1594,
+    "name_en": "Vampiric",
+    "name_ru": "Зачарование: Vampiric (Вампиризм)",
+    "tier": "enhancement",
+    "aliases": [
+      "чарка vampiric",
+      "vampiric"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid",
+      "offlane"
+    ],
+    "purpose": "Нейтральное зачарование: даёт физический и магический вампиризм + ночной обзор",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "enhancement_vast": {
+    "id": "enhancement_vast",
+    "opendota_id": 1576,
+    "name_en": "Vast",
+    "name_ru": "Зачарование: Vast (Размах)",
+    "tier": "enhancement",
+    "aliases": [
+      "чарка vast",
+      "vast"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid"
+    ],
+    "purpose": "Нейтральное зачарование: увеличивает дальность атаки (и ближникам, и дальникам!) и урон ценой небольшой брони",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "enhancement_vital": {
+    "id": "enhancement_vital",
+    "opendota_id": 1865,
+    "name_en": "Vital",
+    "name_ru": "Зачарование: Vital",
+    "tier": "enhancement",
+    "aliases": [
+      "чарка vital",
+      "vital"
+    ],
+    "best_for_roles": [
+      "hard_support",
+      "soft_support",
+      "offlane"
+    ],
+    "purpose": "Нейтральное зачарование: стабильный реген здоровья и маны для комфортной игры по карте",
+    "counters_tags": [],
+    "needs_review": true
+  },
+  "enhancement_wise": {
+    "id": "enhancement_wise",
+    "opendota_id": 1591,
+    "name_en": "Wise",
+    "name_ru": "Зачарование: Wise (Мудрость)",
+    "tier": "enhancement",
+    "aliases": [
+      "чарка wise",
+      "wise"
+    ],
+    "best_for_roles": [
+      "hard_support",
+      "soft_support",
+      "mid"
+    ],
+    "purpose": "Нейтральное зачарование: ускоряет получение опыта (XPM) и увеличивает максимальный запас маны",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "essence_ring": {
+    "id": "essence_ring",
+    "opendota_id": 359,
+    "name_en": "Essence Ring",
+    "name_ru": "Эссенс Ринг",
+    "tier": 2,
+    "aliases": [
+      "эссенс ринг",
+      "кольцо хп нейтральное",
+      "essence ring"
+    ],
+    "best_for_roles": [
+      "hard_support",
+      "soft_support",
+      "mid",
+      "offlane"
+    ],
+    "purpose": "По нажатию мгновенно добавляет запас здоровья на 14 секунд — спасает тонких героев от взрывного урона",
+    "counters_tags": [
+      "взрывной_берст"
+    ],
+    "needs_review": false
+  },
+  "fallen_sky": {
+    "id": "fallen_sky",
+    "opendota_id": 371,
+    "name_en": "Fallen Sky",
+    "name_ru": "Фоллен Скай (Метеор-блинк)",
+    "tier": 5,
+    "aliases": [
+      "фоллен скай",
+      "падающее небо",
+      "fallen sky"
+    ],
+    "best_for_roles": [
+      "offlane",
+      "soft_support",
+      "mid"
+    ],
+    "purpose": "Превращает героя в падающий метеорит: прыжок с AoE-станом и сильным уроном по врагам и вышкам",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "flayers_bota": {
+    "id": "flayers_bota",
+    "opendota_id": 1721,
+    "name_en": "Flayer's Bota",
+    "name_ru": "Флейерс Бота",
+    "tier": 4,
+    "aliases": [
+      "флейерс бота",
+      "flayers bota"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid"
+    ],
+    "purpose": "По нажатию даёт базовый урон и скорость атаки на 9 секунд для быстрого убийства цели в драке",
+    "counters_tags": [],
+    "needs_review": true
+  },
+  "force_boots": {
+    "id": "force_boots",
+    "opendota_id": 291,
+    "name_en": "Force Boots",
+    "name_ru": "Форс Бутс",
+    "tier": 5,
+    "aliases": [
+      "форс бутс",
+      "force boots"
+    ],
+    "best_for_roles": [
+      "hard_support",
+      "soft_support",
+      "carry",
+      "mid"
+    ],
+    "purpose": "Высокая скорость бега + улучшенный Force Staff, который снимает с тебя дебаффы (диспел) и толкает далеко вперёд",
+    "counters_tags": [
+      "сайленс_и_рут",
+      "точечный_контроль"
+    ],
+    "needs_review": false
+  },
+  "gale_guard": {
+    "id": "gale_guard",
+    "opendota_id": 1602,
+    "name_en": "Gale Guard",
+    "name_ru": "Гейл Гард",
+    "tier": 3,
+    "aliases": [
+      "гейл гард",
+      "gale guard"
+    ],
+    "best_for_roles": [
+      "hard_support",
+      "soft_support",
+      "offlane"
+    ],
+    "purpose": "По нажатию вешает мощный щит от любого урона — отлично спасает от взрывного прокаста",
+    "counters_tags": [
+      "взрывной_берст",
+      "маг_прокаст",
+      "физ_урон"
+    ],
+    "needs_review": false
+  },
+  "giant_maul": {
+    "id": "giant_maul",
+    "opendota_id": 1643,
+    "name_en": "Giant's Maul",
+    "name_ru": "Молот великана (Giant's Maul)",
+    "tier": 4,
+    "aliases": [
+      "молот великана",
+      "джайнтс мол",
+      "giants maul"
+    ],
+    "best_for_roles": [
+      "carry",
+      "offlane"
+    ],
+    "purpose": "Усиливает следующую атаку гарантированным критом и сильным замедлением бега и атаки врага",
+    "counters_tags": [
+      "физ_урон"
+    ],
+    "needs_review": true
+  },
+  "giants_ring": {
+    "id": "giants_ring",
+    "opendota_id": 678,
+    "name_en": "Giant's Ring",
+    "name_ru": "Кольцо великана (Giant's Ring)",
+    "tier": 5,
+    "aliases": [
+      "кольцо великана",
+      "джайнтс ринг",
+      "giants ring"
+    ],
+    "best_for_roles": [
+      "offlane",
+      "carry"
+    ],
+    "purpose": "Позволяет ходить сквозь деревья и скалы и наносит врагам вокруг урон, равный твоей силе каждую секунду",
+    "counters_tags": [
+      "иллюзии"
+    ],
+    "needs_review": false
+  },
+  "gossamer_cape": {
+    "id": "gossamer_cape",
+    "opendota_id": 2193,
+    "name_en": "Gossamer Cape",
+    "name_ru": "Госсамер Кейп",
+    "tier": 2,
+    "aliases": [
+      "госсамер",
+      "госсамер кейп",
+      "gossamer cape"
+    ],
+    "best_for_roles": [
+      "hard_support",
+      "soft_support",
+      "mid"
+    ],
+    "purpose": "Периодически автоматически уклоняется от атаки вражеского героя — спасает саппорта от первого крита PA/TA",
+    "counters_tags": [
+      "физ_урон",
+      "взрывной_берст"
+    ],
+    "needs_review": false
+  },
+  "grove_bow": {
+    "id": "grove_bow",
+    "opendota_id": 288,
+    "name_en": "Grove Bow",
+    "name_ru": "Гроув Боу (Лук рощи)",
+    "tier": 2,
+    "aliases": [
+      "гроув боу",
+      "лук нейтральный",
+      "grove bow"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid",
+      "soft_support"
+    ],
+    "purpose": "Атаки снижают сопротивление магии цели на 20% — отлично дальним корам с маг-уроном (Muerta, Viper, OD, Lina)",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "gunpowder_gauntlets": {
+    "id": "gunpowder_gauntlets",
+    "opendota_id": 1603,
+    "name_en": "Gunpowder Gauntlet",
+    "name_ru": "Пороховая перчатка",
+    "tier": 3,
+    "aliases": [
+      "пороховая перчатка",
+      "ганпаудер",
+      "gunpowder gauntlet"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid",
+      "offlane"
+    ],
+    "purpose": "Периодически усиливает удар взрывным маг-уроном со сплешем по врагам рядом — ускоряет фарм и драку",
+    "counters_tags": [
+      "иллюзии"
+    ],
+    "needs_review": false
+  },
+  "harmonizer": {
+    "id": "harmonizer",
+    "opendota_id": 1863,
+    "name_en": "Harmonizer",
+    "name_ru": "Гармонизатор (Harmonizer)",
+    "tier": "unknown",
+    "aliases": [
+      "гармонизатор",
+      "harmonizer"
+    ],
+    "best_for_roles": [
+      "mid",
+      "soft_support",
+      "hard_support"
+    ],
+    "purpose": "Снижает манакост скиллов и даёт маг-вампиризм за каждую готовую (не в кулдауне) способность",
+    "counters_tags": [],
+    "needs_review": true
+  },
+  "havoc_hammer": {
+    "id": "havoc_hammer",
+    "opendota_id": 364,
+    "name_en": "Havoc Hammer",
+    "name_ru": "Хэвок Хаммер",
+    "tier": 4,
+    "aliases": [
+      "хэвок хаммер",
+      "хавок",
+      "havoc hammer"
+    ],
+    "best_for_roles": [
+      "offlane",
+      "carry"
+    ],
+    "purpose": "Даёт силу и урон, а по нажатию притягивает и замедляет врагов вокруг тебя",
+    "counters_tags": [
+      "эскейп"
+    ],
+    "needs_review": false
+  },
+  "helm_of_the_hivemind": {
+    "id": "helm_of_the_hivemind",
+    "opendota_id": 1911,
+    "name_en": "Helm of the Hivemind",
+    "name_ru": "Шлем Роя (Helm of the Hivemind)",
+    "tier": 5,
+    "aliases": [
+      "шлем роя",
+      "хайвмайнд",
+      "helm of the hivemind"
+    ],
+    "best_for_roles": [
+      "hard_support",
+      "soft_support",
+      "mid"
+    ],
+    "purpose": "Даёт бонусную дальность каста и особый лейтовый эффект слияния сознания (уточни детали в патче)",
+    "counters_tags": [],
+    "needs_review": true
+  },
+  "helm_of_the_undying": {
+    "id": "helm_of_the_undying",
+    "opendota_id": 327,
+    "name_en": "Helm of the Undying",
+    "name_ru": "Шлем бессмертия",
+    "tier": 5,
+    "aliases": [
+      "шлем бессмертия",
+      "шлем андаинга",
+      "helm of the undying"
+    ],
+    "best_for_roles": [
+      "offlane",
+      "hard_support",
+      "soft_support",
+      "carry"
+    ],
+    "purpose": "После смертельного удара позволяет прожить ещё 6 секунд и успеть нажать все ульты и кнопки!",
+    "counters_tags": [
+      "взрывной_берст"
+    ],
+    "needs_review": false
+  },
+  "idol_of_screeauk": {
+    "id": "idol_of_screeauk",
+    "opendota_id": 1720,
+    "name_en": "Idol of Scree'auk",
+    "name_ru": "Идол Скри'ок",
+    "tier": 4,
+    "aliases": [
+      "идол скриок",
+      "idol of screeauk"
+    ],
+    "best_for_roles": [
+      "carry",
+      "offlane",
+      "soft_support"
+    ],
+    "purpose": "По нажатию даёт 60% сопротивления замедлениям, прохождение сквозь юнитов и 40% уклонения",
+    "counters_tags": [
+      "физ_урон"
+    ],
+    "needs_review": true
+  },
+  "jidi_pollen_bag": {
+    "id": "jidi_pollen_bag",
+    "opendota_id": 1640,
+    "name_en": "Jidi Pollen Bag",
+    "name_ru": "Мешочек пыльцы (Jidi Pollen Bag)",
+    "tier": 3,
+    "aliases": [
+      "мешочек пыльцы",
+      "джиди поллен",
+      "jidi pollen bag"
+    ],
+    "best_for_roles": [
+      "offlane",
+      "soft_support",
+      "hard_support"
+    ],
+    "purpose": "Распыляет пыльцу вокруг в огромном радиусе, нанося урон и сильно режа врагам лечение (антихил)",
+    "counters_tags": [
+      "хил_и_реген"
+    ],
+    "needs_review": true
+  },
+  "kobold_cup": {
+    "id": "kobold_cup",
+    "opendota_id": 1637,
+    "name_en": "Kobold Cup",
+    "name_ru": "Кубок Кобольда (Kobold Cup)",
+    "tier": 1,
+    "aliases": [
+      "кубок кобольда",
+      "кобольд кап",
+      "kobold cup"
+    ],
+    "best_for_roles": [
+      "hard_support",
+      "soft_support",
+      "offlane"
+    ],
+    "purpose": "По нажатию ускоряет бег всех союзников вокруг — удобно для ранних драк, погони и отхода",
+    "counters_tags": [],
+    "needs_review": true
+  },
+  "magnifying_monocle": {
+    "id": "magnifying_monocle",
+    "opendota_id": 1607,
+    "name_en": "Magnifying Monocle",
+    "name_ru": "Монокль (Magnifying Monocle)",
+    "tier": 4,
+    "aliases": [
+      "монокль",
+      "magnifying monocle"
+    ],
+    "best_for_roles": [
+      "mid",
+      "hard_support",
+      "soft_support",
+      "carry"
+    ],
+    "purpose": "Увеличивает дальность атаки и дальность каста скиллов (отключается ненадолго при получении урона)",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "mana_draught": {
+    "id": "mana_draught",
+    "opendota_id": 1599,
+    "name_en": "Mana Draught",
+    "name_ru": "Фляга маны (Mana Draught)",
+    "tier": 1,
+    "aliases": [
+      "фляга маны",
+      "мана драфт",
+      "mana draught"
+    ],
+    "best_for_roles": [
+      "hard_support",
+      "soft_support",
+      "mid"
+    ],
+    "purpose": "Заливает ману себе или союзнику (быстрее перезаряжается, пока стоишь в воде/реке)",
+    "counters_tags": [
+      "манадрейн"
+    ],
+    "needs_review": false
+  },
+  "martyrs_plate": {
+    "id": "martyrs_plate",
+    "opendota_id": 2192,
+    "name_en": "Martyr's Plate",
+    "name_ru": "Латы мученика (Martyr's Plate)",
+    "tier": 4,
+    "aliases": [
+      "латы мученика",
+      "мартирс плейт",
+      "martyrs plate"
+    ],
+    "best_for_roles": [
+      "offlane"
+    ],
+    "purpose": "По нажатию перенаправляет часть магического урона по союзникам на тебя (отлично танкам с Pipe/Shroud)",
+    "counters_tags": [
+      "маг_прокаст",
+      "глобалка"
+    ],
+    "needs_review": false
+  },
+  "metamorphic_mandible": {
+    "id": "metamorphic_mandible",
+    "opendota_id": 1719,
+    "name_en": "Metamorphic Mandible",
+    "name_ru": "Метаморфик Мандибл",
+    "tier": 4,
+    "aliases": [
+      "мандибл",
+      "метаморфик мандибл",
+      "metamorphic mandible"
+    ],
+    "best_for_roles": [
+      "soft_support",
+      "hard_support",
+      "offlane"
+    ],
+    "purpose": "По нажатию превращает тебя в насекомое на 5 секунд с бонусным маг-резистом и скоростью бега",
+    "counters_tags": [
+      "маг_прокаст"
+    ],
+    "needs_review": true
+  },
+  "mind_breaker": {
+    "id": "mind_breaker",
+    "opendota_id": 309,
+    "name_en": "Mind Breaker",
+    "name_ru": "Майнд Брейкер",
+    "tier": 4,
+    "aliases": [
+      "майнд брейкер",
+      "майндбрейкер",
+      "mind breaker"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid"
+    ],
+    "purpose": "Первая атака по врагу вешает мгновенный сайленс на 2 секунды — отлично ловит спиритов, Пака и АМа",
+    "counters_tags": [
+      "эскейп"
+    ],
+    "needs_review": false
+  },
+  "minotaur_horn": {
+    "id": "minotaur_horn",
+    "opendota_id": 377,
+    "name_en": "Minotaur Horn",
+    "name_ru": "Рог минотавра (Мини-БКБ)",
+    "tier": 5,
+    "aliases": [
+      "рог минотавра",
+      "мини бкб",
+      "minotaur horn"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid",
+      "offlane",
+      "hard_support"
+    ],
+    "purpose": "Бесплатное мини-БКБ в нейтральном слоте: снимает дебаффы и защищает от магии и контроля на пару секунд",
+    "counters_tags": [
+      "маг_прокаст",
+      "сайленс_и_рут",
+      "массовый_контроль",
+      "точечный_контроль"
+    ],
+    "needs_review": false
+  },
+  "mirror_shield": {
+    "id": "mirror_shield",
+    "opendota_id": 301,
+    "name_en": "Mirror Shield",
+    "name_ru": "Миррор Шилд (Зеркало)",
+    "tier": 5,
+    "aliases": [
+      "миррор шилд",
+      "зеркальный щит",
+      "mirror shield"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid",
+      "offlane"
+    ],
+    "purpose": "Супер-Линка + Лотус: пассивно блокирует И отражает направленные вражеские ульты и станы обратно во врага",
+    "counters_tags": [
+      "точечный_контроль",
+      "бкб_контроль"
+    ],
+    "needs_review": false
+  },
+  "misericorde": {
+    "id": "misericorde",
+    "opendota_id": 828,
+    "name_en": "Brigand's Blade",
+    "name_ru": "Бригандс Блейд",
+    "tier": 2,
+    "aliases": [
+      "бригандс блейд",
+      "мизерикорд",
+      "brigands blade"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid"
+    ],
+    "purpose": "Твои удары наносят тем больше доп. урона, чем меньше HP осталось у цели — помогает добивать врагов",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "nemesis_curse": {
+    "id": "nemesis_curse",
+    "opendota_id": 1159,
+    "name_en": "Nemesis Curse",
+    "name_ru": "Немезис Кёрс",
+    "tier": 3,
+    "aliases": [
+      "немезис",
+      "немезис керс",
+      "nemesis curse"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid"
+    ],
+    "purpose": "Увеличивает весь урон по цели, которую ты бьёшь (но чуть увеличивает входящий урон по тебе — бери дальникам)",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "ninja_gear": {
+    "id": "ninja_gear",
+    "opendota_id": 362,
+    "name_en": "Ninja Gear",
+    "name_ru": "Ниндзя Гир",
+    "tier": 4,
+    "aliases": [
+      "ниндзя гир",
+      "ниндзя",
+      "ninja gear"
+    ],
+    "best_for_roles": [
+      "carry",
+      "soft_support",
+      "offlane"
+    ],
+    "purpose": "Бесплатный личный Smoke of Deceit каждые 45 секунд — позволяет скрытно заходить в тыл врага",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "nothl_sigil": {
+    "id": "nothl_sigil",
+    "opendota_id": 1883,
+    "name_en": "Nothl Sigil",
+    "name_ru": "Печать Нотла (Nothl Sigil)",
+    "tier": "unknown",
+    "aliases": [
+      "печать нотла",
+      "нотл сигил",
+      "nothl sigil"
+    ],
+    "best_for_roles": [
+      "mid",
+      "offlane"
+    ],
+    "purpose": "Снижает расход маны на заклинания на 30%, но добавляет трату части здоровья при касте",
+    "counters_tags": [
+      "манадрейн"
+    ],
+    "needs_review": true
+  },
+  "occult_bracelet": {
+    "id": "occult_bracelet",
+    "opendota_id": 947,
+    "name_en": "Occult Bracelet",
+    "name_ru": "Оккультный браслет",
+    "tier": 1,
+    "aliases": [
+      "оккультный браслет",
+      "браслет маны",
+      "occult bracelet"
+    ],
+    "best_for_roles": [
+      "offlane",
+      "mid",
+      "carry"
+    ],
+    "purpose": "Когда тебя бьют крипы или враги, накапливает реген маны — отличный артефакт 1-го тира для фарма",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "ogre_seal_totem": {
+    "id": "ogre_seal_totem",
+    "opendota_id": 949,
+    "name_en": "Ogre Seal Totem",
+    "name_ru": "Тотем тюленя (Ogre Seal Totem)",
+    "tier": 3,
+    "aliases": [
+      "тотем тюленя",
+      "огр сил тотем",
+      "тюлень",
+      "ogre seal totem"
+    ],
+    "best_for_roles": [
+      "offlane",
+      "soft_support",
+      "hard_support"
+    ],
+    "purpose": "Делает 2 прыжка вперёд с уроном и замедлением — отличный бесплатный эскейп и мобильность сквозь деревья",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "outworld_staff": {
+    "id": "outworld_staff",
+    "opendota_id": 1641,
+    "name_en": "Outworld Staff",
+    "name_ru": "Посох Аутворлда (Outworld Staff)",
+    "tier": 4,
+    "aliases": [
+      "посох аутворлда",
+      "аутворлд стафф",
+      "outworld staff"
+    ],
+    "best_for_roles": [
+      "hard_support",
+      "soft_support",
+      "mid"
+    ],
+    "purpose": "Мгновенно прячет тебя в короткую неуязвимость (0.7 сек) — позволяет увернуться от летящего стана или ульта",
+    "counters_tags": [
+      "взрывной_берст",
+      "точечный_контроль"
+    ],
+    "needs_review": true
+  },
+  "paladin_sword": {
+    "id": "paladin_sword",
+    "opendota_id": 376,
+    "name_en": "Paladin Sword",
+    "name_ru": "Паладин Сворд",
+    "tier": 3,
+    "aliases": [
+      "паладин",
+      "паладин сворд",
+      "paladin sword"
+    ],
+    "best_for_roles": [
+      "carry",
+      "offlane",
+      "mid"
+    ],
+    "purpose": "Даёт урон, физический и магический вампиризм — отличный выбор для коров с сильным уроном",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "partisans_brand": {
+    "id": "partisans_brand",
+    "opendota_id": 1873,
+    "name_en": "Partisan's Brand",
+    "name_ru": "Клеймо партизана",
+    "tier": "unknown",
+    "aliases": [
+      "клеймо партизана",
+      "partisans brand"
+    ],
+    "best_for_roles": [
+      "mid",
+      "soft_support",
+      "hard_support"
+    ],
+    "purpose": "Увеличивает урон от твоих заклинаний по вражеским героям и подконтрольным существам",
+    "counters_tags": [],
+    "needs_review": true
+  },
+  "pirate_hat": {
+    "id": "pirate_hat",
+    "opendota_id": 372,
+    "name_en": "Pirate Hat",
+    "name_ru": "Пиратская шляпа (Pirate Hat)",
+    "tier": 5,
+    "aliases": [
+      "пиратская шляпа",
+      "пират хэт",
+      "pirate hat"
+    ],
+    "best_for_roles": [
+      "hard_support",
+      "soft_support",
+      "carry"
+    ],
+    "purpose": "Ворует золото у погибающих рядом вражеских героев — отлично ускоряет лейт-слоты в затяжной игре",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "polliwog_charm": {
+    "id": "polliwog_charm",
+    "opendota_id": 1606,
+    "name_en": "Pollywog Charm",
+    "name_ru": "Талисман головастика",
+    "tier": 1,
+    "aliases": [
+      "головастик",
+      "полливог",
+      "pollywog charm",
+      "polliwog charm"
+    ],
+    "best_for_roles": [
+      "hard_support",
+      "soft_support",
+      "offlane"
+    ],
+    "purpose": "Вешает сильный реген здоровья на себя или союзника (доп. скорость бега в воде)",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "prophets_pendulum": {
+    "id": "prophets_pendulum",
+    "opendota_id": 1860,
+    "name_en": "Prophet's Pendulum",
+    "name_ru": "Маятник пророка",
+    "tier": "unknown",
+    "aliases": [
+      "маятник пророка",
+      "prophets pendulum"
+    ],
+    "best_for_roles": [
+      "offlane",
+      "hard_support",
+      "soft_support"
+    ],
+    "purpose": "Растягивает 30% полученного урона на 8 секунд — не даёт врагу мгновенно стереть тебя за прокаст",
+    "counters_tags": [
+      "взрывной_берст"
+    ],
+    "needs_review": true
+  },
+  "pupils_gift": {
+    "id": "pupils_gift",
+    "opendota_id": 306,
+    "name_en": "Pupil's Gift",
+    "name_ru": "Подарок ученика (Pupil's Gift)",
+    "tier": 2,
+    "aliases": [
+      "подарок ученика",
+      "пьюпилс гифт",
+      "pupils gift"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid",
+      "offlane"
+    ],
+    "purpose": "Даёт солидную прибавку к двум неосновным характеристикам (HP, броне или мане) — универсальный выбор",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "pyrrhic_cloak": {
+    "id": "pyrrhic_cloak",
+    "opendota_id": 1608,
+    "name_en": "Pyrrhic Cloak",
+    "name_ru": "Пирров плащ (Pyrrhic Cloak)",
+    "tier": 4,
+    "aliases": [
+      "пирров плащ",
+      "пиррик клок",
+      "pyrrhic cloak"
+    ],
+    "best_for_roles": [
+      "offlane",
+      "carry"
+    ],
+    "purpose": "По нажатию на врага перенаправляет в него 75% всего урона, который ты получаешь 6 секунд (мини-Blade Mail в цель!)",
+    "counters_tags": [
+      "взрывной_берст",
+      "физ_урон"
+    ],
+    "needs_review": false
+  },
+  "rattlecage": {
+    "id": "rattlecage",
+    "opendota_id": 1168,
+    "name_en": "Rattlecage",
+    "name_ru": "Рэттлкейдж",
+    "tier": 4,
+    "aliases": [
+      "рэттлкейдж",
+      "клетка",
+      "rattlecage"
+    ],
+    "best_for_roles": [
+      "offlane"
+    ],
+    "purpose": "После получения урона автоматически выпускает снаряды с уроном и замедлением по ближайшим врагам",
+    "counters_tags": [
+      "физ_урон"
+    ],
+    "needs_review": false
+  },
+  "red_ledger": {
+    "id": "red_ledger",
+    "opendota_id": 1880,
+    "name_en": "Red Ledger",
+    "name_ru": "Красная книга наград (Red Ledger)",
+    "tier": "unknown",
+    "aliases": [
+      "ред леджер",
+      "red ledger"
+    ],
+    "best_for_roles": [
+      "soft_support",
+      "hard_support",
+      "mid"
+    ],
+    "purpose": "Назначает награды за убийство вражеских героев и даёт дополнительное золото за их устранение",
+    "counters_tags": [],
+    "needs_review": true
+  },
+  "riftshadow_prism": {
+    "id": "riftshadow_prism",
+    "opendota_id": 1718,
+    "name_en": "Riftshadow Prism",
+    "name_ru": "Призма Рифтшадоу",
+    "tier": 4,
+    "aliases": [
+      "призма",
+      "рифтшадоу призма",
+      "riftshadow prism"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid",
+      "offlane"
+    ],
+    "purpose": "За 4% текущего HP создаёт сильную иллюзию с полным здоровьем для пуша, разведки и драки",
+    "counters_tags": [],
+    "needs_review": true
+  },
+  "rippers_lash": {
+    "id": "rippers_lash",
+    "opendota_id": 1600,
+    "name_en": "Ripper's Lash",
+    "name_ru": "Хлыст потрошителя (Ripper's Lash)",
+    "tier": 1,
+    "aliases": [
+      "хлыст",
+      "рипперс лэш",
+      "rippers lash"
+    ],
+    "best_for_roles": [
+      "carry",
+      "offlane",
+      "soft_support"
+    ],
+    "purpose": "Вешает шипы на врагов в зоне — все атаки по ним наносят дополнительный физ-урон (хорош и для фарма крипов)",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "safety_bubble": {
+    "id": "safety_bubble",
+    "opendota_id": 1157,
+    "name_en": "Safety Bubble",
+    "name_ru": "Пузырь защиты (Safety Bubble)",
+    "tier": 1,
+    "aliases": [
+      "пузырь",
+      "сейфти бабл",
+      "safety bubble"
+    ],
+    "best_for_roles": [
+      "hard_support",
+      "soft_support",
+      "mid",
+      "carry"
+    ],
+    "purpose": "Даёт постоянно восстанавливающийся щит на 125 HP — один из лучших защитных артефактов 1-го тира",
+    "counters_tags": [
+      "взрывной_берст"
+    ],
+    "needs_review": false
+  },
+  "searing_signet": {
+    "id": "searing_signet",
+    "opendota_id": 1604,
+    "name_en": "Searing Signet",
+    "name_ru": "Пылающий перстень (Searing Signet)",
+    "tier": 2,
+    "aliases": [
+      "пылающий перстень",
+      "сиринг сигнет",
+      "searing signet"
+    ],
+    "best_for_roles": [
+      "mid",
+      "soft_support",
+      "hard_support"
+    ],
+    "purpose": "Твои магические заклинания дополнительно поджигают врагов — отличный урон для магов и саппортов",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "seer_stone": {
+    "id": "seer_stone",
+    "opendota_id": 294,
+    "name_en": "Seer Stone",
+    "name_ru": "Сир Стоун (Камень обзора)",
+    "tier": 5,
+    "aliases": [
+      "сир стоун",
+      "камень обзора",
+      "seer stone"
+    ],
+    "best_for_roles": [
+      "hard_support",
+      "soft_support",
+      "mid"
+    ],
+    "purpose": "Огромная дальность каста, обзор и активка, раскрывающая любую точку карты с True Sight против инвиза",
+    "counters_tags": [
+      "инвиз"
+    ],
+    "needs_review": false
+  },
+  "serrated_shiv": {
+    "id": "serrated_shiv",
+    "opendota_id": 1605,
+    "name_en": "Serrated Shiv",
+    "name_ru": "Зазубренная заточка (Serrated Shiv)",
+    "tier": 3,
+    "aliases": [
+      "заточка",
+      "серрейтед шив",
+      "serrated shiv"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid"
+    ],
+    "purpose": "Шанс 30% на удар с True Strike (не промахивается!) и процентным уроном от текущего HP — отлично против толстяков и уклонения",
+    "counters_tags": [
+      "уклон_миссы",
+      "много_хп_броня"
+    ],
+    "needs_review": false
+  },
+  "sisters_shroud": {
+    "id": "sisters_shroud",
+    "opendota_id": 1639,
+    "name_en": "Sister's Shroud",
+    "name_ru": "Покров сестры (Sister's Shroud)",
+    "tier": 1,
+    "aliases": [
+      "покров сестры",
+      "систерс шрауд",
+      "sisters shroud"
+    ],
+    "best_for_roles": [
+      "hard_support",
+      "soft_support",
+      "carry"
+    ],
+    "purpose": "При падении ниже 50% HP резко даёт огромное уклонение от физических атак — спасает от ранних нырков",
+    "counters_tags": [
+      "физ_урон"
+    ],
+    "needs_review": true
+  },
+  "spark_of_courage": {
+    "id": "spark_of_courage",
+    "opendota_id": 1124,
+    "name_en": "Spark of Courage",
+    "name_ru": "Искра отваги (Spark of Courage)",
+    "tier": 1,
+    "aliases": [
+      "искра отваги",
+      "спарк оф карейдж",
+      "spark of courage"
+    ],
+    "best_for_roles": [
+      "carry",
+      "offlane",
+      "mid"
+    ],
+    "purpose": "Даёт +10 урона при HP выше 50% и +5 брони при HP ниже 50% — отличный ранний выбор на любого кора",
+    "counters_tags": [
+      "физ_урон"
+    ],
+    "needs_review": false
+  },
+  "spellslinger": {
+    "id": "spellslinger",
+    "opendota_id": 1859,
+    "name_en": "Spellslinger",
+    "name_ru": "Спеллслингер",
+    "tier": "unknown",
+    "aliases": [
+      "спеллслингер",
+      "spellslinger"
+    ],
+    "best_for_roles": [
+      "mid",
+      "hard_support",
+      "soft_support"
+    ],
+    "purpose": "Постепенно возвращает 20% потраченной на заклинания маны — полезно активным кастерам",
+    "counters_tags": [],
+    "needs_review": true
+  },
+  "stonefeather_satchel": {
+    "id": "stonefeather_satchel",
+    "opendota_id": 1861,
+    "name_en": "Stonefeather Satchel",
+    "name_ru": "Сумка камней и перьев",
+    "tier": "unknown",
+    "aliases": [
+      "сумка камней",
+      "стоунфезер",
+      "stonefeather satchel"
+    ],
+    "best_for_roles": [
+      "offlane",
+      "hard_support",
+      "soft_support"
+    ],
+    "purpose": "Переключаемый артефакт: либо даёт скорость бега (перья), либо броню и стойкость к отталкиванию (камни)",
+    "counters_tags": [
+      "физ_урон"
+    ],
+    "needs_review": true
+  },
+  "stormcrafter": {
+    "id": "stormcrafter",
+    "opendota_id": 585,
+    "name_en": "Stormcrafter",
+    "name_ru": "Штормкрафтер",
+    "tier": 4,
+    "aliases": [
+      "штормкрафтер",
+      "stormcrafter"
+    ],
+    "best_for_roles": [
+      "mid",
+      "offlane",
+      "soft_support"
+    ],
+    "purpose": "Пассивно бьёт молнией и замедляет ближайших врагов каждые 3 секунды — ускоряет фарм и мешает кайтить",
+    "counters_tags": [
+      "иллюзии"
+    ],
+    "needs_review": false
+  },
+  "stygian_desolator": {
+    "id": "stygian_desolator",
+    "opendota_id": 292,
+    "name_en": "Stygian Desolator",
+    "name_ru": "Стигийский Дезолятор",
+    "tier": 5,
+    "aliases": [
+      "стигиан",
+      "большой дезоль",
+      "stygian desolator"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid"
+    ],
+    "purpose": "Срезает целых -13 брони врагам и вышкам с каждой тычки — мгновенно плавит толстых танков и базу",
+    "counters_tags": [
+      "много_хп_броня"
+    ],
+    "needs_review": false
+  },
+  "timeless_relic": {
+    "id": "timeless_relic",
+    "opendota_id": 300,
+    "name_en": "Timeless Relic",
+    "name_ru": "Таймлесс Релик",
+    "tier": 4,
+    "aliases": [
+      "таймлесс релик",
+      "timeless relic"
+    ],
+    "best_for_roles": [
+      "mid",
+      "soft_support",
+      "hard_support",
+      "offlane"
+    ],
+    "purpose": "Усиливает урон скиллов и продлевает длительность всех твоих станов, рутов и сайленсов",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "trickster_cloak": {
+    "id": "trickster_cloak",
+    "opendota_id": 571,
+    "name_en": "Trickster Cloak",
+    "name_ru": "Трикстер Клок",
+    "tier": 4,
+    "aliases": [
+      "трикстер",
+      "трикстер клок",
+      "trickster cloak"
+    ],
+    "best_for_roles": [
+      "hard_support",
+      "soft_support",
+      "mid"
+    ],
+    "purpose": "Даёт бесплатную активную невидимость на 6 секунд — отличный сейв саппорту в поздней игре",
+    "counters_tags": [
+      "точечный_контроль"
+    ],
+    "needs_review": false
+  },
+  "trusty_shovel": {
+    "id": "trusty_shovel",
+    "opendota_id": 356,
+    "name_en": "Trusty Shovel",
+    "name_ru": "Лопата (Trusty Shovel)",
+    "tier": 1,
+    "aliases": [
+      "лопата",
+      "шавел",
+      "trusty shovel",
+      "shovel"
+    ],
+    "best_for_roles": [
+      "hard_support",
+      "soft_support"
+    ],
+    "purpose": "Выкапывает руны богатства (золото команде!), фласки, манго и руны воды каждые 60 секунд",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "unrelenting_eye": {
+    "id": "unrelenting_eye",
+    "opendota_id": 1598,
+    "name_en": "Unrelenting Eye",
+    "name_ru": "Неумолимый глаз (Unrelenting Eye)",
+    "tier": 5,
+    "aliases": [
+      "неумолимый глаз",
+      "анрелентинг ай",
+      "unrelenting eye"
+    ],
+    "best_for_roles": [
+      "carry",
+      "offlane"
+    ],
+    "purpose": "Даёт до 60% сопротивления замедлениям — не позволяет врагам кайтить ближнего кора",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "unstable_wand": {
+    "id": "unstable_wand",
+    "opendota_id": 838,
+    "name_en": "Pig Pole",
+    "name_ru": "Пиг Пол (Свинка)",
+    "tier": 1,
+    "aliases": [
+      "пиг пол",
+      "свинка нейтральная",
+      "pig pole"
+    ],
+    "best_for_roles": [
+      "hard_support",
+      "soft_support",
+      "offlane",
+      "mid"
+    ],
+    "purpose": "Превращает тебя в быструю свинку (+20% скорости бега на 3 сек) — удобно убегать из плохой позиции",
+    "counters_tags": [],
+    "needs_review": false
+  },
+  "unwavering_condition": {
+    "id": "unwavering_condition",
+    "opendota_id": 1161,
+    "name_en": "Unwavering Condition",
+    "name_ru": "Непоколебимость (Unwavering Condition)",
+    "tier": 5,
+    "aliases": [
+      "анвейверинг",
+      "unwavering condition"
+    ],
+    "best_for_roles": [
+      "hard_support",
+      "soft_support"
+    ],
+    "purpose": "Фиксирует твоё HP на 1800, но даёт огромнейшее сопротивление магии — бери тонкому саппорту против магов",
+    "counters_tags": [
+      "маг_прокаст",
+      "глобалка"
+    ],
+    "needs_review": false
+  },
+  "vile_phial": {
+    "id": "vile_phial",
+    "opendota_id": 1882,
+    "name_en": "Vile Phial",
+    "name_ru": "Склянка яда (Vile Phial)",
+    "tier": "unknown",
+    "aliases": [
+      "склянка яда",
+      "вайл фиал",
+      "vile phial"
+    ],
+    "best_for_roles": [
+      "carry",
+      "offlane"
+    ],
+    "purpose": "После 4 атак по одной цели отравляет врага ядом — хорошо для быстрых автоатакеров",
+    "counters_tags": [],
+    "needs_review": true
+  },
+  "vindicators_axe": {
+    "id": "vindicators_axe",
+    "opendota_id": 2096,
+    "name_en": "Vindicator's Axe",
+    "name_ru": "Топор мстителя (Vindicator's Axe)",
+    "tier": 3,
+    "aliases": [
+      "топор мстителя",
+      "виндикаторс акс",
+      "vindicators axe"
+    ],
+    "best_for_roles": [
+      "carry",
+      "offlane"
+    ],
+    "purpose": "Даёт +30 урона, если тебя засайленсили, и +20 брони, если тебя застанили — отличная страховка в драке",
+    "counters_tags": [
+      "сайленс_и_рут",
+      "точечный_контроль"
+    ],
+    "needs_review": false
+  },
+  "weighted_dice": {
+    "id": "weighted_dice",
+    "opendota_id": 1716,
+    "name_en": "Weighted Dice",
+    "name_ru": "Шулерские кости (Weighted Dice)",
+    "tier": 1,
+    "aliases": [
+      "шулерские кости",
+      "кости",
+      "weighted dice"
+    ],
+    "best_for_roles": [
+      "carry",
+      "mid"
+    ],
+    "purpose": "Повышает максимальный базовый урон с руки и выбирает лучший бросок урона — облегчает фарм и ластхит",
+    "counters_tags": [],
+    "needs_review": true
+  },
+  "whisper_of_the_dread": {
+    "id": "whisper_of_the_dread",
+    "opendota_id": 1158,
+    "name_en": "Whisper of the Dread",
+    "name_ru": "Шёпот ужаса (Whisper of the Dread)",
+    "tier": 2,
+    "aliases": [
+      "шепот ужаса",
+      "виспер",
+      "whisper of the dread"
+    ],
+    "best_for_roles": [
+      "mid",
+      "soft_support",
+      "hard_support"
+    ],
+    "purpose": "Заметно усиливает урон всех твоих заклинаний ценой небольшого снижения дневного обзора",
+    "counters_tags": [],
+    "needs_review": false
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "инвиз": {
+    "title": "Невидимость (инвиз)",
+    "items": [
+      "dust",
+      "ward_sentry",
+      "gem"
+    ],
+    "how_to_counter": "Носи Dust of Appearance перед дракой и ставь Sentry Ward на линии и в зоне драки. В мидгейме танк или саппорт с хорошим сейвом может взять Gem of True Sight.",
+    "avoid": "Не гоняйся за инвизным героем в одиночку без просвета и не экономь 50–80 золота на дасты/сентри."
+  },
+  "иллюзии": {
+    "title": "Иллюзии",
+    "items": [
+      "mjollnir",
+      "shivas_guard",
+      "crimson_guard",
+      "bfury",
+      "radiance",
+      "gungir",
+      "maelstrom"
+    ],
+    "how_to_counter": "Бери урон по области (Mjollnir, Shiva's Guard, Battle Fury, Radiance), чтобы быстро счищать клонов и находить настоящего героя. Против иллюзий с физ-уроном отлично работает Crimson Guard.",
+    "avoid": "Не трать важные точечные ультимейты и станы, пока не проверишь по урону, какой из врагов настоящий."
+  },
+  "хил_и_реген": {
+    "title": "Сильное лечение и регенерация",
+    "items": [
+      "spirit_vessel",
+      "shivas_guard",
+      "skadi"
+    ],
+    "how_to_counter": "Режь врагу лечение предметами: Spirit Vessel (на 3/4 позицию), Shiva's Guard (на мага/оффлейнера) или Eye of Skadi (на керри). Нажимай Vessel в самом начале драки.",
+    "avoid": "Не затягивай драку без антихила и не бей толстого регенящегося героя, пока живы его саппорты с хилом."
+  },
+  "сильные_пассивки": {
+    "title": "Опасные пассивные способности",
+    "items": [
+      "silver_edge"
+    ],
+    "how_to_counter": "Отключай вражескую пассивку через эффект Break (Silver Edge). Бей из инвиза в ключевого врага сразу после того, как команда его застанит.",
+    "avoid": "Не бей героя вроде Bristleback в спину и не дерись в лоб с Phantom Assassin или Huskar без отключения пассивок или контроля."
+  },
+  "маг_прокаст": {
+    "title": "Сильный магический урон",
+    "items": [
+      "black_king_bar",
+      "pipe",
+      "glimmer_cape",
+      "eternal_shroud",
+      "mage_slayer",
+      "infused_raindrop"
+    ],
+    "how_to_counter": "Корам нужен Black King Bar, оффлейнеру — Pipe of Insight или Eternal Shroud, саппорту — Glimmer Cape. На ранней линии очень выручает Infused Raindrops.",
+    "avoid": "Не жми BKB, когда у тебя осталось 15% здоровья — нажимай его заранее до получения прокаста."
+  },
+  "физ_урон": {
+    "title": "Высокий физический урон с руки",
+    "items": [
+      "ghost",
+      "crimson_guard",
+      "heavens_halberd",
+      "assault",
+      "shivas_guard",
+      "blade_mail",
+      "butterfly",
+      "solar_crest"
+    ],
+    "how_to_counter": "Саппортам спасает жизнь Ghost Scepter и Solar Crest, оффлейнеру — Crimson Guard, Heaven's Halberd (запрещает врагу бить с руки) и броня (Assault Cuirass, Shiva's Guard).",
+    "avoid": "Не стой на месте под вражеским керри без брони или сейва — кайти его и используй Ghost/Force Staff."
+  },
+  "точечный_контроль": {
+    "title": "Опасные направленные спеллы и контроль",
+    "items": [
+      "sphere",
+      "lotus_orb",
+      "black_king_bar",
+      "aeon_disk",
+      "glimmer_cape",
+      "force_staff"
+    ],
+    "how_to_counter": "Linken's Sphere блокирует первый направленный скилл, Lotus Orb отражает и снимает дебаффы с союзника, Force Staff и Glimmer Cape помогают вытащить цель из-под фокуса.",
+    "avoid": "Не выходи на линию в одиночку без вижена, если у врага есть мгновенная инициация (Duel, Fiend's Grip, Lasso)."
+  },
+  "массовый_контроль": {
+    "title": "Массовые ульты и контроль по области",
+    "items": [
+      "black_king_bar",
+      "pipe",
+      "force_staff",
+      "aeon_disk",
+      "wind_waker",
+      "glimmer_cape"
+    ],
+    "how_to_counter": "Держи широкую позиционку — не стойте впятером в одной точке. Саппорту нужен Force Staff или Aeon Disk, чтобы выжить и спасти кора из массового ульта.",
+    "avoid": "Не кучкуйся в узких проходах у Рошана и на хайграунде, пока вражеский инициатор не показал свой ульт."
+  },
+  "бкб_контроль": {
+    "title": "Контроль, пробивающий BKB",
+    "items": [
+      "sphere",
+      "aeon_disk",
+      "wind_waker",
+      "force_staff",
+      "lotus_orb",
+      "glimmer_cape"
+    ],
+    "how_to_counter": "BKB не спасёт от таких ультов — бери Linken's Sphere (если скилл направленный), Aeon Disk (чтобы пережить фокус) или Wind Waker/Force Staff на саппорте для сейва союзника.",
+    "avoid": "Не прыгай первым в драку, надеясь только на BKB, если враг с BKB-контролем стоит в тумане войны."
+  },
+  "сайленс_и_рут": {
+    "title": "Безмолвие (сайленс) и оцепенение (рут)",
+    "items": [
+      "manta",
+      "cyclone",
+      "lotus_orb",
+      "black_king_bar",
+      "force_staff",
+      "guardian_greaves",
+      "disperser",
+      "satanic"
+    ],
+    "how_to_counter": "Нужен диспел (развеивание): Manta Style или Disperser/Satanic для коров, Eul's Scepter, Lotus Orb или Guardian Greaves для магов и саппортов. Force Staff выталкивает из рута и тучки.",
+    "avoid": "Не покупай только урон, если тебя каждый файт убивают за один сайленс — возьми хотя бы один слот на снятие эффекта."
+  },
+  "эскейп": {
+    "title": "Высокая мобильность и побеги",
+    "items": [
+      "orchid",
+      "bloodthorn",
+      "sheepstick",
+      "rod_of_atos",
+      "gungir",
+      "abyssal_blade",
+      "nullifier"
+    ],
+    "how_to_counter": "Лови подвижных врагов мгновенным контролем или безмолвием: Orchid Malevolence, Rod of Atos / Gleipnir, Scythe of Vyse (хекс) или Abyssal Blade.",
+    "avoid": "Не отдавай все станы одновременно в одну секунду — накладывай контроль по очереди (цепочкой)."
+  },
+  "много_хп_броня": {
+    "title": "Толстые герои с большим запасом HP или брони",
+    "items": [
+      "spirit_vessel",
+      "desolator",
+      "assault",
+      "solar_crest",
+      "shivas_guard",
+      "bloodthorn",
+      "monkey_king_bar",
+      "skadi"
+    ],
+    "how_to_counter": "Против огромного HP помогает процентный урон (Spirit Vessel) и антихил; против высокой брони — магический урон, Bloodthorn/MKB или снижение брони (Desolator, Assault Cuirass).",
+    "avoid": "Не трать все кнопки на вражеского танка спереди, если сзади безнаказанно бьют его тонкие коры и саппорты."
+  },
+  "пуш_и_саммоны": {
+    "title": "Быстрый пуш и призывные существа",
+    "items": [
+      "crimson_guard",
+      "mjollnir",
+      "shivas_guard",
+      "bfury",
+      "radiance",
+      "travel_boots",
+      "gungir"
+    ],
+    "how_to_counter": "Быстро отпушивай волны крипов и саммонов через AoE-предметы (Mjollnir, Shiva's, Battle Fury) и снижай урон саммонов по команде и вышкам через Crimson Guard.",
+    "avoid": "Не оставляй башни без защиты и всегда держи при себе Town Portal Scroll (ТП)."
+  },
+  "манадрейн": {
+    "title": "Выжигание маны",
+    "items": [
+      "magic_wand",
+      "soul_ring",
+      "arcane_boots",
+      "black_king_bar",
+      "force_staff",
+      "ghost",
+      "lotus_orb"
+    ],
+    "how_to_counter": "Держи заряженный Magic Wand или Soul Ring, чтобы резко получить ману на нужную кнопку. Против Diffusal-героев спасают Ghost Scepter, Force Staff и BKB.",
+    "avoid": "Не трать последнюю ману на фарм, если вражеский Anti-Mage или Nyx может выйти на тебя в любой момент."
+  },
+  "глобалка": {
+    "title": "Глобальные способности по всей карте",
+    "items": [
+      "glimmer_cape",
+      "pipe",
+      "aeon_disk",
+      "black_king_bar",
+      "lotus_orb",
+      "force_staff",
+      "infused_raindrop"
+    ],
+    "how_to_counter": "Не ходи по карте с низким HP без сейва. Держи наготове Glimmer Cape, Pipe, Raindrops или BKB и сразу проверяй, где враг с глобал-ультом (Zeus, Spectre, Nature's Prophet, Invoker).",
+    "avoid": "Не оставайся фармить на линии с 25% HP после драки — тебя легко добьют с другого конца карты."
+  },
+  "уклон_миссы": {
+    "title": "Уклонение и промахи (миссы)",
+    "items": [
+      "monkey_king_bar",
+      "bloodthorn",
+      "silver_edge",
+      "sheepstick"
+    ],
+    "how_to_counter": "Корам с руки нужен Monkey King Bar (бьёт сквозь уклонение) или Bloodthorn. Если уклонение от пассивки (PA) — работает и Silver Edge (Break). Магический урон вообще не промахивается.",
+    "avoid": "Не собирай чистый урон (Daedalus/Desolator) против Butterfly или PA раньше, чем решишь проблему с промахами."
+  },
+  "сильные_баффы": {
+    "title": "Опасные баффы, щиты и сейвы врага",
+    "items": [
+      "nullifier",
+      "cyclone",
+      "disperser"
+    ],
+    "how_to_counter": "Nullifier постоянно снимает с цели Glimmer, Ghost, Force Staff, Aeon Disk, Windrun и другие баффы. Eul's Scepter также снимает многие баффы с врага.",
+    "avoid": "Не пытайся пробить врага с руки через Ghost Scepter или Aeon Disk — сними эффект Nullifier или переключись на другую цель."
+  },
+  "взрывной_берст": {
+    "title": "Мгновенный взрывной урон (бёрст)",
+    "items": [
+      "aeon_disk",
+      "glimmer_cape",
+      "ghost",
+      "black_king_bar",
+      "blade_mail",
+      "pipe",
+      "solar_crest",
+      "pavise"
+    ],
+    "how_to_counter": "Переживи первую секунду прокаста: Aeon Disk сработает автоматически и не даст умереть за стан, Glimmer/Ghost/Pavise спасут саппорта, BKB или Blade Mail остановят врага на коре.",
+    "avoid": "Не ходи первым в темноту без вардов — герои с бёрстом (Tiny, PA, Nyx, Lina) ловят именно одиночные цели."
+  }
+}
